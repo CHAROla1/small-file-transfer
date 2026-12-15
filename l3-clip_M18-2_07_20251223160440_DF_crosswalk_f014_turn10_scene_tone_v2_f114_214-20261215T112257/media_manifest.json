@@ -1,0 +1,92 @@
+{
+  "run": "l3-clip_M18-2_07_20251223160440_DF_crosswalk_f014_turn10_scene_tone_v2_f114_214-20261215T112257",
+  "scene_id": "clip_M18-2_07_20251223160440_DF_crosswalk_f014_turn10_scene_tone_v2_f114_214",
+  "rollout_uuid": "f48403ca-f836-11f1-8977-0202160a9cf0",
+  "simulation_duration_s": 9.9,
+  "video_duration_s": 10.0,
+  "video_frames": 100,
+  "fps": 10,
+  "composition": "spatial-xstack-v2",
+  "files": [
+    {
+      "file": "camera_surround.mp4",
+      "bytes": 7726711,
+      "sha256": "c6eb80ca5fcfb321dbc900431b35cd63f9fd7fe15fb2782596f804a24a25ddf6",
+      "duration_s": 10.0,
+      "width": 1920,
+      "height": 1080,
+      "r_frame_rate": "10/1",
+      "nb_frames": "100"
+    },
+    {
+      "file": "cameras/camera_cross_left_120fov.mp4",
+      "bytes": 1294529,
+      "sha256": "2499ab45e6e03183ce3b402cbae10efec021de05729475ae61998910c4451ca3",
+      "duration_s": 10.0,
+      "width": 576,
+      "height": 320,
+      "r_frame_rate": "10/1",
+      "nb_frames": "100"
+    },
+    {
+      "file": "cameras/camera_cross_right_120fov.mp4",
+      "bytes": 1488702,
+      "sha256": "a86c2f25d2d8bbf1ea3480b2ea446089dc10b1bd43408acbe790f3355880f426",
+      "duration_s": 10.0,
+      "width": 576,
+      "height": 320,
+      "r_frame_rate": "10/1",
+      "nb_frames": "100"
+    },
+    {
+      "file": "cameras/camera_front_tele_30fov.mp4",
+      "bytes": 684337,
+      "sha256": "b766c3401ea9a7f07464e9d3528af4030d3099e029fd40fc0db23e02b38ae2ba",
+      "duration_s": 10.0,
+      "width": 576,
+      "height": 320,
+      "r_frame_rate": "10/1",
+      "nb_frames": "100"
+    },
+    {
+      "file": "cameras/camera_front_wide_120fov.mp4",
+      "bytes": 740375,
+      "sha256": "6a9a435c2ebf83b0bba29c37b16fce7a211c84be8e06521984b516d3aa158d89",
+      "duration_s": 10.0,
+      "width": 576,
+      "height": 320,
+      "r_frame_rate": "10/1",
+      "nb_frames": "100"
+    },
+    {
+      "file": "cameras/camera_rear_left_70fov.mp4",
+      "bytes": 1067223,
+      "sha256": "f102577d9a7bead9711e6b988a3dbf37f9a305d7c555dd6e0bb015d9756752a0",
+      "duration_s": 10.0,
+      "width": 576,
+      "height": 320,
+      "r_frame_rate": "10/1",
+      "nb_frames": "100"
+    },
+    {
+      "file": "cameras/camera_rear_right_70fov.mp4",
+      "bytes": 1167030,
+      "sha256": "5ceab05db1c7aa854e845c9490735122246f490931eacaed8bd5ad377a0a8334",
+      "duration_s": 10.0,
+      "width": 576,
+      "height": 320,
+      "r_frame_rate": "10/1",
+      "nb_frames": "100"
+    },
+    {
+      "file": "cameras/camera_rear_tele_30fov.mp4",
+      "bytes": 871266,
+      "sha256": "7647c7aae5a4ec5b590727b3c087b00e5ed31ae102f105847b4928b4011aa2f7",
+      "duration_s": 10.0,
+      "width": 576,
+      "height": 320,
+      "r_frame_rate": "10/1",
+      "nb_frames": "100"
+    }
+  ]
+}
