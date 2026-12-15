@@ -1,0 +1,159 @@
+{
+  "source_run": "/mnt/workspace/VLA_Group/ynz_workspace/project/VLA_V6_driver/deploy/runs/v65-t3-task101-left-one-lane-dsw",
+  "scene_id": "clip_M18-2_07_20251202093240_DF_f0_100",
+  "composition": "spatial-xstack-v2",
+  "files": [
+    {
+      "file": "camera_surround.mp4",
+      "bytes": 8101509,
+      "sha256": "b38bb36e04fa7d54c479443549692884dd565fb45da515eb855c699a7737753d",
+      "probe": {
+        "programs": [],
+        "streams": [
+          {
+            "width": 1920,
+            "height": 1080,
+            "r_frame_rate": "10/1",
+            "nb_frames": "99"
+          }
+        ],
+        "format": {
+          "duration": "9.900000"
+        }
+      }
+    },
+    {
+      "file": "cameras/camera_cross_left_120fov.mp4",
+      "bytes": 1102078,
+      "sha256": "868c9f6df268bfc863ce65eb654233507d975596e566ef6c3cb951cb7e41f5bf",
+      "probe": {
+        "programs": [],
+        "streams": [
+          {
+            "width": 576,
+            "height": 320,
+            "r_frame_rate": "10/1",
+            "nb_frames": "99"
+          }
+        ],
+        "format": {
+          "duration": "9.900000"
+        }
+      }
+    },
+    {
+      "file": "cameras/camera_cross_right_120fov.mp4",
+      "bytes": 1526517,
+      "sha256": "cee74d5d836e40b43a09183d2d2f630829ae12a1464a46bacdacbe705109b2dc",
+      "probe": {
+        "programs": [],
+        "streams": [
+          {
+            "width": 576,
+            "height": 320,
+            "r_frame_rate": "10/1",
+            "nb_frames": "99"
+          }
+        ],
+        "format": {
+          "duration": "9.900000"
+        }
+      }
+    },
+    {
+      "file": "cameras/camera_front_tele_30fov.mp4",
+      "bytes": 708975,
+      "sha256": "a90af303f7142c4067e9ddd6d0e6a810be3aee580d23b5ab8c1bc2561f26353a",
+      "probe": {
+        "programs": [],
+        "streams": [
+          {
+            "width": 576,
+            "height": 320,
+            "r_frame_rate": "10/1",
+            "nb_frames": "99"
+          }
+        ],
+        "format": {
+          "duration": "9.900000"
+        }
+      }
+    },
+    {
+      "file": "cameras/camera_front_wide_120fov.mp4",
+      "bytes": 814075,
+      "sha256": "a2c50e76be97e83a9289d5dd633a6afe5fc94ed78cb0420efd4083b8bb677ce7",
+      "probe": {
+        "programs": [],
+        "streams": [
+          {
+            "width": 576,
+            "height": 320,
+            "r_frame_rate": "10/1",
+            "nb_frames": "99"
+          }
+        ],
+        "format": {
+          "duration": "9.900000"
+        }
+      }
+    },
+    {
+      "file": "cameras/camera_rear_left_70fov.mp4",
+      "bytes": 1158441,
+      "sha256": "dca5ae5e195a0527bac5e8828f9a8f4eca547745eea46e2a3b31327578718429",
+      "probe": {
+        "programs": [],
+        "streams": [
+          {
+            "width": 576,
+            "height": 320,
+            "r_frame_rate": "10/1",
+            "nb_frames": "99"
+          }
+        ],
+        "format": {
+          "duration": "9.900000"
+        }
+      }
+    },
+    {
+      "file": "cameras/camera_rear_right_70fov.mp4",
+      "bytes": 1433645,
+      "sha256": "cd78512b20a236939623b7262c16bea4b45f3d2e447971d2e509d8c834710368",
+      "probe": {
+        "programs": [],
+        "streams": [
+          {
+            "width": 576,
+            "height": 320,
+            "r_frame_rate": "10/1",
+            "nb_frames": "99"
+          }
+        ],
+        "format": {
+          "duration": "9.900000"
+        }
+      }
+    },
+    {
+      "file": "cameras/camera_rear_tele_30fov.mp4",
+      "bytes": 859399,
+      "sha256": "f93fcb5b6744b04b67270c248c639c8702d11df2dfbdc01fcbd8a8f531bf0b01",
+      "probe": {
+        "programs": [],
+        "streams": [
+          {
+            "width": 576,
+            "height": 320,
+            "r_frame_rate": "10/1",
+            "nb_frames": "99"
+          }
+        ],
+        "format": {
+          "duration": "9.900000"
+        }
+      }
+    }
+  ]
+}
