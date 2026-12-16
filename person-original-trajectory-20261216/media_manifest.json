@@ -1,0 +1,167 @@
+{
+  "scene_id": "clip_M18-2_07_20251223160440_DF_crosswalk_f014_turn10_scene_tone_v2_f114_214",
+  "mode": "converted_scene_original_camera_and_model_trajectories",
+  "frames": 101,
+  "fps": 10,
+  "video_duration_s": 10.1,
+  "closed_loop": false,
+  "driver": false,
+  "mpc": false,
+  "traffic_model": false,
+  "difix": false,
+  "person_replay": "person-replay-v1:a791454c7b2f0ebf336effdfa45609e75451e5e38423276431aa9c0cd4069121",
+  "files": [
+    {
+      "file": "camera_surround.mp4",
+      "bytes": 8446838,
+      "sha256": "8482933cbb7fd1429e5e5f9449d833d3240e604931e8e0bd2f9445ba57adc96d",
+      "probe": {
+        "programs": [],
+        "streams": [
+          {
+            "width": 1920,
+            "height": 1080,
+            "r_frame_rate": "10/1",
+            "nb_frames": "101"
+          }
+        ],
+        "format": {
+          "duration": "10.100000"
+        }
+      }
+    },
+    {
+      "file": "cameras/camera_cross_left_120fov.mp4",
+      "bytes": 2217672,
+      "sha256": "5f6d8b96177fc00ea926ddffd416bf4cb7b9b812d3db7f5f1306349c0bf44a9f",
+      "probe": {
+        "programs": [],
+        "streams": [
+          {
+            "width": 576,
+            "height": 320,
+            "r_frame_rate": "10/1",
+            "nb_frames": "101"
+          }
+        ],
+        "format": {
+          "duration": "10.100000"
+        }
+      }
+    },
+    {
+      "file": "cameras/camera_cross_right_120fov.mp4",
+      "bytes": 2623488,
+      "sha256": "54839920b6fbbacde7c8b8c7f0e1545f517a724ff5502723641887d24924fbc6",
+      "probe": {
+        "programs": [],
+        "streams": [
+          {
+            "width": 576,
+            "height": 320,
+            "r_frame_rate": "10/1",
+            "nb_frames": "101"
+          }
+        ],
+        "format": {
+          "duration": "10.100000"
+        }
+      }
+    },
+    {
+      "file": "cameras/camera_front_tele_30fov.mp4",
+      "bytes": 1507534,
+      "sha256": "a76aace17c9519c0cfdb96bec19f1b5252a2015e603cb64153d64c8cf45ca03e",
+      "probe": {
+        "programs": [],
+        "streams": [
+          {
+            "width": 576,
+            "height": 320,
+            "r_frame_rate": "10/1",
+            "nb_frames": "101"
+          }
+        ],
+        "format": {
+          "duration": "10.100000"
+        }
+      }
+    },
+    {
+      "file": "cameras/camera_front_wide_120fov.mp4",
+      "bytes": 1650721,
+      "sha256": "dddd1e8d794b2e36941b62c16ee80964a10818ec7a0457aaf8d45009920a72c5",
+      "probe": {
+        "programs": [],
+        "streams": [
+          {
+            "width": 576,
+            "height": 320,
+            "r_frame_rate": "10/1",
+            "nb_frames": "101"
+          }
+        ],
+        "format": {
+          "duration": "10.100000"
+        }
+      }
+    },
+    {
+      "file": "cameras/camera_rear_left_70fov.mp4",
+      "bytes": 1935630,
+      "sha256": "7be09362aa21df19bc016ac31bfaca7f28e763d5f79a791e95c57eef168edc65",
+      "probe": {
+        "programs": [],
+        "streams": [
+          {
+            "width": 576,
+            "height": 320,
+            "r_frame_rate": "10/1",
+            "nb_frames": "101"
+          }
+        ],
+        "format": {
+          "duration": "10.100000"
+        }
+      }
+    },
+    {
+      "file": "cameras/camera_rear_right_70fov.mp4",
+      "bytes": 2079466,
+      "sha256": "d2ccc284b85c386c942f50c88a48f1874142065458f7d0af0431f66f8e2efe6a",
+      "probe": {
+        "programs": [],
+        "streams": [
+          {
+            "width": 576,
+            "height": 320,
+            "r_frame_rate": "10/1",
+            "nb_frames": "101"
+          }
+        ],
+        "format": {
+          "duration": "10.100000"
+        }
+      }
+    },
+    {
+      "file": "cameras/camera_rear_tele_30fov.mp4",
+      "bytes": 1738720,
+      "sha256": "b55459bb39170cffb541e4e48b18024ac3fa48915fe8a843f051d84ad297938a",
+      "probe": {
+        "programs": [],
+        "streams": [
+          {
+            "width": 576,
+            "height": 320,
+            "r_frame_rate": "10/1",
+            "nb_frames": "101"
+          }
+        ],
+        "format": {
+          "duration": "10.100000"
+        }
+      }
+    }
+  ]
+}
