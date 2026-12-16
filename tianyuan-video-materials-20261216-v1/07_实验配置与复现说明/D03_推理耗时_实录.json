@@ -1,0 +1,375 @@
+{
+  "scene_id": "clip_M18-2_07_20251223160440_DF_f114_214",
+  "samples": [
+    {
+      "time_now_us": 1600001,
+      "timing_s": {
+        "preprocess": 0.7645866870880127,
+        "inference": 7.103634595870972,
+        "request_total": 7.983311176300049
+      },
+      "gpu_peak_mem_gb": 14.263930320739746
+    },
+    {
+      "time_now_us": 1800001,
+      "timing_s": {
+        "preprocess": 0.14159774780273438,
+        "inference": 4.176223993301392,
+        "request_total": 4.348954200744629
+      },
+      "gpu_peak_mem_gb": 14.26949405670166
+    },
+    {
+      "time_now_us": 2000001,
+      "timing_s": {
+        "preprocess": 0.14178872108459473,
+        "inference": 4.153937101364136,
+        "request_total": 4.324477195739746
+      },
+      "gpu_peak_mem_gb": 14.269153118133545
+    },
+    {
+      "time_now_us": 2200001,
+      "timing_s": {
+        "preprocess": 0.1371922492980957,
+        "inference": 4.1477296352386475,
+        "request_total": 4.31831169128418
+      },
+      "gpu_peak_mem_gb": 14.26866102218628
+    },
+    {
+      "time_now_us": 2400001,
+      "timing_s": {
+        "preprocess": 0.14542770385742188,
+        "inference": 4.15555477142334,
+        "request_total": 4.347043752670288
+      },
+      "gpu_peak_mem_gb": 14.272827625274658
+    },
+    {
+      "time_now_us": 2600001,
+      "timing_s": {
+        "preprocess": 0.1425638198852539,
+        "inference": 4.160700559616089,
+        "request_total": 4.352624177932739
+      },
+      "gpu_peak_mem_gb": 14.276303768157959
+    },
+    {
+      "time_now_us": 2800001,
+      "timing_s": {
+        "preprocess": 0.14274215698242188,
+        "inference": 4.156831979751587,
+        "request_total": 4.349234104156494
+      },
+      "gpu_peak_mem_gb": 14.276288509368896
+    },
+    {
+      "time_now_us": 3000001,
+      "timing_s": {
+        "preprocess": 0.1561143398284912,
+        "inference": 4.163966417312622,
+        "request_total": 4.3754730224609375
+      },
+      "gpu_peak_mem_gb": 14.275323390960693
+    },
+    {
+      "time_now_us": 3200001,
+      "timing_s": {
+        "preprocess": 0.1411879062652588,
+        "inference": 4.14898419380188,
+        "request_total": 4.338609457015991
+      },
+      "gpu_peak_mem_gb": 14.273561954498291
+    },
+    {
+      "time_now_us": 3400001,
+      "timing_s": {
+        "preprocess": 0.14175057411193848,
+        "inference": 4.160773992538452,
+        "request_total": 4.349370002746582
+      },
+      "gpu_peak_mem_gb": 14.27266550064087
+    },
+    {
+      "time_now_us": 3600001,
+      "timing_s": {
+        "preprocess": 0.14156484603881836,
+        "inference": 4.138630390167236,
+        "request_total": 4.328736066818237
+      },
+      "gpu_peak_mem_gb": 14.26937484741211
+    },
+    {
+      "time_now_us": 3800001,
+      "timing_s": {
+        "preprocess": 0.1403648853302002,
+        "inference": 4.140943288803101,
+        "request_total": 4.329915523529053
+      },
+      "gpu_peak_mem_gb": 14.26821517944336
+    },
+    {
+      "time_now_us": 4000001,
+      "timing_s": {
+        "preprocess": 0.1434783935546875,
+        "inference": 4.092782020568848,
+        "request_total": 4.286903619766235
+      },
+      "gpu_peak_mem_gb": 14.259198665618896
+    },
+    {
+      "time_now_us": 4200001,
+      "timing_s": {
+        "preprocess": 0.1429910659790039,
+        "inference": 4.121623516082764,
+        "request_total": 4.3151421546936035
+      },
+      "gpu_peak_mem_gb": 14.263170719146729
+    },
+    {
+      "time_now_us": 4400001,
+      "timing_s": {
+        "preprocess": 0.14579463005065918,
+        "inference": 4.127177000045776,
+        "request_total": 4.321255922317505
+      },
+      "gpu_peak_mem_gb": 14.26256799697876
+    },
+    {
+      "time_now_us": 4600001,
+      "timing_s": {
+        "preprocess": 0.14182353019714355,
+        "inference": 4.155099630355835,
+        "request_total": 4.347307205200195
+      },
+      "gpu_peak_mem_gb": 14.266620635986328
+    },
+    {
+      "time_now_us": 4800001,
+      "timing_s": {
+        "preprocess": 0.14473295211791992,
+        "inference": 4.119455099105835,
+        "request_total": 4.313318729400635
+      },
+      "gpu_peak_mem_gb": 14.261965274810791
+    },
+    {
+      "time_now_us": 5000001,
+      "timing_s": {
+        "preprocess": 0.14499163627624512,
+        "inference": 4.117565155029297,
+        "request_total": 4.314451217651367
+      },
+      "gpu_peak_mem_gb": 14.261965274810791
+    },
+    {
+      "time_now_us": 5200001,
+      "timing_s": {
+        "preprocess": 0.14238429069519043,
+        "inference": 4.1112220287323,
+        "request_total": 4.302067518234253
+      },
+      "gpu_peak_mem_gb": 14.261965274810791
+    },
+    {
+      "time_now_us": 5400001,
+      "timing_s": {
+        "preprocess": 0.1440286636352539,
+        "inference": 4.130539655685425,
+        "request_total": 4.3250956535339355
+      },
+      "gpu_peak_mem_gb": 14.261965274810791
+    },
+    {
+      "time_now_us": 5600001,
+      "timing_s": {
+        "preprocess": 0.14595961570739746,
+        "inference": 4.125054597854614,
+        "request_total": 4.319188594818115
+      },
+      "gpu_peak_mem_gb": 14.261965274810791
+    },
+    {
+      "time_now_us": 5800001,
+      "timing_s": {
+        "preprocess": 0.14355182647705078,
+        "inference": 4.153316020965576,
+        "request_total": 4.347343683242798
+      },
+      "gpu_peak_mem_gb": 14.261965274810791
+    },
+    {
+      "time_now_us": 6000001,
+      "timing_s": {
+        "preprocess": 0.13915729522705078,
+        "inference": 4.107042074203491,
+        "request_total": 4.30200719833374
+      },
+      "gpu_peak_mem_gb": 14.261965274810791
+    },
+    {
+      "time_now_us": 6200001,
+      "timing_s": {
+        "preprocess": 0.14352893829345703,
+        "inference": 4.117789268493652,
+        "request_total": 4.310494899749756
+      },
+      "gpu_peak_mem_gb": 14.261965274810791
+    },
+    {
+      "time_now_us": 6400001,
+      "timing_s": {
+        "preprocess": 0.1406264305114746,
+        "inference": 4.113958358764648,
+        "request_total": 4.302611351013184
+      },
+      "gpu_peak_mem_gb": 14.261965274810791
+    },
+    {
+      "time_now_us": 6600001,
+      "timing_s": {
+        "preprocess": 0.142547607421875,
+        "inference": 4.111844778060913,
+        "request_total": 4.3022706508636475
+      },
+      "gpu_peak_mem_gb": 14.261965274810791
+    },
+    {
+      "time_now_us": 6800001,
+      "timing_s": {
+        "preprocess": 0.14588141441345215,
+        "inference": 4.106167793273926,
+        "request_total": 4.3001086711883545
+      },
+      "gpu_peak_mem_gb": 14.261965274810791
+    },
+    {
+      "time_now_us": 7000001,
+      "timing_s": {
+        "preprocess": 0.14531636238098145,
+        "inference": 4.139289855957031,
+        "request_total": 4.353285551071167
+      },
+      "gpu_peak_mem_gb": 14.261965274810791
+    },
+    {
+      "time_now_us": 7200001,
+      "timing_s": {
+        "preprocess": 0.14156270027160645,
+        "inference": 4.113814353942871,
+        "request_total": 4.303765296936035
+      },
+      "gpu_peak_mem_gb": 14.261965274810791
+    },
+    {
+      "time_now_us": 7400001,
+      "timing_s": {
+        "preprocess": 0.14395856857299805,
+        "inference": 4.1168296337127686,
+        "request_total": 4.310502767562866
+      },
+      "gpu_peak_mem_gb": 14.261965274810791
+    },
+    {
+      "time_now_us": 7600001,
+      "timing_s": {
+        "preprocess": 0.1493847370147705,
+        "inference": 4.134620428085327,
+        "request_total": 4.332409143447876
+      },
+      "gpu_peak_mem_gb": 14.261965274810791
+    },
+    {
+      "time_now_us": 7800001,
+      "timing_s": {
+        "preprocess": 0.14226913452148438,
+        "inference": 4.108630657196045,
+        "request_total": 4.299414396286011
+      },
+      "gpu_peak_mem_gb": 14.261965274810791
+    },
+    {
+      "time_now_us": 8000001,
+      "timing_s": {
+        "preprocess": 0.14057445526123047,
+        "inference": 4.110607147216797,
+        "request_total": 4.300512075424194
+      },
+      "gpu_peak_mem_gb": 14.261965274810791
+    },
+    {
+      "time_now_us": 8200001,
+      "timing_s": {
+        "preprocess": 0.14439964294433594,
+        "inference": 4.123528003692627,
+        "request_total": 4.318139553070068
+      },
+      "gpu_peak_mem_gb": 14.261965274810791
+    },
+    {
+      "time_now_us": 8400001,
+      "timing_s": {
+        "preprocess": 0.14325761795043945,
+        "inference": 4.122908592224121,
+        "request_total": 4.3147242069244385
+      },
+      "gpu_peak_mem_gb": 14.261965274810791
+    },
+    {
+      "time_now_us": 8600001,
+      "timing_s": {
+        "preprocess": 0.14158296585083008,
+        "inference": 4.127253532409668,
+        "request_total": 4.316018104553223
+      },
+      "gpu_peak_mem_gb": 14.261965274810791
+    },
+    {
+      "time_now_us": 8800001,
+      "timing_s": {
+        "preprocess": 0.1449446678161621,
+        "inference": 4.128862619400024,
+        "request_total": 4.322815656661987
+      },
+      "gpu_peak_mem_gb": 14.261965274810791
+    },
+    {
+      "time_now_us": 9000001,
+      "timing_s": {
+        "preprocess": 0.14269208908081055,
+        "inference": 4.1150548458099365,
+        "request_total": 4.306161880493164
+      },
+      "gpu_peak_mem_gb": 14.261965274810791
+    },
+    {
+      "time_now_us": 9200001,
+      "timing_s": {
+        "preprocess": 0.14374041557312012,
+        "inference": 4.138906478881836,
+        "request_total": 4.33148980140686
+      },
+      "gpu_peak_mem_gb": 14.261965274810791
+    },
+    {
+      "time_now_us": 9400001,
+      "timing_s": {
+        "preprocess": 0.14264464378356934,
+        "inference": 4.147204399108887,
+        "request_total": 4.339515209197998
+      },
+      "gpu_peak_mem_gb": 14.26589584350586
+    },
+    {
+      "time_now_us": 9600001,
+      "timing_s": {
+        "preprocess": 0.14155888557434082,
+        "inference": 4.164297819137573,
+        "request_total": 4.35966420173645
+      },
+      "gpu_peak_mem_gb": 14.26589584350586
+    }
+  ],
+  "limitations": "per-request driver timings; not end-to-end simulation speed; no renderer/physics total inferred"
+}

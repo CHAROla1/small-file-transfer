@@ -1,0 +1,3757 @@
+{
+  "passed": true,
+  "checkpoint_iteration": 60000,
+  "all_dataset_cameras": 1393,
+  "original_images": 707,
+  "additional_sample_images": 42,
+  "objects": 82,
+  "shadow_objects": 38,
+  "rows": [
+    {
+      "image": "000000_00",
+      "additional": false,
+      "source_gt_psnr": 23.644508361816406
+    },
+    {
+      "image": "000000_01",
+      "additional": false,
+      "source_gt_psnr": 25.132366180419922
+    },
+    {
+      "image": "000000_02",
+      "additional": false,
+      "source_gt_psnr": 27.492366790771484
+    },
+    {
+      "image": "000000_03",
+      "additional": false,
+      "source_gt_psnr": 25.508193969726562
+    },
+    {
+      "image": "000000_04",
+      "additional": false,
+      "source_gt_psnr": 27.287443161010742
+    },
+    {
+      "image": "000000_09",
+      "additional": false,
+      "source_gt_psnr": 24.572433471679688
+    },
+    {
+      "image": "000000_10",
+      "additional": false,
+      "source_gt_psnr": 25.232921600341797
+    },
+    {
+      "image": "000001_00",
+      "additional": false,
+      "source_gt_psnr": 24.51911735534668
+    },
+    {
+      "image": "000001_01",
+      "additional": false,
+      "source_gt_psnr": 25.306690216064453
+    },
+    {
+      "image": "000001_02",
+      "additional": false,
+      "source_gt_psnr": 27.910953521728516
+    },
+    {
+      "image": "000001_03",
+      "additional": false,
+      "source_gt_psnr": 26.34596824645996
+    },
+    {
+      "image": "000001_04",
+      "additional": false,
+      "source_gt_psnr": 27.27757453918457
+    },
+    {
+      "image": "000001_09",
+      "additional": false,
+      "source_gt_psnr": 25.110082626342773
+    },
+    {
+      "image": "000001_10",
+      "additional": false,
+      "source_gt_psnr": 25.62070083618164
+    },
+    {
+      "image": "000002_00",
+      "additional": false,
+      "source_gt_psnr": 24.47319221496582
+    },
+    {
+      "image": "000002_01",
+      "additional": false,
+      "source_gt_psnr": 25.435619354248047
+    },
+    {
+      "image": "000002_02",
+      "additional": false,
+      "source_gt_psnr": 27.918251037597656
+    },
+    {
+      "image": "000002_03",
+      "additional": false,
+      "source_gt_psnr": 26.376426696777344
+    },
+    {
+      "image": "000002_04",
+      "additional": false,
+      "source_gt_psnr": 26.961585998535156
+    },
+    {
+      "image": "000002_09",
+      "additional": false,
+      "source_gt_psnr": 25.431743621826172
+    },
+    {
+      "image": "000002_10",
+      "additional": false,
+      "source_gt_psnr": 26.00720977783203
+    },
+    {
+      "image": "000003_00",
+      "additional": false,
+      "source_gt_psnr": 24.449932098388672
+    },
+    {
+      "image": "000003_01",
+      "additional": false,
+      "source_gt_psnr": 26.60723114013672
+    },
+    {
+      "image": "000003_02",
+      "additional": false,
+      "source_gt_psnr": 27.96605110168457
+    },
+    {
+      "image": "000003_03",
+      "additional": false,
+      "source_gt_psnr": 26.43881607055664
+    },
+    {
+      "image": "000003_04",
+      "additional": false,
+      "source_gt_psnr": 26.56562042236328
+    },
+    {
+      "image": "000003_09",
+      "additional": false,
+      "source_gt_psnr": 25.6680965423584
+    },
+    {
+      "image": "000003_10",
+      "additional": false,
+      "source_gt_psnr": 26.25604248046875
+    },
+    {
+      "image": "000004_00",
+      "additional": false,
+      "source_gt_psnr": 24.417753219604492
+    },
+    {
+      "image": "000004_01",
+      "additional": false,
+      "source_gt_psnr": 26.644800186157227
+    },
+    {
+      "image": "000004_02",
+      "additional": false,
+      "source_gt_psnr": 27.613487243652344
+    },
+    {
+      "image": "000004_03",
+      "additional": false,
+      "source_gt_psnr": 25.90571403503418
+    },
+    {
+      "image": "000004_04",
+      "additional": false,
+      "source_gt_psnr": 26.70229148864746
+    },
+    {
+      "image": "000004_09",
+      "additional": false,
+      "source_gt_psnr": 25.801288604736328
+    },
+    {
+      "image": "000004_10",
+      "additional": false,
+      "source_gt_psnr": 26.422821044921875
+    },
+    {
+      "image": "000005_00",
+      "additional": false,
+      "source_gt_psnr": 23.523386001586914
+    },
+    {
+      "image": "000005_01",
+      "additional": false,
+      "source_gt_psnr": 26.84322738647461
+    },
+    {
+      "image": "000005_02",
+      "additional": false,
+      "source_gt_psnr": 27.5727481842041
+    },
+    {
+      "image": "000005_03",
+      "additional": false,
+      "source_gt_psnr": 25.07574462890625
+    },
+    {
+      "image": "000005_04",
+      "additional": false,
+      "source_gt_psnr": 26.929149627685547
+    },
+    {
+      "image": "000005_09",
+      "additional": false,
+      "source_gt_psnr": 25.739938735961914
+    },
+    {
+      "image": "000005_10",
+      "additional": false,
+      "source_gt_psnr": 26.51020050048828
+    },
+    {
+      "image": "000006_00",
+      "additional": false,
+      "source_gt_psnr": 23.650344848632812
+    },
+    {
+      "image": "000006_01",
+      "additional": false,
+      "source_gt_psnr": 27.099103927612305
+    },
+    {
+      "image": "000006_02",
+      "additional": false,
+      "source_gt_psnr": 27.450069427490234
+    },
+    {
+      "image": "000006_03",
+      "additional": false,
+      "source_gt_psnr": 24.61913299560547
+    },
+    {
+      "image": "000006_04",
+      "additional": false,
+      "source_gt_psnr": 27.062297821044922
+    },
+    {
+      "image": "000006_09",
+      "additional": false,
+      "source_gt_psnr": 26.204622268676758
+    },
+    {
+      "image": "000006_10",
+      "additional": false,
+      "source_gt_psnr": 26.410724639892578
+    },
+    {
+      "image": "000007_00",
+      "additional": false,
+      "source_gt_psnr": 23.644405364990234
+    },
+    {
+      "image": "000007_01",
+      "additional": false,
+      "source_gt_psnr": 27.06646728515625
+    },
+    {
+      "image": "000007_02",
+      "additional": false,
+      "source_gt_psnr": 27.546300888061523
+    },
+    {
+      "image": "000007_03",
+      "additional": false,
+      "source_gt_psnr": 24.47514533996582
+    },
+    {
+      "image": "000007_04",
+      "additional": false,
+      "source_gt_psnr": 27.221487045288086
+    },
+    {
+      "image": "000007_09",
+      "additional": false,
+      "source_gt_psnr": 26.456811904907227
+    },
+    {
+      "image": "000007_10",
+      "additional": false,
+      "source_gt_psnr": 26.609848022460938
+    },
+    {
+      "image": "000008_00",
+      "additional": false,
+      "source_gt_psnr": 23.696945190429688
+    },
+    {
+      "image": "000008_01",
+      "additional": false,
+      "source_gt_psnr": 26.907184600830078
+    },
+    {
+      "image": "000008_02",
+      "additional": false,
+      "source_gt_psnr": 27.519367218017578
+    },
+    {
+      "image": "000008_03",
+      "additional": false,
+      "source_gt_psnr": 24.62935447692871
+    },
+    {
+      "image": "000008_04",
+      "additional": false,
+      "source_gt_psnr": 27.26703643798828
+    },
+    {
+      "image": "000008_09",
+      "additional": false,
+      "source_gt_psnr": 26.516876220703125
+    },
+    {
+      "image": "000008_10",
+      "additional": false,
+      "source_gt_psnr": 26.56665802001953
+    },
+    {
+      "image": "000009_00",
+      "additional": false,
+      "source_gt_psnr": 24.520729064941406
+    },
+    {
+      "image": "000009_01",
+      "additional": false,
+      "source_gt_psnr": 27.211292266845703
+    },
+    {
+      "image": "000009_02",
+      "additional": false,
+      "source_gt_psnr": 27.312419891357422
+    },
+    {
+      "image": "000009_03",
+      "additional": false,
+      "source_gt_psnr": 25.540037155151367
+    },
+    {
+      "image": "000009_04",
+      "additional": false,
+      "source_gt_psnr": 27.706268310546875
+    },
+    {
+      "image": "000009_09",
+      "additional": false,
+      "source_gt_psnr": 26.53521728515625
+    },
+    {
+      "image": "000009_10",
+      "additional": false,
+      "source_gt_psnr": 26.669178009033203
+    },
+    {
+      "image": "000010_00",
+      "additional": false,
+      "source_gt_psnr": 24.820064544677734
+    },
+    {
+      "image": "000010_01",
+      "additional": false,
+      "source_gt_psnr": 26.97940444946289
+    },
+    {
+      "image": "000010_02",
+      "additional": false,
+      "source_gt_psnr": 27.323955535888672
+    },
+    {
+      "image": "000010_03",
+      "additional": false,
+      "source_gt_psnr": 26.094158172607422
+    },
+    {
+      "image": "000010_04",
+      "additional": false,
+      "source_gt_psnr": 27.540895462036133
+    },
+    {
+      "image": "000010_09",
+      "additional": false,
+      "source_gt_psnr": 26.579509735107422
+    },
+    {
+      "image": "000010_10",
+      "additional": false,
+      "source_gt_psnr": 26.9106388092041
+    },
+    {
+      "image": "000011_00",
+      "additional": false,
+      "source_gt_psnr": 24.454509735107422
+    },
+    {
+      "image": "000011_01",
+      "additional": false,
+      "source_gt_psnr": 26.86071014404297
+    },
+    {
+      "image": "000011_02",
+      "additional": false,
+      "source_gt_psnr": 27.12623405456543
+    },
+    {
+      "image": "000011_03",
+      "additional": false,
+      "source_gt_psnr": 26.176576614379883
+    },
+    {
+      "image": "000011_04",
+      "additional": false,
+      "source_gt_psnr": 27.10771369934082
+    },
+    {
+      "image": "000011_09",
+      "additional": false,
+      "source_gt_psnr": 26.239593505859375
+    },
+    {
+      "image": "000011_10",
+      "additional": false,
+      "source_gt_psnr": 26.951723098754883
+    },
+    {
+      "image": "000012_00",
+      "additional": false,
+      "source_gt_psnr": 24.07110023498535
+    },
+    {
+      "image": "000012_01",
+      "additional": false,
+      "source_gt_psnr": 27.06346321105957
+    },
+    {
+      "image": "000012_02",
+      "additional": false,
+      "source_gt_psnr": 27.036027908325195
+    },
+    {
+      "image": "000012_03",
+      "additional": false,
+      "source_gt_psnr": 25.94301986694336
+    },
+    {
+      "image": "000012_04",
+      "additional": false,
+      "source_gt_psnr": 27.190303802490234
+    },
+    {
+      "image": "000012_09",
+      "additional": false,
+      "source_gt_psnr": 26.340778350830078
+    },
+    {
+      "image": "000012_10",
+      "additional": false,
+      "source_gt_psnr": 27.002384185791016
+    },
+    {
+      "image": "000013_00",
+      "additional": false,
+      "source_gt_psnr": 23.437864303588867
+    },
+    {
+      "image": "000013_01",
+      "additional": false,
+      "source_gt_psnr": 26.82316780090332
+    },
+    {
+      "image": "000013_02",
+      "additional": false,
+      "source_gt_psnr": 27.19658660888672
+    },
+    {
+      "image": "000013_03",
+      "additional": false,
+      "source_gt_psnr": 25.621807098388672
+    },
+    {
+      "image": "000013_04",
+      "additional": false,
+      "source_gt_psnr": 27.203956604003906
+    },
+    {
+      "image": "000013_09",
+      "additional": false,
+      "source_gt_psnr": 26.40338134765625
+    },
+    {
+      "image": "000013_10",
+      "additional": false,
+      "source_gt_psnr": 26.93874168395996
+    },
+    {
+      "image": "000014_00",
+      "additional": false,
+      "source_gt_psnr": 22.75328826904297
+    },
+    {
+      "image": "000014_01",
+      "additional": false,
+      "source_gt_psnr": 26.94403648376465
+    },
+    {
+      "image": "000014_02",
+      "additional": false,
+      "source_gt_psnr": 26.999149322509766
+    },
+    {
+      "image": "000014_03",
+      "additional": false,
+      "source_gt_psnr": 23.895248413085938
+    },
+    {
+      "image": "000014_04",
+      "additional": false,
+      "source_gt_psnr": 27.160125732421875
+    },
+    {
+      "image": "000014_09",
+      "additional": false,
+      "source_gt_psnr": 26.882436752319336
+    },
+    {
+      "image": "000014_10",
+      "additional": false,
+      "source_gt_psnr": 27.0378475189209
+    },
+    {
+      "image": "000015_00",
+      "additional": false,
+      "source_gt_psnr": 22.96266746520996
+    },
+    {
+      "image": "000015_01",
+      "additional": false,
+      "source_gt_psnr": 26.974586486816406
+    },
+    {
+      "image": "000015_02",
+      "additional": false,
+      "source_gt_psnr": 27.197669982910156
+    },
+    {
+      "image": "000015_03",
+      "additional": false,
+      "source_gt_psnr": 24.118419647216797
+    },
+    {
+      "image": "000015_04",
+      "additional": false,
+      "source_gt_psnr": 27.255800247192383
+    },
+    {
+      "image": "000015_09",
+      "additional": false,
+      "source_gt_psnr": 26.936420440673828
+    },
+    {
+      "image": "000015_10",
+      "additional": false,
+      "source_gt_psnr": 26.825286865234375
+    },
+    {
+      "image": "000016_00",
+      "additional": false,
+      "source_gt_psnr": 22.946208953857422
+    },
+    {
+      "image": "000016_01",
+      "additional": false,
+      "source_gt_psnr": 26.840816497802734
+    },
+    {
+      "image": "000016_02",
+      "additional": false,
+      "source_gt_psnr": 27.0902156829834
+    },
+    {
+      "image": "000016_03",
+      "additional": false,
+      "source_gt_psnr": 24.21680450439453
+    },
+    {
+      "image": "000016_04",
+      "additional": false,
+      "source_gt_psnr": 27.282501220703125
+    },
+    {
+      "image": "000016_09",
+      "additional": false,
+      "source_gt_psnr": 26.799819946289062
+    },
+    {
+      "image": "000016_10",
+      "additional": false,
+      "source_gt_psnr": 26.930397033691406
+    },
+    {
+      "image": "000017_00",
+      "additional": false,
+      "source_gt_psnr": 22.626441955566406
+    },
+    {
+      "image": "000017_01",
+      "additional": false,
+      "source_gt_psnr": 26.550302505493164
+    },
+    {
+      "image": "000017_02",
+      "additional": false,
+      "source_gt_psnr": 27.09477424621582
+    },
+    {
+      "image": "000017_03",
+      "additional": false,
+      "source_gt_psnr": 24.16848373413086
+    },
+    {
+      "image": "000017_04",
+      "additional": false,
+      "source_gt_psnr": 27.359119415283203
+    },
+    {
+      "image": "000017_09",
+      "additional": false,
+      "source_gt_psnr": 26.579792022705078
+    },
+    {
+      "image": "000017_10",
+      "additional": false,
+      "source_gt_psnr": 26.763301849365234
+    },
+    {
+      "image": "000018_00",
+      "additional": false,
+      "source_gt_psnr": 22.593706130981445
+    },
+    {
+      "image": "000018_01",
+      "additional": false,
+      "source_gt_psnr": 26.72060203552246
+    },
+    {
+      "image": "000018_02",
+      "additional": false,
+      "source_gt_psnr": 27.188997268676758
+    },
+    {
+      "image": "000018_03",
+      "additional": false,
+      "source_gt_psnr": 23.70709991455078
+    },
+    {
+      "image": "000018_04",
+      "additional": false,
+      "source_gt_psnr": 27.530458450317383
+    },
+    {
+      "image": "000018_09",
+      "additional": false,
+      "source_gt_psnr": 26.943578720092773
+    },
+    {
+      "image": "000018_10",
+      "additional": false,
+      "source_gt_psnr": 27.2690486907959
+    },
+    {
+      "image": "000019_00",
+      "additional": false,
+      "source_gt_psnr": 22.57657814025879
+    },
+    {
+      "image": "000019_01",
+      "additional": false,
+      "source_gt_psnr": 27.126304626464844
+    },
+    {
+      "image": "000019_02",
+      "additional": false,
+      "source_gt_psnr": 27.127197265625
+    },
+    {
+      "image": "000019_03",
+      "additional": false,
+      "source_gt_psnr": 23.26464080810547
+    },
+    {
+      "image": "000019_04",
+      "additional": false,
+      "source_gt_psnr": 27.020265579223633
+    },
+    {
+      "image": "000019_09",
+      "additional": false,
+      "source_gt_psnr": 26.768829345703125
+    },
+    {
+      "image": "000019_10",
+      "additional": false,
+      "source_gt_psnr": 27.339107513427734
+    },
+    {
+      "image": "000020_00",
+      "additional": false,
+      "source_gt_psnr": 22.030324935913086
+    },
+    {
+      "image": "000020_01",
+      "additional": false,
+      "source_gt_psnr": 26.886295318603516
+    },
+    {
+      "image": "000020_02",
+      "additional": false,
+      "source_gt_psnr": 27.010669708251953
+    },
+    {
+      "image": "000020_03",
+      "additional": false,
+      "source_gt_psnr": 22.891239166259766
+    },
+    {
+      "image": "000020_04",
+      "additional": false,
+      "source_gt_psnr": 26.793535232543945
+    },
+    {
+      "image": "000020_09",
+      "additional": false,
+      "source_gt_psnr": 26.873592376708984
+    },
+    {
+      "image": "000020_10",
+      "additional": false,
+      "source_gt_psnr": 27.1260929107666
+    },
+    {
+      "image": "000021_00",
+      "additional": false,
+      "source_gt_psnr": 23.475608825683594
+    },
+    {
+      "image": "000021_01",
+      "additional": false,
+      "source_gt_psnr": 27.106491088867188
+    },
+    {
+      "image": "000021_02",
+      "additional": false,
+      "source_gt_psnr": 27.007038116455078
+    },
+    {
+      "image": "000021_03",
+      "additional": false,
+      "source_gt_psnr": 22.915393829345703
+    },
+    {
+      "image": "000021_04",
+      "additional": false,
+      "source_gt_psnr": 26.762226104736328
+    },
+    {
+      "image": "000021_09",
+      "additional": false,
+      "source_gt_psnr": 27.176925659179688
+    },
+    {
+      "image": "000021_10",
+      "additional": false,
+      "source_gt_psnr": 26.68830108642578
+    },
+    {
+      "image": "000022_00",
+      "additional": false,
+      "source_gt_psnr": 23.35409927368164
+    },
+    {
+      "image": "000022_01",
+      "additional": false,
+      "source_gt_psnr": 26.95003890991211
+    },
+    {
+      "image": "000022_02",
+      "additional": false,
+      "source_gt_psnr": 27.241107940673828
+    },
+    {
+      "image": "000022_03",
+      "additional": false,
+      "source_gt_psnr": 23.078182220458984
+    },
+    {
+      "image": "000022_04",
+      "additional": false,
+      "source_gt_psnr": 26.775432586669922
+    },
+    {
+      "image": "000022_09",
+      "additional": false,
+      "source_gt_psnr": 27.088518142700195
+    },
+    {
+      "image": "000022_10",
+      "additional": false,
+      "source_gt_psnr": 26.54665184020996
+    },
+    {
+      "image": "000023_00",
+      "additional": false,
+      "source_gt_psnr": 23.71169090270996
+    },
+    {
+      "image": "000023_01",
+      "additional": false,
+      "source_gt_psnr": 26.680347442626953
+    },
+    {
+      "image": "000023_02",
+      "additional": false,
+      "source_gt_psnr": 26.901809692382812
+    },
+    {
+      "image": "000023_03",
+      "additional": false,
+      "source_gt_psnr": 22.775348663330078
+    },
+    {
+      "image": "000023_04",
+      "additional": false,
+      "source_gt_psnr": 27.029027938842773
+    },
+    {
+      "image": "000023_09",
+      "additional": false,
+      "source_gt_psnr": 27.21101951599121
+    },
+    {
+      "image": "000023_10",
+      "additional": false,
+      "source_gt_psnr": 26.488073348999023
+    },
+    {
+      "image": "000024_00",
+      "additional": false,
+      "source_gt_psnr": 24.485458374023438
+    },
+    {
+      "image": "000024_01",
+      "additional": false,
+      "source_gt_psnr": 26.165258407592773
+    },
+    {
+      "image": "000024_02",
+      "additional": false,
+      "source_gt_psnr": 26.67577362060547
+    },
+    {
+      "image": "000024_03",
+      "additional": false,
+      "source_gt_psnr": 22.567893981933594
+    },
+    {
+      "image": "000024_04",
+      "additional": false,
+      "source_gt_psnr": 27.051082611083984
+    },
+    {
+      "image": "000024_09",
+      "additional": false,
+      "source_gt_psnr": 27.12648582458496
+    },
+    {
+      "image": "000024_10",
+      "additional": false,
+      "source_gt_psnr": 26.342374801635742
+    },
+    {
+      "image": "000025_00",
+      "additional": false,
+      "source_gt_psnr": 24.838287353515625
+    },
+    {
+      "image": "000025_01",
+      "additional": false,
+      "source_gt_psnr": 26.03435516357422
+    },
+    {
+      "image": "000025_02",
+      "additional": false,
+      "source_gt_psnr": 26.11973762512207
+    },
+    {
+      "image": "000025_03",
+      "additional": false,
+      "source_gt_psnr": 22.445890426635742
+    },
+    {
+      "image": "000025_04",
+      "additional": false,
+      "source_gt_psnr": 26.61247444152832
+    },
+    {
+      "image": "000025_09",
+      "additional": false,
+      "source_gt_psnr": 26.991348266601562
+    },
+    {
+      "image": "000025_10",
+      "additional": false,
+      "source_gt_psnr": 26.932018280029297
+    },
+    {
+      "image": "000026_00",
+      "additional": false,
+      "source_gt_psnr": 24.01944923400879
+    },
+    {
+      "image": "000026_01",
+      "additional": false,
+      "source_gt_psnr": 26.269962310791016
+    },
+    {
+      "image": "000026_02",
+      "additional": false,
+      "source_gt_psnr": 26.4371280670166
+    },
+    {
+      "image": "000026_03",
+      "additional": false,
+      "source_gt_psnr": 23.03006935119629
+    },
+    {
+      "image": "000026_04",
+      "additional": false,
+      "source_gt_psnr": 26.8739013671875
+    },
+    {
+      "image": "000026_09",
+      "additional": false,
+      "source_gt_psnr": 26.89026641845703
+    },
+    {
+      "image": "000026_10",
+      "additional": false,
+      "source_gt_psnr": 27.70155143737793
+    },
+    {
+      "image": "000027_00",
+      "additional": false,
+      "source_gt_psnr": 25.575483322143555
+    },
+    {
+      "image": "000027_01",
+      "additional": false,
+      "source_gt_psnr": 26.319583892822266
+    },
+    {
+      "image": "000027_02",
+      "additional": false,
+      "source_gt_psnr": 26.891286849975586
+    },
+    {
+      "image": "000027_03",
+      "additional": false,
+      "source_gt_psnr": 23.739242553710938
+    },
+    {
+      "image": "000027_04",
+      "additional": false,
+      "source_gt_psnr": 27.003040313720703
+    },
+    {
+      "image": "000027_09",
+      "additional": false,
+      "source_gt_psnr": 27.09088897705078
+    },
+    {
+      "image": "000027_10",
+      "additional": false,
+      "source_gt_psnr": 28.114307403564453
+    },
+    {
+      "image": "000028_00",
+      "additional": false,
+      "source_gt_psnr": 26.15753936767578
+    },
+    {
+      "image": "000028_01",
+      "additional": false,
+      "source_gt_psnr": 26.66593360900879
+    },
+    {
+      "image": "000028_02",
+      "additional": false,
+      "source_gt_psnr": 26.803409576416016
+    },
+    {
+      "image": "000028_03",
+      "additional": false,
+      "source_gt_psnr": 24.180450439453125
+    },
+    {
+      "image": "000028_04",
+      "additional": false,
+      "source_gt_psnr": 26.74715805053711
+    },
+    {
+      "image": "000028_09",
+      "additional": false,
+      "source_gt_psnr": 27.090063095092773
+    },
+    {
+      "image": "000028_10",
+      "additional": false,
+      "source_gt_psnr": 28.324687957763672
+    },
+    {
+      "image": "000029_00",
+      "additional": false,
+      "source_gt_psnr": 26.39561653137207
+    },
+    {
+      "image": "000029_01",
+      "additional": false,
+      "source_gt_psnr": 27.046119689941406
+    },
+    {
+      "image": "000029_02",
+      "additional": false,
+      "source_gt_psnr": 26.726015090942383
+    },
+    {
+      "image": "000029_03",
+      "additional": false,
+      "source_gt_psnr": 24.98539924621582
+    },
+    {
+      "image": "000029_04",
+      "additional": false,
+      "source_gt_psnr": 27.011070251464844
+    },
+    {
+      "image": "000029_09",
+      "additional": false,
+      "source_gt_psnr": 27.299171447753906
+    },
+    {
+      "image": "000029_10",
+      "additional": false,
+      "source_gt_psnr": 28.42919158935547
+    },
+    {
+      "image": "000030_00",
+      "additional": false,
+      "source_gt_psnr": 26.552141189575195
+    },
+    {
+      "image": "000030_01",
+      "additional": false,
+      "source_gt_psnr": 27.3941593170166
+    },
+    {
+      "image": "000030_02",
+      "additional": false,
+      "source_gt_psnr": 26.676809310913086
+    },
+    {
+      "image": "000030_03",
+      "additional": false,
+      "source_gt_psnr": 26.06623649597168
+    },
+    {
+      "image": "000030_04",
+      "additional": false,
+      "source_gt_psnr": 27.371713638305664
+    },
+    {
+      "image": "000030_09",
+      "additional": false,
+      "source_gt_psnr": 27.322818756103516
+    },
+    {
+      "image": "000030_10",
+      "additional": false,
+      "source_gt_psnr": 28.57745933532715
+    },
+    {
+      "image": "000031_00",
+      "additional": false,
+      "source_gt_psnr": 25.82537078857422
+    },
+    {
+      "image": "000031_01",
+      "additional": false,
+      "source_gt_psnr": 27.440855026245117
+    },
+    {
+      "image": "000031_02",
+      "additional": false,
+      "source_gt_psnr": 26.845691680908203
+    },
+    {
+      "image": "000031_03",
+      "additional": false,
+      "source_gt_psnr": 26.378190994262695
+    },
+    {
+      "image": "000031_04",
+      "additional": false,
+      "source_gt_psnr": 27.312986373901367
+    },
+    {
+      "image": "000031_09",
+      "additional": false,
+      "source_gt_psnr": 27.386680603027344
+    },
+    {
+      "image": "000031_10",
+      "additional": false,
+      "source_gt_psnr": 28.479217529296875
+    },
+    {
+      "image": "000032_00",
+      "additional": false,
+      "source_gt_psnr": 24.86844825744629
+    },
+    {
+      "image": "000032_01",
+      "additional": false,
+      "source_gt_psnr": 27.0908203125
+    },
+    {
+      "image": "000032_02",
+      "additional": false,
+      "source_gt_psnr": 26.60433006286621
+    },
+    {
+      "image": "000032_03",
+      "additional": false,
+      "source_gt_psnr": 26.343631744384766
+    },
+    {
+      "image": "000032_04",
+      "additional": false,
+      "source_gt_psnr": 27.219449996948242
+    },
+    {
+      "image": "000032_09",
+      "additional": false,
+      "source_gt_psnr": 27.0968017578125
+    },
+    {
+      "image": "000032_10",
+      "additional": false,
+      "source_gt_psnr": 28.273784637451172
+    },
+    {
+      "image": "000033_00",
+      "additional": false,
+      "source_gt_psnr": 23.578214645385742
+    },
+    {
+      "image": "000033_01",
+      "additional": false,
+      "source_gt_psnr": 26.752683639526367
+    },
+    {
+      "image": "000033_02",
+      "additional": false,
+      "source_gt_psnr": 26.662893295288086
+    },
+    {
+      "image": "000033_03",
+      "additional": false,
+      "source_gt_psnr": 24.909774780273438
+    },
+    {
+      "image": "000033_04",
+      "additional": false,
+      "source_gt_psnr": 26.998796463012695
+    },
+    {
+      "image": "000033_09",
+      "additional": false,
+      "source_gt_psnr": 26.99352264404297
+    },
+    {
+      "image": "000033_10",
+      "additional": false,
+      "source_gt_psnr": 28.017309188842773
+    },
+    {
+      "image": "000034_00",
+      "additional": false,
+      "source_gt_psnr": 23.94918441772461
+    },
+    {
+      "image": "000034_01",
+      "additional": false,
+      "source_gt_psnr": 26.8580322265625
+    },
+    {
+      "image": "000034_02",
+      "additional": false,
+      "source_gt_psnr": 26.707500457763672
+    },
+    {
+      "image": "000034_03",
+      "additional": false,
+      "source_gt_psnr": 24.487876892089844
+    },
+    {
+      "image": "000034_04",
+      "additional": false,
+      "source_gt_psnr": 27.173534393310547
+    },
+    {
+      "image": "000034_09",
+      "additional": false,
+      "source_gt_psnr": 26.93568992614746
+    },
+    {
+      "image": "000034_10",
+      "additional": false,
+      "source_gt_psnr": 27.598533630371094
+    },
+    {
+      "image": "000035_00",
+      "additional": false,
+      "source_gt_psnr": 23.687076568603516
+    },
+    {
+      "image": "000035_01",
+      "additional": false,
+      "source_gt_psnr": 26.3345947265625
+    },
+    {
+      "image": "000035_02",
+      "additional": false,
+      "source_gt_psnr": 26.796417236328125
+    },
+    {
+      "image": "000035_03",
+      "additional": false,
+      "source_gt_psnr": 24.059621810913086
+    },
+    {
+      "image": "000035_04",
+      "additional": false,
+      "source_gt_psnr": 27.255151748657227
+    },
+    {
+      "image": "000035_09",
+      "additional": false,
+      "source_gt_psnr": 27.27828025817871
+    },
+    {
+      "image": "000035_10",
+      "additional": false,
+      "source_gt_psnr": 27.484886169433594
+    },
+    {
+      "image": "000036_00",
+      "additional": false,
+      "source_gt_psnr": 23.75779914855957
+    },
+    {
+      "image": "000036_01",
+      "additional": false,
+      "source_gt_psnr": 26.026697158813477
+    },
+    {
+      "image": "000036_02",
+      "additional": false,
+      "source_gt_psnr": 26.542465209960938
+    },
+    {
+      "image": "000036_03",
+      "additional": false,
+      "source_gt_psnr": 23.882558822631836
+    },
+    {
+      "image": "000036_04",
+      "additional": false,
+      "source_gt_psnr": 27.214073181152344
+    },
+    {
+      "image": "000036_09",
+      "additional": false,
+      "source_gt_psnr": 27.291032791137695
+    },
+    {
+      "image": "000036_10",
+      "additional": false,
+      "source_gt_psnr": 27.42849349975586
+    },
+    {
+      "image": "000037_00",
+      "additional": false,
+      "source_gt_psnr": 23.6221866607666
+    },
+    {
+      "image": "000037_01",
+      "additional": false,
+      "source_gt_psnr": 25.914371490478516
+    },
+    {
+      "image": "000037_02",
+      "additional": false,
+      "source_gt_psnr": 26.38916015625
+    },
+    {
+      "image": "000037_03",
+      "additional": false,
+      "source_gt_psnr": 24.11637306213379
+    },
+    {
+      "image": "000037_04",
+      "additional": false,
+      "source_gt_psnr": 27.459495544433594
+    },
+    {
+      "image": "000037_09",
+      "additional": false,
+      "source_gt_psnr": 27.33908462524414
+    },
+    {
+      "image": "000037_10",
+      "additional": false,
+      "source_gt_psnr": 27.83049774169922
+    },
+    {
+      "image": "000038_00",
+      "additional": false,
+      "source_gt_psnr": 24.076904296875
+    },
+    {
+      "image": "000038_01",
+      "additional": false,
+      "source_gt_psnr": 25.81032943725586
+    },
+    {
+      "image": "000038_02",
+      "additional": false,
+      "source_gt_psnr": 26.176403045654297
+    },
+    {
+      "image": "000038_03",
+      "additional": false,
+      "source_gt_psnr": 24.155414581298828
+    },
+    {
+      "image": "000038_04",
+      "additional": false,
+      "source_gt_psnr": 27.690898895263672
+    },
+    {
+      "image": "000038_09",
+      "additional": false,
+      "source_gt_psnr": 27.116436004638672
+    },
+    {
+      "image": "000038_10",
+      "additional": false,
+      "source_gt_psnr": 28.069000244140625
+    },
+    {
+      "image": "000039_00",
+      "additional": false,
+      "source_gt_psnr": 23.551597595214844
+    },
+    {
+      "image": "000039_01",
+      "additional": false,
+      "source_gt_psnr": 25.994346618652344
+    },
+    {
+      "image": "000039_02",
+      "additional": false,
+      "source_gt_psnr": 25.76871681213379
+    },
+    {
+      "image": "000039_03",
+      "additional": false,
+      "source_gt_psnr": 24.518218994140625
+    },
+    {
+      "image": "000039_04",
+      "additional": false,
+      "source_gt_psnr": 27.536109924316406
+    },
+    {
+      "image": "000039_09",
+      "additional": false,
+      "source_gt_psnr": 26.980350494384766
+    },
+    {
+      "image": "000039_10",
+      "additional": false,
+      "source_gt_psnr": 28.209409713745117
+    },
+    {
+      "image": "000040_00",
+      "additional": false,
+      "source_gt_psnr": 23.676939010620117
+    },
+    {
+      "image": "000040_01",
+      "additional": false,
+      "source_gt_psnr": 25.90806007385254
+    },
+    {
+      "image": "000040_02",
+      "additional": false,
+      "source_gt_psnr": 25.75771713256836
+    },
+    {
+      "image": "000040_03",
+      "additional": false,
+      "source_gt_psnr": 24.482114791870117
+    },
+    {
+      "image": "000040_04",
+      "additional": false,
+      "source_gt_psnr": 27.022188186645508
+    },
+    {
+      "image": "000040_09",
+      "additional": false,
+      "source_gt_psnr": 26.811115264892578
+    },
+    {
+      "image": "000040_10",
+      "additional": false,
+      "source_gt_psnr": 28.177644729614258
+    },
+    {
+      "image": "000041_00",
+      "additional": false,
+      "source_gt_psnr": 23.068470001220703
+    },
+    {
+      "image": "000041_01",
+      "additional": false,
+      "source_gt_psnr": 26.109331130981445
+    },
+    {
+      "image": "000041_02",
+      "additional": false,
+      "source_gt_psnr": 25.848302841186523
+    },
+    {
+      "image": "000041_03",
+      "additional": false,
+      "source_gt_psnr": 24.1610050201416
+    },
+    {
+      "image": "000041_04",
+      "additional": false,
+      "source_gt_psnr": 26.86351776123047
+    },
+    {
+      "image": "000041_09",
+      "additional": false,
+      "source_gt_psnr": 26.754873275756836
+    },
+    {
+      "image": "000041_10",
+      "additional": false,
+      "source_gt_psnr": 27.798559188842773
+    },
+    {
+      "image": "000042_00",
+      "additional": false,
+      "source_gt_psnr": 23.00469398498535
+    },
+    {
+      "image": "000042_01",
+      "additional": false,
+      "source_gt_psnr": 26.18922233581543
+    },
+    {
+      "image": "000042_02",
+      "additional": false,
+      "source_gt_psnr": 25.9627685546875
+    },
+    {
+      "image": "000042_03",
+      "additional": false,
+      "source_gt_psnr": 23.26103973388672
+    },
+    {
+      "image": "000042_04",
+      "additional": false,
+      "source_gt_psnr": 26.90048599243164
+    },
+    {
+      "image": "000042_09",
+      "additional": false,
+      "source_gt_psnr": 26.80284309387207
+    },
+    {
+      "image": "000042_10",
+      "additional": false,
+      "source_gt_psnr": 27.547990798950195
+    },
+    {
+      "image": "000043_00",
+      "additional": false,
+      "source_gt_psnr": 23.410003662109375
+    },
+    {
+      "image": "000043_01",
+      "additional": false,
+      "source_gt_psnr": 26.391218185424805
+    },
+    {
+      "image": "000043_02",
+      "additional": false,
+      "source_gt_psnr": 26.025774002075195
+    },
+    {
+      "image": "000043_03",
+      "additional": false,
+      "source_gt_psnr": 22.909095764160156
+    },
+    {
+      "image": "000043_04",
+      "additional": false,
+      "source_gt_psnr": 26.801944732666016
+    },
+    {
+      "image": "000043_09",
+      "additional": false,
+      "source_gt_psnr": 26.92418098449707
+    },
+    {
+      "image": "000043_10",
+      "additional": false,
+      "source_gt_psnr": 27.252004623413086
+    },
+    {
+      "image": "000044_00",
+      "additional": false,
+      "source_gt_psnr": 23.807098388671875
+    },
+    {
+      "image": "000044_01",
+      "additional": false,
+      "source_gt_psnr": 26.375385284423828
+    },
+    {
+      "image": "000044_02",
+      "additional": false,
+      "source_gt_psnr": 26.158767700195312
+    },
+    {
+      "image": "000044_03",
+      "additional": false,
+      "source_gt_psnr": 23.063426971435547
+    },
+    {
+      "image": "000044_04",
+      "additional": false,
+      "source_gt_psnr": 26.897438049316406
+    },
+    {
+      "image": "000044_09",
+      "additional": false,
+      "source_gt_psnr": 26.710041046142578
+    },
+    {
+      "image": "000044_10",
+      "additional": false,
+      "source_gt_psnr": 27.117477416992188
+    },
+    {
+      "image": "000045_00",
+      "additional": false,
+      "source_gt_psnr": 24.381887435913086
+    },
+    {
+      "image": "000045_01",
+      "additional": false,
+      "source_gt_psnr": 26.251487731933594
+    },
+    {
+      "image": "000045_02",
+      "additional": false,
+      "source_gt_psnr": 26.047155380249023
+    },
+    {
+      "image": "000045_03",
+      "additional": false,
+      "source_gt_psnr": 23.844120025634766
+    },
+    {
+      "image": "000045_04",
+      "additional": false,
+      "source_gt_psnr": 27.2420711517334
+    },
+    {
+      "image": "000045_09",
+      "additional": false,
+      "source_gt_psnr": 26.605792999267578
+    },
+    {
+      "image": "000045_10",
+      "additional": false,
+      "source_gt_psnr": 27.015478134155273
+    },
+    {
+      "image": "000046_00",
+      "additional": false,
+      "source_gt_psnr": 24.443281173706055
+    },
+    {
+      "image": "000046_01",
+      "additional": false,
+      "source_gt_psnr": 25.813190460205078
+    },
+    {
+      "image": "000046_02",
+      "additional": false,
+      "source_gt_psnr": 26.251508712768555
+    },
+    {
+      "image": "000046_03",
+      "additional": false,
+      "source_gt_psnr": 24.392778396606445
+    },
+    {
+      "image": "000046_04",
+      "additional": false,
+      "source_gt_psnr": 27.08885383605957
+    },
+    {
+      "image": "000046_09",
+      "additional": false,
+      "source_gt_psnr": 26.571500778198242
+    },
+    {
+      "image": "000046_10",
+      "additional": false,
+      "source_gt_psnr": 27.067039489746094
+    },
+    {
+      "image": "000047_00",
+      "additional": false,
+      "source_gt_psnr": 24.176652908325195
+    },
+    {
+      "image": "000047_01",
+      "additional": false,
+      "source_gt_psnr": 25.562847137451172
+    },
+    {
+      "image": "000047_02",
+      "additional": false,
+      "source_gt_psnr": 26.02595329284668
+    },
+    {
+      "image": "000047_03",
+      "additional": false,
+      "source_gt_psnr": 24.755966186523438
+    },
+    {
+      "image": "000047_04",
+      "additional": false,
+      "source_gt_psnr": 27.11989402770996
+    },
+    {
+      "image": "000047_09",
+      "additional": false,
+      "source_gt_psnr": 26.619565963745117
+    },
+    {
+      "image": "000047_10",
+      "additional": false,
+      "source_gt_psnr": 26.91829490661621
+    },
+    {
+      "image": "000048_00",
+      "additional": false,
+      "source_gt_psnr": 24.056011199951172
+    },
+    {
+      "image": "000048_01",
+      "additional": false,
+      "source_gt_psnr": 25.367929458618164
+    },
+    {
+      "image": "000048_02",
+      "additional": false,
+      "source_gt_psnr": 26.103225708007812
+    },
+    {
+      "image": "000048_03",
+      "additional": false,
+      "source_gt_psnr": 25.1368350982666
+    },
+    {
+      "image": "000048_04",
+      "additional": false,
+      "source_gt_psnr": 27.068422317504883
+    },
+    {
+      "image": "000048_09",
+      "additional": false,
+      "source_gt_psnr": 26.726408004760742
+    },
+    {
+      "image": "000048_10",
+      "additional": false,
+      "source_gt_psnr": 27.239208221435547
+    },
+    {
+      "image": "000049_00",
+      "additional": false,
+      "source_gt_psnr": 24.082841873168945
+    },
+    {
+      "image": "000049_01",
+      "additional": false,
+      "source_gt_psnr": 25.3006591796875
+    },
+    {
+      "image": "000049_02",
+      "additional": false,
+      "source_gt_psnr": 26.144031524658203
+    },
+    {
+      "image": "000049_03",
+      "additional": false,
+      "source_gt_psnr": 24.74364471435547
+    },
+    {
+      "image": "000049_04",
+      "additional": false,
+      "source_gt_psnr": 27.041793823242188
+    },
+    {
+      "image": "000049_09",
+      "additional": false,
+      "source_gt_psnr": 26.809099197387695
+    },
+    {
+      "image": "000049_10",
+      "additional": false,
+      "source_gt_psnr": 27.407737731933594
+    },
+    {
+      "image": "000050_00",
+      "additional": false,
+      "source_gt_psnr": 23.554950714111328
+    },
+    {
+      "image": "000050_01",
+      "additional": false,
+      "source_gt_psnr": 25.102617263793945
+    },
+    {
+      "image": "000050_02",
+      "additional": false,
+      "source_gt_psnr": 26.105792999267578
+    },
+    {
+      "image": "000050_03",
+      "additional": false,
+      "source_gt_psnr": 23.698110580444336
+    },
+    {
+      "image": "000050_04",
+      "additional": false,
+      "source_gt_psnr": 27.07912254333496
+    },
+    {
+      "image": "000050_09",
+      "additional": false,
+      "source_gt_psnr": 26.841562271118164
+    },
+    {
+      "image": "000050_10",
+      "additional": false,
+      "source_gt_psnr": 27.552871704101562
+    },
+    {
+      "image": "000051_00",
+      "additional": false,
+      "source_gt_psnr": 23.567626953125
+    },
+    {
+      "image": "000051_01",
+      "additional": false,
+      "source_gt_psnr": 24.96902084350586
+    },
+    {
+      "image": "000051_02",
+      "additional": false,
+      "source_gt_psnr": 26.09709930419922
+    },
+    {
+      "image": "000051_03",
+      "additional": false,
+      "source_gt_psnr": 23.664091110229492
+    },
+    {
+      "image": "000051_04",
+      "additional": false,
+      "source_gt_psnr": 26.786895751953125
+    },
+    {
+      "image": "000051_09",
+      "additional": false,
+      "source_gt_psnr": 26.802654266357422
+    },
+    {
+      "image": "000051_10",
+      "additional": false,
+      "source_gt_psnr": 27.43436050415039
+    },
+    {
+      "image": "000052_00",
+      "additional": false,
+      "source_gt_psnr": 24.173803329467773
+    },
+    {
+      "image": "000052_01",
+      "additional": false,
+      "source_gt_psnr": 24.946941375732422
+    },
+    {
+      "image": "000052_02",
+      "additional": false,
+      "source_gt_psnr": 25.92041015625
+    },
+    {
+      "image": "000052_03",
+      "additional": false,
+      "source_gt_psnr": 24.241064071655273
+    },
+    {
+      "image": "000052_04",
+      "additional": false,
+      "source_gt_psnr": 26.669178009033203
+    },
+    {
+      "image": "000052_09",
+      "additional": false,
+      "source_gt_psnr": 26.88471031188965
+    },
+    {
+      "image": "000052_10",
+      "additional": false,
+      "source_gt_psnr": 27.260454177856445
+    },
+    {
+      "image": "000053_00",
+      "additional": false,
+      "source_gt_psnr": 24.877727508544922
+    },
+    {
+      "image": "000053_01",
+      "additional": false,
+      "source_gt_psnr": 24.73694610595703
+    },
+    {
+      "image": "000053_02",
+      "additional": false,
+      "source_gt_psnr": 25.97698402404785
+    },
+    {
+      "image": "000053_03",
+      "additional": false,
+      "source_gt_psnr": 24.7437686920166
+    },
+    {
+      "image": "000053_04",
+      "additional": false,
+      "source_gt_psnr": 26.652008056640625
+    },
+    {
+      "image": "000053_09",
+      "additional": false,
+      "source_gt_psnr": 26.879703521728516
+    },
+    {
+      "image": "000053_10",
+      "additional": false,
+      "source_gt_psnr": 27.139978408813477
+    },
+    {
+      "image": "000054_00",
+      "additional": false,
+      "source_gt_psnr": 24.666046142578125
+    },
+    {
+      "image": "000054_01",
+      "additional": false,
+      "source_gt_psnr": 24.699169158935547
+    },
+    {
+      "image": "000054_02",
+      "additional": false,
+      "source_gt_psnr": 25.842897415161133
+    },
+    {
+      "image": "000054_03",
+      "additional": false,
+      "source_gt_psnr": 24.92083740234375
+    },
+    {
+      "image": "000054_04",
+      "additional": false,
+      "source_gt_psnr": 26.80206298828125
+    },
+    {
+      "image": "000054_09",
+      "additional": false,
+      "source_gt_psnr": 26.87187385559082
+    },
+    {
+      "image": "000054_10",
+      "additional": false,
+      "source_gt_psnr": 27.175216674804688
+    },
+    {
+      "image": "000055_00",
+      "additional": false,
+      "source_gt_psnr": 24.49580955505371
+    },
+    {
+      "image": "000055_01",
+      "additional": false,
+      "source_gt_psnr": 24.998088836669922
+    },
+    {
+      "image": "000055_02",
+      "additional": false,
+      "source_gt_psnr": 25.885498046875
+    },
+    {
+      "image": "000055_03",
+      "additional": false,
+      "source_gt_psnr": 25.426513671875
+    },
+    {
+      "image": "000055_04",
+      "additional": false,
+      "source_gt_psnr": 26.75201416015625
+    },
+    {
+      "image": "000055_09",
+      "additional": false,
+      "source_gt_psnr": 26.751995086669922
+    },
+    {
+      "image": "000055_10",
+      "additional": false,
+      "source_gt_psnr": 27.290813446044922
+    },
+    {
+      "image": "000056_00",
+      "additional": false,
+      "source_gt_psnr": 24.178848266601562
+    },
+    {
+      "image": "000056_01",
+      "additional": false,
+      "source_gt_psnr": 25.375102996826172
+    },
+    {
+      "image": "000056_02",
+      "additional": false,
+      "source_gt_psnr": 26.032203674316406
+    },
+    {
+      "image": "000056_03",
+      "additional": false,
+      "source_gt_psnr": 25.266027450561523
+    },
+    {
+      "image": "000056_04",
+      "additional": false,
+      "source_gt_psnr": 26.72580337524414
+    },
+    {
+      "image": "000056_09",
+      "additional": false,
+      "source_gt_psnr": 26.64287567138672
+    },
+    {
+      "image": "000056_10",
+      "additional": false,
+      "source_gt_psnr": 27.49905014038086
+    },
+    {
+      "image": "000057_00",
+      "additional": false,
+      "source_gt_psnr": 23.73468780517578
+    },
+    {
+      "image": "000057_01",
+      "additional": false,
+      "source_gt_psnr": 25.82717514038086
+    },
+    {
+      "image": "000057_02",
+      "additional": false,
+      "source_gt_psnr": 26.072139739990234
+    },
+    {
+      "image": "000057_03",
+      "additional": false,
+      "source_gt_psnr": 24.8040771484375
+    },
+    {
+      "image": "000057_04",
+      "additional": false,
+      "source_gt_psnr": 26.885385513305664
+    },
+    {
+      "image": "000057_09",
+      "additional": false,
+      "source_gt_psnr": 26.558124542236328
+    },
+    {
+      "image": "000057_10",
+      "additional": false,
+      "source_gt_psnr": 27.597095489501953
+    },
+    {
+      "image": "000058_00",
+      "additional": false,
+      "source_gt_psnr": 23.87688446044922
+    },
+    {
+      "image": "000058_01",
+      "additional": false,
+      "source_gt_psnr": 26.128862380981445
+    },
+    {
+      "image": "000058_02",
+      "additional": false,
+      "source_gt_psnr": 25.978567123413086
+    },
+    {
+      "image": "000058_03",
+      "additional": false,
+      "source_gt_psnr": 24.09531021118164
+    },
+    {
+      "image": "000058_04",
+      "additional": false,
+      "source_gt_psnr": 26.74201774597168
+    },
+    {
+      "image": "000058_09",
+      "additional": false,
+      "source_gt_psnr": 26.64046859741211
+    },
+    {
+      "image": "000058_10",
+      "additional": false,
+      "source_gt_psnr": 27.404560089111328
+    },
+    {
+      "image": "000059_00",
+      "additional": false,
+      "source_gt_psnr": 23.6577205657959
+    },
+    {
+      "image": "000059_01",
+      "additional": false,
+      "source_gt_psnr": 26.253822326660156
+    },
+    {
+      "image": "000059_02",
+      "additional": false,
+      "source_gt_psnr": 26.06350326538086
+    },
+    {
+      "image": "000059_03",
+      "additional": false,
+      "source_gt_psnr": 24.236587524414062
+    },
+    {
+      "image": "000059_04",
+      "additional": false,
+      "source_gt_psnr": 26.864585876464844
+    },
+    {
+      "image": "000059_09",
+      "additional": false,
+      "source_gt_psnr": 26.58417510986328
+    },
+    {
+      "image": "000059_10",
+      "additional": false,
+      "source_gt_psnr": 27.544586181640625
+    },
+    {
+      "image": "000060_00",
+      "additional": false,
+      "source_gt_psnr": 24.526107788085938
+    },
+    {
+      "image": "000060_01",
+      "additional": false,
+      "source_gt_psnr": 26.12371063232422
+    },
+    {
+      "image": "000060_02",
+      "additional": false,
+      "source_gt_psnr": 26.134319305419922
+    },
+    {
+      "image": "000060_03",
+      "additional": false,
+      "source_gt_psnr": 24.585268020629883
+    },
+    {
+      "image": "000060_04",
+      "additional": false,
+      "source_gt_psnr": 27.14200210571289
+    },
+    {
+      "image": "000060_09",
+      "additional": false,
+      "source_gt_psnr": 26.422231674194336
+    },
+    {
+      "image": "000060_10",
+      "additional": false,
+      "source_gt_psnr": 27.53422737121582
+    },
+    {
+      "image": "000061_00",
+      "additional": false,
+      "source_gt_psnr": 25.03339958190918
+    },
+    {
+      "image": "000061_01",
+      "additional": false,
+      "source_gt_psnr": 26.266164779663086
+    },
+    {
+      "image": "000061_02",
+      "additional": false,
+      "source_gt_psnr": 25.8375244140625
+    },
+    {
+      "image": "000061_03",
+      "additional": false,
+      "source_gt_psnr": 24.659648895263672
+    },
+    {
+      "image": "000061_04",
+      "additional": false,
+      "source_gt_psnr": 27.24931526184082
+    },
+    {
+      "image": "000061_09",
+      "additional": false,
+      "source_gt_psnr": 26.407930374145508
+    },
+    {
+      "image": "000061_10",
+      "additional": false,
+      "source_gt_psnr": 27.63501739501953
+    },
+    {
+      "image": "000062_00",
+      "additional": false,
+      "source_gt_psnr": 26.284685134887695
+    },
+    {
+      "image": "000062_01",
+      "additional": false,
+      "source_gt_psnr": 26.13979148864746
+    },
+    {
+      "image": "000062_02",
+      "additional": false,
+      "source_gt_psnr": 25.798568725585938
+    },
+    {
+      "image": "000062_03",
+      "additional": false,
+      "source_gt_psnr": 25.487611770629883
+    },
+    {
+      "image": "000062_04",
+      "additional": false,
+      "source_gt_psnr": 27.20208168029785
+    },
+    {
+      "image": "000062_09",
+      "additional": false,
+      "source_gt_psnr": 26.102113723754883
+    },
+    {
+      "image": "000062_10",
+      "additional": false,
+      "source_gt_psnr": 27.789785385131836
+    },
+    {
+      "image": "000063_00",
+      "additional": false,
+      "source_gt_psnr": 26.0831298828125
+    },
+    {
+      "image": "000063_01",
+      "additional": false,
+      "source_gt_psnr": 26.201416015625
+    },
+    {
+      "image": "000063_02",
+      "additional": false,
+      "source_gt_psnr": 25.737993240356445
+    },
+    {
+      "image": "000063_03",
+      "additional": false,
+      "source_gt_psnr": 25.680028915405273
+    },
+    {
+      "image": "000063_04",
+      "additional": false,
+      "source_gt_psnr": 26.865739822387695
+    },
+    {
+      "image": "000063_09",
+      "additional": false,
+      "source_gt_psnr": 26.08834457397461
+    },
+    {
+      "image": "000063_10",
+      "additional": false,
+      "source_gt_psnr": 28.009492874145508
+    },
+    {
+      "image": "000064_00",
+      "additional": false,
+      "source_gt_psnr": 26.005462646484375
+    },
+    {
+      "image": "000064_01",
+      "additional": false,
+      "source_gt_psnr": 26.196748733520508
+    },
+    {
+      "image": "000064_02",
+      "additional": false,
+      "source_gt_psnr": 25.565399169921875
+    },
+    {
+      "image": "000064_03",
+      "additional": false,
+      "source_gt_psnr": 25.663467407226562
+    },
+    {
+      "image": "000064_04",
+      "additional": false,
+      "source_gt_psnr": 26.486705780029297
+    },
+    {
+      "image": "000064_09",
+      "additional": false,
+      "source_gt_psnr": 26.100017547607422
+    },
+    {
+      "image": "000064_10",
+      "additional": false,
+      "source_gt_psnr": 28.281028747558594
+    },
+    {
+      "image": "000065_00",
+      "additional": false,
+      "source_gt_psnr": 25.883529663085938
+    },
+    {
+      "image": "000065_01",
+      "additional": false,
+      "source_gt_psnr": 26.155078887939453
+    },
+    {
+      "image": "000065_02",
+      "additional": false,
+      "source_gt_psnr": 25.54471778869629
+    },
+    {
+      "image": "000065_03",
+      "additional": false,
+      "source_gt_psnr": 25.711088180541992
+    },
+    {
+      "image": "000065_04",
+      "additional": false,
+      "source_gt_psnr": 26.35321044921875
+    },
+    {
+      "image": "000065_09",
+      "additional": false,
+      "source_gt_psnr": 26.188907623291016
+    },
+    {
+      "image": "000065_10",
+      "additional": false,
+      "source_gt_psnr": 28.187763214111328
+    },
+    {
+      "image": "000066_00",
+      "additional": false,
+      "source_gt_psnr": 25.328596115112305
+    },
+    {
+      "image": "000066_01",
+      "additional": false,
+      "source_gt_psnr": 26.29885482788086
+    },
+    {
+      "image": "000066_02",
+      "additional": false,
+      "source_gt_psnr": 25.320425033569336
+    },
+    {
+      "image": "000066_03",
+      "additional": false,
+      "source_gt_psnr": 25.458789825439453
+    },
+    {
+      "image": "000066_04",
+      "additional": false,
+      "source_gt_psnr": 26.17531967163086
+    },
+    {
+      "image": "000066_09",
+      "additional": false,
+      "source_gt_psnr": 26.29356575012207
+    },
+    {
+      "image": "000066_10",
+      "additional": false,
+      "source_gt_psnr": 28.210575103759766
+    },
+    {
+      "image": "000067_00",
+      "additional": false,
+      "source_gt_psnr": 25.500186920166016
+    },
+    {
+      "image": "000067_01",
+      "additional": false,
+      "source_gt_psnr": 26.716209411621094
+    },
+    {
+      "image": "000067_02",
+      "additional": false,
+      "source_gt_psnr": 25.187788009643555
+    },
+    {
+      "image": "000067_03",
+      "additional": false,
+      "source_gt_psnr": 25.06015396118164
+    },
+    {
+      "image": "000067_04",
+      "additional": false,
+      "source_gt_psnr": 26.52458953857422
+    },
+    {
+      "image": "000067_09",
+      "additional": false,
+      "source_gt_psnr": 26.3257999420166
+    },
+    {
+      "image": "000067_10",
+      "additional": false,
+      "source_gt_psnr": 28.151737213134766
+    },
+    {
+      "image": "000068_00",
+      "additional": false,
+      "source_gt_psnr": 25.570459365844727
+    },
+    {
+      "image": "000068_01",
+      "additional": false,
+      "source_gt_psnr": 27.03984832763672
+    },
+    {
+      "image": "000068_02",
+      "additional": false,
+      "source_gt_psnr": 24.992725372314453
+    },
+    {
+      "image": "000068_03",
+      "additional": false,
+      "source_gt_psnr": 24.76152801513672
+    },
+    {
+      "image": "000068_04",
+      "additional": false,
+      "source_gt_psnr": 26.531475067138672
+    },
+    {
+      "image": "000068_09",
+      "additional": false,
+      "source_gt_psnr": 26.29939842224121
+    },
+    {
+      "image": "000068_10",
+      "additional": false,
+      "source_gt_psnr": 28.38282585144043
+    },
+    {
+      "image": "000069_00",
+      "additional": false,
+      "source_gt_psnr": 22.582462310791016
+    },
+    {
+      "image": "000069_01",
+      "additional": false,
+      "source_gt_psnr": 27.132678985595703
+    },
+    {
+      "image": "000069_02",
+      "additional": false,
+      "source_gt_psnr": 24.852867126464844
+    },
+    {
+      "image": "000069_03",
+      "additional": false,
+      "source_gt_psnr": 22.974475860595703
+    },
+    {
+      "image": "000069_04",
+      "additional": false,
+      "source_gt_psnr": 26.512948989868164
+    },
+    {
+      "image": "000069_09",
+      "additional": false,
+      "source_gt_psnr": 26.39984130859375
+    },
+    {
+      "image": "000069_10",
+      "additional": false,
+      "source_gt_psnr": 28.116714477539062
+    },
+    {
+      "image": "000070_00",
+      "additional": false,
+      "source_gt_psnr": 22.978832244873047
+    },
+    {
+      "image": "000070_01",
+      "additional": false,
+      "source_gt_psnr": 27.416851043701172
+    },
+    {
+      "image": "000070_02",
+      "additional": false,
+      "source_gt_psnr": 24.694713592529297
+    },
+    {
+      "image": "000070_03",
+      "additional": false,
+      "source_gt_psnr": 22.212074279785156
+    },
+    {
+      "image": "000070_04",
+      "additional": false,
+      "source_gt_psnr": 26.376935958862305
+    },
+    {
+      "image": "000070_09",
+      "additional": false,
+      "source_gt_psnr": 26.560375213623047
+    },
+    {
+      "image": "000070_10",
+      "additional": false,
+      "source_gt_psnr": 27.512065887451172
+    },
+    {
+      "image": "000071_00",
+      "additional": false,
+      "source_gt_psnr": 22.682218551635742
+    },
+    {
+      "image": "000071_01",
+      "additional": false,
+      "source_gt_psnr": 27.56930923461914
+    },
+    {
+      "image": "000071_02",
+      "additional": false,
+      "source_gt_psnr": 24.461849212646484
+    },
+    {
+      "image": "000071_03",
+      "additional": false,
+      "source_gt_psnr": 20.219348907470703
+    },
+    {
+      "image": "000071_04",
+      "additional": false,
+      "source_gt_psnr": 25.910717010498047
+    },
+    {
+      "image": "000071_09",
+      "additional": false,
+      "source_gt_psnr": 26.795862197875977
+    },
+    {
+      "image": "000071_10",
+      "additional": false,
+      "source_gt_psnr": 26.984975814819336
+    },
+    {
+      "image": "000072_00",
+      "additional": false,
+      "source_gt_psnr": 23.379940032958984
+    },
+    {
+      "image": "000072_01",
+      "additional": false,
+      "source_gt_psnr": 27.863340377807617
+    },
+    {
+      "image": "000072_02",
+      "additional": false,
+      "source_gt_psnr": 24.381649017333984
+    },
+    {
+      "image": "000072_03",
+      "additional": false,
+      "source_gt_psnr": 20.299558639526367
+    },
+    {
+      "image": "000072_04",
+      "additional": false,
+      "source_gt_psnr": 25.60685157775879
+    },
+    {
+      "image": "000072_09",
+      "additional": false,
+      "source_gt_psnr": 26.686880111694336
+    },
+    {
+      "image": "000072_10",
+      "additional": false,
+      "source_gt_psnr": 26.920291900634766
+    },
+    {
+      "image": "000073_00",
+      "additional": false,
+      "source_gt_psnr": 25.508956909179688
+    },
+    {
+      "image": "000073_01",
+      "additional": false,
+      "source_gt_psnr": 28.161170959472656
+    },
+    {
+      "image": "000073_02",
+      "additional": false,
+      "source_gt_psnr": 24.637401580810547
+    },
+    {
+      "image": "000073_03",
+      "additional": false,
+      "source_gt_psnr": 21.948339462280273
+    },
+    {
+      "image": "000073_04",
+      "additional": false,
+      "source_gt_psnr": 25.75596046447754
+    },
+    {
+      "image": "000073_09",
+      "additional": false,
+      "source_gt_psnr": 26.4898681640625
+    },
+    {
+      "image": "000073_10",
+      "additional": false,
+      "source_gt_psnr": 26.92024040222168
+    },
+    {
+      "image": "000074_00",
+      "additional": false,
+      "source_gt_psnr": 26.698253631591797
+    },
+    {
+      "image": "000074_01",
+      "additional": false,
+      "source_gt_psnr": 28.47775650024414
+    },
+    {
+      "image": "000074_02",
+      "additional": false,
+      "source_gt_psnr": 24.486474990844727
+    },
+    {
+      "image": "000074_03",
+      "additional": false,
+      "source_gt_psnr": 24.780805587768555
+    },
+    {
+      "image": "000074_04",
+      "additional": false,
+      "source_gt_psnr": 25.539810180664062
+    },
+    {
+      "image": "000074_09",
+      "additional": false,
+      "source_gt_psnr": 26.877445220947266
+    },
+    {
+      "image": "000074_10",
+      "additional": false,
+      "source_gt_psnr": 27.126033782958984
+    },
+    {
+      "image": "000075_00",
+      "additional": false,
+      "source_gt_psnr": 23.470458984375
+    },
+    {
+      "image": "000075_01",
+      "additional": false,
+      "source_gt_psnr": 28.714200973510742
+    },
+    {
+      "image": "000075_02",
+      "additional": false,
+      "source_gt_psnr": 24.69222640991211
+    },
+    {
+      "image": "000075_03",
+      "additional": false,
+      "source_gt_psnr": 23.20000648498535
+    },
+    {
+      "image": "000075_04",
+      "additional": false,
+      "source_gt_psnr": 25.62284278869629
+    },
+    {
+      "image": "000075_09",
+      "additional": false,
+      "source_gt_psnr": 26.819551467895508
+    },
+    {
+      "image": "000075_10",
+      "additional": false,
+      "source_gt_psnr": 27.478069305419922
+    },
+    {
+      "image": "000076_00",
+      "additional": false,
+      "source_gt_psnr": 24.67947006225586
+    },
+    {
+      "image": "000076_01",
+      "additional": false,
+      "source_gt_psnr": 28.688758850097656
+    },
+    {
+      "image": "000076_02",
+      "additional": false,
+      "source_gt_psnr": 24.656545639038086
+    },
+    {
+      "image": "000076_03",
+      "additional": false,
+      "source_gt_psnr": 21.571300506591797
+    },
+    {
+      "image": "000076_04",
+      "additional": false,
+      "source_gt_psnr": 25.571552276611328
+    },
+    {
+      "image": "000076_09",
+      "additional": false,
+      "source_gt_psnr": 26.646718978881836
+    },
+    {
+      "image": "000076_10",
+      "additional": false,
+      "source_gt_psnr": 27.260873794555664
+    },
+    {
+      "image": "000077_00",
+      "additional": false,
+      "source_gt_psnr": 26.821096420288086
+    },
+    {
+      "image": "000077_01",
+      "additional": false,
+      "source_gt_psnr": 28.525848388671875
+    },
+    {
+      "image": "000077_02",
+      "additional": false,
+      "source_gt_psnr": 24.814069747924805
+    },
+    {
+      "image": "000077_03",
+      "additional": false,
+      "source_gt_psnr": 21.56557846069336
+    },
+    {
+      "image": "000077_04",
+      "additional": false,
+      "source_gt_psnr": 25.29198455810547
+    },
+    {
+      "image": "000077_09",
+      "additional": false,
+      "source_gt_psnr": 26.92731475830078
+    },
+    {
+      "image": "000077_10",
+      "additional": false,
+      "source_gt_psnr": 27.37282943725586
+    },
+    {
+      "image": "000078_00",
+      "additional": false,
+      "source_gt_psnr": 25.757217407226562
+    },
+    {
+      "image": "000078_01",
+      "additional": false,
+      "source_gt_psnr": 28.84215545654297
+    },
+    {
+      "image": "000078_02",
+      "additional": false,
+      "source_gt_psnr": 25.150806427001953
+    },
+    {
+      "image": "000078_03",
+      "additional": false,
+      "source_gt_psnr": 22.292640686035156
+    },
+    {
+      "image": "000078_04",
+      "additional": false,
+      "source_gt_psnr": 25.36216926574707
+    },
+    {
+      "image": "000078_09",
+      "additional": false,
+      "source_gt_psnr": 27.196958541870117
+    },
+    {
+      "image": "000078_10",
+      "additional": false,
+      "source_gt_psnr": 27.36568832397461
+    },
+    {
+      "image": "000079_00",
+      "additional": false,
+      "source_gt_psnr": 25.15261459350586
+    },
+    {
+      "image": "000079_01",
+      "additional": false,
+      "source_gt_psnr": 28.935104370117188
+    },
+    {
+      "image": "000079_02",
+      "additional": false,
+      "source_gt_psnr": 25.259122848510742
+    },
+    {
+      "image": "000079_03",
+      "additional": false,
+      "source_gt_psnr": 25.05718994140625
+    },
+    {
+      "image": "000079_04",
+      "additional": false,
+      "source_gt_psnr": 25.421602249145508
+    },
+    {
+      "image": "000079_09",
+      "additional": false,
+      "source_gt_psnr": 26.855396270751953
+    },
+    {
+      "image": "000079_10",
+      "additional": false,
+      "source_gt_psnr": 27.749698638916016
+    },
+    {
+      "image": "000080_00",
+      "additional": false,
+      "source_gt_psnr": 24.909835815429688
+    },
+    {
+      "image": "000080_01",
+      "additional": false,
+      "source_gt_psnr": 28.679115295410156
+    },
+    {
+      "image": "000080_02",
+      "additional": false,
+      "source_gt_psnr": 25.373214721679688
+    },
+    {
+      "image": "000080_03",
+      "additional": false,
+      "source_gt_psnr": 23.98320770263672
+    },
+    {
+      "image": "000080_04",
+      "additional": false,
+      "source_gt_psnr": 25.519683837890625
+    },
+    {
+      "image": "000080_09",
+      "additional": false,
+      "source_gt_psnr": 26.680715560913086
+    },
+    {
+      "image": "000080_10",
+      "additional": false,
+      "source_gt_psnr": 27.530494689941406
+    },
+    {
+      "image": "000081_00",
+      "additional": false,
+      "source_gt_psnr": 27.091629028320312
+    },
+    {
+      "image": "000081_01",
+      "additional": false,
+      "source_gt_psnr": 28.483726501464844
+    },
+    {
+      "image": "000081_02",
+      "additional": false,
+      "source_gt_psnr": 25.227672576904297
+    },
+    {
+      "image": "000081_03",
+      "additional": false,
+      "source_gt_psnr": 23.30896759033203
+    },
+    {
+      "image": "000081_04",
+      "additional": false,
+      "source_gt_psnr": 26.285930633544922
+    },
+    {
+      "image": "000081_09",
+      "additional": false,
+      "source_gt_psnr": 26.577566146850586
+    },
+    {
+      "image": "000081_10",
+      "additional": false,
+      "source_gt_psnr": 27.296857833862305
+    },
+    {
+      "image": "000082_00",
+      "additional": false,
+      "source_gt_psnr": 25.765426635742188
+    },
+    {
+      "image": "000082_01",
+      "additional": false,
+      "source_gt_psnr": 27.889080047607422
+    },
+    {
+      "image": "000082_02",
+      "additional": false,
+      "source_gt_psnr": 24.98282241821289
+    },
+    {
+      "image": "000082_03",
+      "additional": false,
+      "source_gt_psnr": 24.306686401367188
+    },
+    {
+      "image": "000082_04",
+      "additional": false,
+      "source_gt_psnr": 26.243227005004883
+    },
+    {
+      "image": "000082_09",
+      "additional": false,
+      "source_gt_psnr": 26.306440353393555
+    },
+    {
+      "image": "000082_10",
+      "additional": false,
+      "source_gt_psnr": 27.927759170532227
+    },
+    {
+      "image": "000083_00",
+      "additional": false,
+      "source_gt_psnr": 25.536373138427734
+    },
+    {
+      "image": "000083_01",
+      "additional": false,
+      "source_gt_psnr": 28.08464813232422
+    },
+    {
+      "image": "000083_02",
+      "additional": false,
+      "source_gt_psnr": 24.908245086669922
+    },
+    {
+      "image": "000083_03",
+      "additional": false,
+      "source_gt_psnr": 25.72980499267578
+    },
+    {
+      "image": "000083_04",
+      "additional": false,
+      "source_gt_psnr": 25.92459487915039
+    },
+    {
+      "image": "000083_09",
+      "additional": false,
+      "source_gt_psnr": 26.024635314941406
+    },
+    {
+      "image": "000083_10",
+      "additional": false,
+      "source_gt_psnr": 27.743330001831055
+    },
+    {
+      "image": "000084_00",
+      "additional": false,
+      "source_gt_psnr": 25.994882583618164
+    },
+    {
+      "image": "000084_01",
+      "additional": false,
+      "source_gt_psnr": 28.28279685974121
+    },
+    {
+      "image": "000084_02",
+      "additional": false,
+      "source_gt_psnr": 25.060779571533203
+    },
+    {
+      "image": "000084_03",
+      "additional": false,
+      "source_gt_psnr": 25.636882781982422
+    },
+    {
+      "image": "000084_04",
+      "additional": false,
+      "source_gt_psnr": 25.4526309967041
+    },
+    {
+      "image": "000084_09",
+      "additional": false,
+      "source_gt_psnr": 26.42848777770996
+    },
+    {
+      "image": "000084_10",
+      "additional": false,
+      "source_gt_psnr": 26.97406768798828
+    },
+    {
+      "image": "000085_00",
+      "additional": false,
+      "source_gt_psnr": 25.360332489013672
+    },
+    {
+      "image": "000085_01",
+      "additional": false,
+      "source_gt_psnr": 28.05390167236328
+    },
+    {
+      "image": "000085_02",
+      "additional": false,
+      "source_gt_psnr": 25.536727905273438
+    },
+    {
+      "image": "000085_03",
+      "additional": false,
+      "source_gt_psnr": 25.233163833618164
+    },
+    {
+      "image": "000085_04",
+      "additional": false,
+      "source_gt_psnr": 25.801170349121094
+    },
+    {
+      "image": "000085_09",
+      "additional": false,
+      "source_gt_psnr": 26.885080337524414
+    },
+    {
+      "image": "000085_10",
+      "additional": false,
+      "source_gt_psnr": 26.75395965576172
+    },
+    {
+      "image": "000086_00",
+      "additional": false,
+      "source_gt_psnr": 24.635334014892578
+    },
+    {
+      "image": "000086_01",
+      "additional": false,
+      "source_gt_psnr": 27.91804313659668
+    },
+    {
+      "image": "000086_02",
+      "additional": false,
+      "source_gt_psnr": 25.88557243347168
+    },
+    {
+      "image": "000086_03",
+      "additional": false,
+      "source_gt_psnr": 24.829919815063477
+    },
+    {
+      "image": "000086_04",
+      "additional": false,
+      "source_gt_psnr": 25.932161331176758
+    },
+    {
+      "image": "000086_09",
+      "additional": false,
+      "source_gt_psnr": 27.339324951171875
+    },
+    {
+      "image": "000086_10",
+      "additional": false,
+      "source_gt_psnr": 26.488025665283203
+    },
+    {
+      "image": "000087_00",
+      "additional": false,
+      "source_gt_psnr": 23.619373321533203
+    },
+    {
+      "image": "000087_01",
+      "additional": false,
+      "source_gt_psnr": 27.65648651123047
+    },
+    {
+      "image": "000087_02",
+      "additional": false,
+      "source_gt_psnr": 26.226890563964844
+    },
+    {
+      "image": "000087_03",
+      "additional": false,
+      "source_gt_psnr": 24.368715286254883
+    },
+    {
+      "image": "000087_04",
+      "additional": false,
+      "source_gt_psnr": 26.017601013183594
+    },
+    {
+      "image": "000087_09",
+      "additional": false,
+      "source_gt_psnr": 27.650379180908203
+    },
+    {
+      "image": "000087_10",
+      "additional": false,
+      "source_gt_psnr": 26.64450454711914
+    },
+    {
+      "image": "000088_00",
+      "additional": false,
+      "source_gt_psnr": 22.131877899169922
+    },
+    {
+      "image": "000088_01",
+      "additional": false,
+      "source_gt_psnr": 27.483642578125
+    },
+    {
+      "image": "000088_02",
+      "additional": false,
+      "source_gt_psnr": 26.28810691833496
+    },
+    {
+      "image": "000088_03",
+      "additional": false,
+      "source_gt_psnr": 24.207469940185547
+    },
+    {
+      "image": "000088_04",
+      "additional": false,
+      "source_gt_psnr": 26.074800491333008
+    },
+    {
+      "image": "000088_09",
+      "additional": false,
+      "source_gt_psnr": 27.5959415435791
+    },
+    {
+      "image": "000088_10",
+      "additional": false,
+      "source_gt_psnr": 26.618175506591797
+    },
+    {
+      "image": "000089_00",
+      "additional": false,
+      "source_gt_psnr": 24.34459686279297
+    },
+    {
+      "image": "000089_01",
+      "additional": false,
+      "source_gt_psnr": 27.724483489990234
+    },
+    {
+      "image": "000089_02",
+      "additional": false,
+      "source_gt_psnr": 26.510046005249023
+    },
+    {
+      "image": "000089_03",
+      "additional": false,
+      "source_gt_psnr": 23.681743621826172
+    },
+    {
+      "image": "000089_04",
+      "additional": false,
+      "source_gt_psnr": 25.836896896362305
+    },
+    {
+      "image": "000089_09",
+      "additional": false,
+      "source_gt_psnr": 27.70087242126465
+    },
+    {
+      "image": "000089_10",
+      "additional": false,
+      "source_gt_psnr": 26.76418685913086
+    },
+    {
+      "image": "000090_00",
+      "additional": false,
+      "source_gt_psnr": 23.91668701171875
+    },
+    {
+      "image": "000090_01",
+      "additional": false,
+      "source_gt_psnr": 27.379276275634766
+    },
+    {
+      "image": "000090_02",
+      "additional": false,
+      "source_gt_psnr": 26.777170181274414
+    },
+    {
+      "image": "000090_03",
+      "additional": false,
+      "source_gt_psnr": 23.86400604248047
+    },
+    {
+      "image": "000090_04",
+      "additional": false,
+      "source_gt_psnr": 25.92945098876953
+    },
+    {
+      "image": "000090_09",
+      "additional": false,
+      "source_gt_psnr": 27.823305130004883
+    },
+    {
+      "image": "000090_10",
+      "additional": false,
+      "source_gt_psnr": 26.76915168762207
+    },
+    {
+      "image": "000091_00",
+      "additional": false,
+      "source_gt_psnr": 24.771108627319336
+    },
+    {
+      "image": "000091_01",
+      "additional": false,
+      "source_gt_psnr": 26.62126350402832
+    },
+    {
+      "image": "000091_02",
+      "additional": false,
+      "source_gt_psnr": 26.914447784423828
+    },
+    {
+      "image": "000091_03",
+      "additional": false,
+      "source_gt_psnr": 23.716585159301758
+    },
+    {
+      "image": "000091_04",
+      "additional": false,
+      "source_gt_psnr": 26.166362762451172
+    },
+    {
+      "image": "000091_09",
+      "additional": false,
+      "source_gt_psnr": 27.53866958618164
+    },
+    {
+      "image": "000091_10",
+      "additional": false,
+      "source_gt_psnr": 26.790571212768555
+    },
+    {
+      "image": "000092_00",
+      "additional": false,
+      "source_gt_psnr": 24.319612503051758
+    },
+    {
+      "image": "000092_01",
+      "additional": false,
+      "source_gt_psnr": 26.298236846923828
+    },
+    {
+      "image": "000092_02",
+      "additional": false,
+      "source_gt_psnr": 26.426055908203125
+    },
+    {
+      "image": "000092_03",
+      "additional": false,
+      "source_gt_psnr": 24.27920150756836
+    },
+    {
+      "image": "000092_04",
+      "additional": false,
+      "source_gt_psnr": 26.398590087890625
+    },
+    {
+      "image": "000092_09",
+      "additional": false,
+      "source_gt_psnr": 27.464035034179688
+    },
+    {
+      "image": "000092_10",
+      "additional": false,
+      "source_gt_psnr": 26.729415893554688
+    },
+    {
+      "image": "000093_00",
+      "additional": false,
+      "source_gt_psnr": 24.692882537841797
+    },
+    {
+      "image": "000093_01",
+      "additional": false,
+      "source_gt_psnr": 25.708309173583984
+    },
+    {
+      "image": "000093_02",
+      "additional": false,
+      "source_gt_psnr": 26.379697799682617
+    },
+    {
+      "image": "000093_03",
+      "additional": false,
+      "source_gt_psnr": 24.64156723022461
+    },
+    {
+      "image": "000093_04",
+      "additional": false,
+      "source_gt_psnr": 25.939125061035156
+    },
+    {
+      "image": "000093_09",
+      "additional": false,
+      "source_gt_psnr": 27.990158081054688
+    },
+    {
+      "image": "000093_10",
+      "additional": false,
+      "source_gt_psnr": 26.824481964111328
+    },
+    {
+      "image": "000094_00",
+      "additional": false,
+      "source_gt_psnr": 24.896451950073242
+    },
+    {
+      "image": "000094_01",
+      "additional": false,
+      "source_gt_psnr": 25.358470916748047
+    },
+    {
+      "image": "000094_02",
+      "additional": false,
+      "source_gt_psnr": 26.442363739013672
+    },
+    {
+      "image": "000094_03",
+      "additional": false,
+      "source_gt_psnr": 24.813232421875
+    },
+    {
+      "image": "000094_04",
+      "additional": false,
+      "source_gt_psnr": 25.63538360595703
+    },
+    {
+      "image": "000094_09",
+      "additional": false,
+      "source_gt_psnr": 28.36931610107422
+    },
+    {
+      "image": "000094_10",
+      "additional": false,
+      "source_gt_psnr": 27.01882553100586
+    },
+    {
+      "image": "000095_00",
+      "additional": false,
+      "source_gt_psnr": 24.609214782714844
+    },
+    {
+      "image": "000095_01",
+      "additional": false,
+      "source_gt_psnr": 24.889429092407227
+    },
+    {
+      "image": "000095_02",
+      "additional": false,
+      "source_gt_psnr": 26.420316696166992
+    },
+    {
+      "image": "000095_03",
+      "additional": false,
+      "source_gt_psnr": 24.725942611694336
+    },
+    {
+      "image": "000095_04",
+      "additional": false,
+      "source_gt_psnr": 25.317352294921875
+    },
+    {
+      "image": "000095_09",
+      "additional": false,
+      "source_gt_psnr": 28.604415893554688
+    },
+    {
+      "image": "000095_10",
+      "additional": false,
+      "source_gt_psnr": 27.215089797973633
+    },
+    {
+      "image": "000096_00",
+      "additional": false,
+      "source_gt_psnr": 24.381309509277344
+    },
+    {
+      "image": "000096_01",
+      "additional": false,
+      "source_gt_psnr": 24.555971145629883
+    },
+    {
+      "image": "000096_02",
+      "additional": false,
+      "source_gt_psnr": 26.120845794677734
+    },
+    {
+      "image": "000096_03",
+      "additional": false,
+      "source_gt_psnr": 24.700977325439453
+    },
+    {
+      "image": "000096_04",
+      "additional": false,
+      "source_gt_psnr": 24.916179656982422
+    },
+    {
+      "image": "000096_09",
+      "additional": false,
+      "source_gt_psnr": 28.731914520263672
+    },
+    {
+      "image": "000096_10",
+      "additional": false,
+      "source_gt_psnr": 27.43804931640625
+    },
+    {
+      "image": "000097_00",
+      "additional": false,
+      "source_gt_psnr": 24.385910034179688
+    },
+    {
+      "image": "000097_01",
+      "additional": false,
+      "source_gt_psnr": 24.385406494140625
+    },
+    {
+      "image": "000097_02",
+      "additional": false,
+      "source_gt_psnr": 26.079425811767578
+    },
+    {
+      "image": "000097_03",
+      "additional": false,
+      "source_gt_psnr": 23.95902442932129
+    },
+    {
+      "image": "000097_04",
+      "additional": false,
+      "source_gt_psnr": 24.745891571044922
+    },
+    {
+      "image": "000097_09",
+      "additional": false,
+      "source_gt_psnr": 28.902339935302734
+    },
+    {
+      "image": "000097_10",
+      "additional": false,
+      "source_gt_psnr": 27.519947052001953
+    },
+    {
+      "image": "000098_00",
+      "additional": false,
+      "source_gt_psnr": 24.138015747070312
+    },
+    {
+      "image": "000098_01",
+      "additional": false,
+      "source_gt_psnr": 24.066991806030273
+    },
+    {
+      "image": "000098_02",
+      "additional": false,
+      "source_gt_psnr": 26.17947006225586
+    },
+    {
+      "image": "000098_03",
+      "additional": false,
+      "source_gt_psnr": 23.511808395385742
+    },
+    {
+      "image": "000098_04",
+      "additional": false,
+      "source_gt_psnr": 24.517614364624023
+    },
+    {
+      "image": "000098_09",
+      "additional": false,
+      "source_gt_psnr": 28.790390014648438
+    },
+    {
+      "image": "000098_10",
+      "additional": false,
+      "source_gt_psnr": 27.507352828979492
+    },
+    {
+      "image": "000099_00",
+      "additional": false,
+      "source_gt_psnr": 24.66356086730957
+    },
+    {
+      "image": "000099_01",
+      "additional": false,
+      "source_gt_psnr": 23.472959518432617
+    },
+    {
+      "image": "000099_02",
+      "additional": false,
+      "source_gt_psnr": 26.187103271484375
+    },
+    {
+      "image": "000099_03",
+      "additional": false,
+      "source_gt_psnr": 23.33352279663086
+    },
+    {
+      "image": "000099_04",
+      "additional": false,
+      "source_gt_psnr": 23.852216720581055
+    },
+    {
+      "image": "000099_09",
+      "additional": false,
+      "source_gt_psnr": 28.659591674804688
+    },
+    {
+      "image": "000099_10",
+      "additional": false,
+      "source_gt_psnr": 27.378253936767578
+    },
+    {
+      "image": "000100_00",
+      "additional": false,
+      "source_gt_psnr": 24.690454483032227
+    },
+    {
+      "image": "000100_01",
+      "additional": false,
+      "source_gt_psnr": 23.193519592285156
+    },
+    {
+      "image": "000100_02",
+      "additional": false,
+      "source_gt_psnr": 25.932233810424805
+    },
+    {
+      "image": "000100_03",
+      "additional": false,
+      "source_gt_psnr": 23.15974998474121
+    },
+    {
+      "image": "000100_04",
+      "additional": false,
+      "source_gt_psnr": 23.383193969726562
+    },
+    {
+      "image": "000100_09",
+      "additional": false,
+      "source_gt_psnr": 28.439777374267578
+    },
+    {
+      "image": "000100_10",
+      "additional": false,
+      "source_gt_psnr": 27.370647430419922
+    },
+    {
+      "image": "000030_20",
+      "additional": true,
+      "source_gt_psnr": 25.28142547607422
+    },
+    {
+      "image": "000054_20",
+      "additional": true,
+      "source_gt_psnr": 25.533292770385742
+    },
+    {
+      "image": "000078_20",
+      "additional": true,
+      "source_gt_psnr": 23.793256759643555
+    },
+    {
+      "image": "000030_21",
+      "additional": true,
+      "source_gt_psnr": 26.99533462524414
+    },
+    {
+      "image": "000054_21",
+      "additional": true,
+      "source_gt_psnr": 24.34765625
+    },
+    {
+      "image": "000078_21",
+      "additional": true,
+      "source_gt_psnr": 20.147720336914062
+    },
+    {
+      "image": "000030_22",
+      "additional": true,
+      "source_gt_psnr": 25.63163948059082
+    },
+    {
+      "image": "000054_22",
+      "additional": true,
+      "source_gt_psnr": 25.32670021057129
+    },
+    {
+      "image": "000078_22",
+      "additional": true,
+      "source_gt_psnr": 20.442001342773438
+    },
+    {
+      "image": "000030_23",
+      "additional": true,
+      "source_gt_psnr": 24.29692840576172
+    },
+    {
+      "image": "000054_23",
+      "additional": true,
+      "source_gt_psnr": 25.155975341796875
+    },
+    {
+      "image": "000078_23",
+      "additional": true,
+      "source_gt_psnr": 18.356096267700195
+    },
+    {
+      "image": "000030_24",
+      "additional": true,
+      "source_gt_psnr": 26.912368774414062
+    },
+    {
+      "image": "000054_24",
+      "additional": true,
+      "source_gt_psnr": 25.72528839111328
+    },
+    {
+      "image": "000078_24",
+      "additional": true,
+      "source_gt_psnr": 22.127275466918945
+    },
+    {
+      "image": "000030_25",
+      "additional": true,
+      "source_gt_psnr": 27.388944625854492
+    },
+    {
+      "image": "000054_25",
+      "additional": true,
+      "source_gt_psnr": 25.233671188354492
+    },
+    {
+      "image": "000078_25",
+      "additional": true,
+      "source_gt_psnr": 21.75960922241211
+    },
+    {
+      "image": "000030_26",
+      "additional": true,
+      "source_gt_psnr": 22.451608657836914
+    },
+    {
+      "image": "000054_26",
+      "additional": true,
+      "source_gt_psnr": 24.10474395751953
+    },
+    {
+      "image": "000078_26",
+      "additional": true,
+      "source_gt_psnr": 19.500192642211914
+    },
+    {
+      "image": "000052_27",
+      "additional": true,
+      "source_gt_psnr": 19.34014129638672
+    },
+    {
+      "image": "000076_27",
+      "additional": true,
+      "source_gt_psnr": 25.38365936279297
+    },
+    {
+      "image": "000100_27",
+      "additional": true,
+      "source_gt_psnr": 26.101844787597656
+    },
+    {
+      "image": "000052_28",
+      "additional": true,
+      "source_gt_psnr": 20.7716007232666
+    },
+    {
+      "image": "000076_28",
+      "additional": true,
+      "source_gt_psnr": 28.661773681640625
+    },
+    {
+      "image": "000100_28",
+      "additional": true,
+      "source_gt_psnr": 23.455188751220703
+    },
+    {
+      "image": "000052_29",
+      "additional": true,
+      "source_gt_psnr": 20.640884399414062
+    },
+    {
+      "image": "000076_29",
+      "additional": true,
+      "source_gt_psnr": 24.218250274658203
+    },
+    {
+      "image": "000100_29",
+      "additional": true,
+      "source_gt_psnr": 25.78868865966797
+    },
+    {
+      "image": "000052_30",
+      "additional": true,
+      "source_gt_psnr": 18.078125
+    },
+    {
+      "image": "000076_30",
+      "additional": true,
+      "source_gt_psnr": 24.977624893188477
+    },
+    {
+      "image": "000100_30",
+      "additional": true,
+      "source_gt_psnr": 23.865028381347656
+    },
+    {
+      "image": "000052_31",
+      "additional": true,
+      "source_gt_psnr": 23.129253387451172
+    },
+    {
+      "image": "000076_31",
+      "additional": true,
+      "source_gt_psnr": 26.027301788330078
+    },
+    {
+      "image": "000100_31",
+      "additional": true,
+      "source_gt_psnr": 23.226125717163086
+    },
+    {
+      "image": "000052_32",
+      "additional": true,
+      "source_gt_psnr": 21.405948638916016
+    },
+    {
+      "image": "000076_32",
+      "additional": true,
+      "source_gt_psnr": 25.956993103027344
+    },
+    {
+      "image": "000100_32",
+      "additional": true,
+      "source_gt_psnr": 28.09176254272461
+    },
+    {
+      "image": "000052_33",
+      "additional": true,
+      "source_gt_psnr": 20.244884490966797
+    },
+    {
+      "image": "000076_33",
+      "additional": true,
+      "source_gt_psnr": 26.362045288085938
+    },
+    {
+      "image": "000100_33",
+      "additional": true,
+      "source_gt_psnr": 23.585397720336914
+    }
+  ],
+  "max_source_archive_psnr_delta": 0.0
+}

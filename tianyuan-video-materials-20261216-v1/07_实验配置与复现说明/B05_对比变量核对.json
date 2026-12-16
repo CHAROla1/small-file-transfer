@@ -1,0 +1,34 @@
+[
+  {
+    "batch": "v6_t3_full102_road_direct_rlv4a_step5000_p9_20261214T005244Z",
+    "seed": 3466424381241946,
+    "config": {
+      "camera_config": "scripts/configs/cameras_7_t3.json",
+      "timestep_s": 0.2,
+      "traffic_enabled": false,
+      "replay_overtake_guard": false,
+      "driver_version": "VLA_V6-ActionRL-v4a-step5000-full",
+      "driver_checkpoint": "step_5000",
+      "driver_extra_args": "--camera-rig t3 --select-by-route --run-config [internal-path-redacted] --save-inputs-every 50 --dump-model-inputs 1 --max-debug-mb 4096",
+      "navigation_root": "road-level"
+    },
+    "runtime_patch_sha256": "9d381bc179c53dbe37b04befc1bf5bb3a302eb8d1fa9bb47737b545c36bedac2",
+    "initial_state": "same scene recorded GT pre-roll; no distance retiming"
+  },
+  {
+    "batch": "v6_t3_full102_road_direct200ms_rlbased_ckpt40000_p8_20261209T074812Z",
+    "seed": 3466424381241946,
+    "config": {
+      "camera_config": "scripts/configs/cameras_7_t3.json",
+      "timestep_s": 0.2,
+      "traffic_enabled": false,
+      "replay_overtake_guard": false,
+      "driver_version": "VLA_V6-RLbased-20261203-checkpoint-40000",
+      "driver_checkpoint": "checkpoint-40000",
+      "driver_extra_args": "--camera-rig t3 --select-by-route --run-config [internal-path-redacted] --save-inputs-every 50 --dump-model-inputs 1 --max-debug-mb 4096",
+      "navigation_root": "road-level"
+    },
+    "runtime_patch_sha256": "9d381bc179c53dbe37b04befc1bf5bb3a302eb8d1fa9bb47737b545c36bedac2",
+    "initial_state": "same scene recorded GT pre-roll; no distance retiming"
+  }
+]

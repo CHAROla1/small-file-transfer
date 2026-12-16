@@ -1,0 +1,12 @@
+{
+  "passed": true,
+  "schema": "streetgs_native_known_view_sky_separate_v1",
+  "clip": "clip_M18-2_07_20251223160440_DF_f114_214",
+  "iteration": 60000,
+  "sky_composition": "separate_original_clip_v1",
+  "manifest_sha256": "1337d6cc37a3906354e4078114078b5dda721cf0bb742947e856274edba49405",
+  "validation_sha256": "93f1aa8eb7587b24610a4e0d8f685d1f7fe21c579ad1f1e2395538569a229f43",
+  "original_images": 707,
+  "B_sample_images": 42,
+  "closed_loop_validated": false
+}

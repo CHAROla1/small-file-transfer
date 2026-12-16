@@ -1,0 +1,152 @@
+{
+  "version": "asl-metrics-v1",
+  "groups": {
+    "no_traffic_updates": {
+      "long_acc_abs_p95": {
+        "unit": "m/s²",
+        "valid": 0,
+        "estimated": 0,
+        "invalid": 101,
+        "not_applicable": 0,
+        "not_annotated": 0,
+        "distribution": {
+          "n": 0,
+          "mean": null,
+          "median": null,
+          "p95": null,
+          "minimum": null,
+          "maximum": null
+        }
+      },
+      "lat_acc_abs_p95": {
+        "unit": "m/s²",
+        "valid": 0,
+        "estimated": 0,
+        "invalid": 101,
+        "not_applicable": 0,
+        "not_annotated": 0,
+        "distribution": {
+          "n": 0,
+          "mean": null,
+          "median": null,
+          "p95": null,
+          "minimum": null,
+          "maximum": null
+        }
+      },
+      "yaw_acc_abs_max": {
+        "unit": "rad/s²",
+        "valid": 0,
+        "estimated": 0,
+        "invalid": 101,
+        "not_applicable": 0,
+        "not_annotated": 0,
+        "distribution": {
+          "n": 0,
+          "mean": null,
+          "median": null,
+          "p95": null,
+          "minimum": null,
+          "maximum": null
+        }
+      },
+      "long_jerk_rms": {
+        "unit": "m/s³",
+        "valid": 0,
+        "estimated": 0,
+        "invalid": 101,
+        "not_applicable": 0,
+        "not_annotated": 0,
+        "distribution": {
+          "n": 0,
+          "mean": null,
+          "median": null,
+          "p95": null,
+          "minimum": null,
+          "maximum": null
+        }
+      },
+      "lat_jerk_rms": {
+        "unit": "m/s³",
+        "valid": 0,
+        "estimated": 0,
+        "invalid": 101,
+        "not_applicable": 0,
+        "not_annotated": 0,
+        "distribution": {
+          "n": 0,
+          "mean": null,
+          "median": null,
+          "p95": null,
+          "minimum": null,
+          "maximum": null
+        }
+      },
+      "duration_s": {
+        "unit": "s",
+        "valid": 101,
+        "estimated": 0,
+        "invalid": 0,
+        "not_applicable": 0,
+        "not_annotated": 0,
+        "distribution": {
+          "n": 101,
+          "mean": 6.984158415841584,
+          "median": 8.2,
+          "p95": 8.4,
+          "minimum": 1.4,
+          "maximum": 8.4
+        }
+      },
+      "body_gap_min": {
+        "unit": "m",
+        "valid": 0,
+        "estimated": 0,
+        "invalid": 0,
+        "not_applicable": 0,
+        "not_annotated": 101,
+        "distribution": {
+          "n": 0,
+          "mean": null,
+          "median": null,
+          "p95": null,
+          "minimum": null,
+          "maximum": null
+        }
+      },
+      "following_thw_min": {
+        "unit": "s",
+        "valid": 0,
+        "estimated": 66,
+        "invalid": 1,
+        "not_applicable": 34,
+        "not_annotated": 0,
+        "distribution": {
+          "n": 66,
+          "mean": 2.034410416584382,
+          "median": 1.50469006703744,
+          "p95": 3.874814006703855,
+          "minimum": 0.0,
+          "maximum": 32.865312641072315
+        }
+      },
+      "rear_long_acc_min": {
+        "unit": "m/s²",
+        "valid": 0,
+        "estimated": 0,
+        "invalid": 0,
+        "not_applicable": 0,
+        "not_annotated": 101,
+        "distribution": {
+          "n": 0,
+          "mean": null,
+          "median": null,
+          "p95": null,
+          "minimum": null,
+          "maximum": null
+        }
+      }
+    }
+  },
+  "tasks": 101
+}

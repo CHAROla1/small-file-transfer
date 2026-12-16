@@ -1,0 +1,621 @@
+{
+  "scenes": 102,
+  "states": {
+    "succeeded": 64,
+    "failed": 38
+  },
+  "scenes_detail": [
+    {
+      "task": "task-00000",
+      "scene": "clip_M18-2_07_20251202124210_DF_f41_141",
+      "state": "succeeded",
+      "official": "pass"
+    },
+    {
+      "task": "task-00001",
+      "scene": "clip_M18-2_07_20251215131209_DF_f68_168",
+      "state": "succeeded",
+      "official": "pass"
+    },
+    {
+      "task": "task-00002",
+      "scene": "clip_M18-2_07_20251215133209_DF_f179_279",
+      "state": "failed",
+      "official": null
+    },
+    {
+      "task": "task-00004",
+      "scene": "clip_M18-2_07_20251220162525_DF_f145_245",
+      "state": "succeeded",
+      "official": "pass"
+    },
+    {
+      "task": "task-00005",
+      "scene": "clip_M18-2_07_20251221164406_DF_f133_233",
+      "state": "succeeded",
+      "official": "pass"
+    },
+    {
+      "task": "task-00006",
+      "scene": "clip_M18-2_07_20251223104156_DF_f114_214",
+      "state": "succeeded",
+      "official": "pass"
+    },
+    {
+      "task": "task-00007",
+      "scene": "clip_M18-2_07_20251223142254_DF_f30_130",
+      "state": "failed",
+      "official": null
+    },
+    {
+      "task": "task-00008",
+      "scene": "clip_M18-2_07_20251223160440_DF_f114_214",
+      "state": "succeeded",
+      "official": "pass"
+    },
+    {
+      "task": "task-00009",
+      "scene": "clip_M18-2_07_20251223180751_DF_f191_291",
+      "state": "failed",
+      "official": null
+    },
+    {
+      "task": "task-00010",
+      "scene": "clip_M18-2_07_20251227085337_DF_f189_289",
+      "state": "failed",
+      "official": null
+    },
+    {
+      "task": "task-00011",
+      "scene": "clip_M18-2_07_20251227113337_DF_f169_269",
+      "state": "failed",
+      "official": null
+    },
+    {
+      "task": "task-00012",
+      "scene": "clip_M18-2_07_20251227115007_DF_f138_238",
+      "state": "failed",
+      "official": null
+    },
+    {
+      "task": "task-00013",
+      "scene": "clip_M18-2_07_20251227120037_DF_f181_281",
+      "state": "failed",
+      "official": null
+    },
+    {
+      "task": "task-00014",
+      "scene": "clip_M18-2_07_20251227120037_DF_f59_159",
+      "state": "succeeded",
+      "official": "pass"
+    },
+    {
+      "task": "task-00015",
+      "scene": "clip_M18-2_07_20251227121307_DF_f193_293",
+      "state": "succeeded",
+      "official": "pass"
+    },
+    {
+      "task": "task-00016",
+      "scene": "clip_M18-2_07_20251227121407_DF_f6_106",
+      "state": "succeeded",
+      "official": "pass"
+    },
+    {
+      "task": "task-00017",
+      "scene": "clip_M18-2_07_20251227122407_DF_f139_239",
+      "state": "failed",
+      "official": null
+    },
+    {
+      "task": "task-00018",
+      "scene": "clip_M18-2_07_20251230183007_DF_f133_233",
+      "state": "failed",
+      "official": null
+    },
+    {
+      "task": "task-00019",
+      "scene": "clip_M18-2_07_20251230184537_DF_f183_283",
+      "state": "failed",
+      "official": null
+    },
+    {
+      "task": "task-00020",
+      "scene": "clip_M18-2_07_20251230190307_DF_f188_288",
+      "state": "succeeded",
+      "official": "pass"
+    },
+    {
+      "task": "task-00021",
+      "scene": "clip_M18-2_07_20251230190407_DF_f105_205",
+      "state": "failed",
+      "official": null
+    },
+    {
+      "task": "task-00022",
+      "scene": "clip_M18-2_07_20251230193207_DF_f26_126",
+      "state": "failed",
+      "official": null
+    },
+    {
+      "task": "task-00023",
+      "scene": "clip_M18-2_07_20251230193337_DF_f130_230",
+      "state": "failed",
+      "official": null
+    },
+    {
+      "task": "task-00024",
+      "scene": "clip_M18-2_07_20251230193407_DF_f56_156",
+      "state": "failed",
+      "official": null
+    },
+    {
+      "task": "task-00026",
+      "scene": "clip_M18-2_07_20251231124323_DF_f0_100",
+      "state": "succeeded",
+      "official": "pass"
+    },
+    {
+      "task": "task-00027",
+      "scene": "clip_M18-2_07_20251231162207_DF_f191_291",
+      "state": "succeeded",
+      "official": "pass"
+    },
+    {
+      "task": "task-00028",
+      "scene": "clip_M18-2_07_20251231170037_DF_f164_264",
+      "state": "failed",
+      "official": null
+    },
+    {
+      "task": "task-00029",
+      "scene": "clip_M18-2_07_20260101074025_DF_f175_275",
+      "state": "succeeded",
+      "official": "pass"
+    },
+    {
+      "task": "task-00030",
+      "scene": "clip_M18-2_07_20260101081125_DF_f189_289",
+      "state": "succeeded",
+      "official": "pass"
+    },
+    {
+      "task": "task-00031",
+      "scene": "clip_M18-2_07_20260101081125_DF_f72_172",
+      "state": "failed",
+      "official": null
+    },
+    {
+      "task": "task-00032",
+      "scene": "clip_M18-2_07_20260101084225_DF_f5_105",
+      "state": "failed",
+      "official": null
+    },
+    {
+      "task": "task-00033",
+      "scene": "clip_M18-2_07_20260104144424_DF_f3_103",
+      "state": "succeeded",
+      "official": "pass"
+    },
+    {
+      "task": "task-00034",
+      "scene": "clip_M18-2_07_20260104174754_DF_f91_191",
+      "state": "succeeded",
+      "official": "pass"
+    },
+    {
+      "task": "task-00035",
+      "scene": "clip_M18-2_07_20260104180324_DF_f143_243",
+      "state": "succeeded",
+      "official": "pass"
+    },
+    {
+      "task": "task-00036",
+      "scene": "clip_M18-2_07_20260104180554_DF_f63_163",
+      "state": "succeeded",
+      "official": "pass"
+    },
+    {
+      "task": "task-00037",
+      "scene": "clip_M18-2_07_20260104183624_DF_f0_100",
+      "state": "succeeded",
+      "official": "pass"
+    },
+    {
+      "task": "task-00038",
+      "scene": "clip_M18-2_07_20260104191324_DF_f150_250",
+      "state": "failed",
+      "official": null
+    },
+    {
+      "task": "task-00039",
+      "scene": "clip_M18-2_07_20260104191524_DF_f195_295",
+      "state": "failed",
+      "official": null
+    },
+    {
+      "task": "task-00040",
+      "scene": "clip_M18-2_07_20260104195454_DF_f42_142",
+      "state": "succeeded",
+      "official": "pass"
+    },
+    {
+      "task": "task-00041",
+      "scene": "clip_M18-2_07_20260105150846_DF_f0_100",
+      "state": "succeeded",
+      "official": "pass"
+    },
+    {
+      "task": "task-00042",
+      "scene": "clip_M18-2_07_20260107180637_DF_f189_289",
+      "state": "failed",
+      "official": null
+    },
+    {
+      "task": "task-00043",
+      "scene": "clip_M18-2_07_20260107203407_DF_f66_166",
+      "state": "succeeded",
+      "official": "pass"
+    },
+    {
+      "task": "task-00044",
+      "scene": "clip_M18-2_07_20260107205137_DF_f156_256",
+      "state": "succeeded",
+      "official": "pass"
+    },
+    {
+      "task": "task-00045",
+      "scene": "clip_M18-2_07_20260108155930_DF_f140_240",
+      "state": "failed",
+      "official": null
+    },
+    {
+      "task": "task-00046",
+      "scene": "clip_M18-2_07_20260108161600_DF_f187_287",
+      "state": "failed",
+      "official": null
+    },
+    {
+      "task": "task-00047",
+      "scene": "clip_M18-2_07_20260108185400_DF_f120_220",
+      "state": "succeeded",
+      "official": "pass"
+    },
+    {
+      "task": "task-00048",
+      "scene": "clip_M18-2_07_20260108210048_DF_f144_244",
+      "state": "succeeded",
+      "official": "pass"
+    },
+    {
+      "task": "task-00049",
+      "scene": "clip_M18-2_07_20260108225418_DF_f43_143",
+      "state": "failed",
+      "official": null
+    },
+    {
+      "task": "task-00050",
+      "scene": "clip_M18-2_07_20260109085714_DF_f169_269",
+      "state": "succeeded",
+      "official": "pass"
+    },
+    {
+      "task": "task-00051",
+      "scene": "clip_M18-2_07_20260111091359_DF_f101_201",
+      "state": "succeeded",
+      "official": "pass"
+    },
+    {
+      "task": "task-00052",
+      "scene": "clip_M18-2_07_20260111111259_DF_f35_135",
+      "state": "failed",
+      "official": null
+    },
+    {
+      "task": "task-00053",
+      "scene": "clip_M18-2_07_20260112162553_DF_f114_214",
+      "state": "succeeded",
+      "official": "pass"
+    },
+    {
+      "task": "task-00054",
+      "scene": "clip_M18-2_07_20260112172323_DF_f180_280",
+      "state": "failed",
+      "official": null
+    },
+    {
+      "task": "task-00056",
+      "scene": "clip_M18-2_07_20260112212553_DF_f14_114",
+      "state": "failed",
+      "official": null
+    },
+    {
+      "task": "task-00057",
+      "scene": "clip_M18-2_07_20260113172038_DF_f181_281",
+      "state": "succeeded",
+      "official": "pass"
+    },
+    {
+      "task": "task-00058",
+      "scene": "clip_M18-2_07_20260113172038_DF_f80_180",
+      "state": "succeeded",
+      "official": "pass"
+    },
+    {
+      "task": "task-00059",
+      "scene": "clip_M18-2_07_20260120111032_DF_f184_284",
+      "state": "succeeded",
+      "official": "pass"
+    },
+    {
+      "task": "task-00060",
+      "scene": "clip_M18-2_07_20260120123132_DF_f109_209",
+      "state": "succeeded",
+      "official": "pass"
+    },
+    {
+      "task": "task-00061",
+      "scene": "clip_M18-2_07_20260120160046_DF_f101_201",
+      "state": "succeeded",
+      "official": "pass"
+    },
+    {
+      "task": "task-00062",
+      "scene": "clip_M18-2_07_20260120193739_DF_f95_195",
+      "state": "succeeded",
+      "official": "pass"
+    },
+    {
+      "task": "task-00063",
+      "scene": "clip_M18-2_07_20260120194139_DF_f0_100",
+      "state": "succeeded",
+      "official": "pass"
+    },
+    {
+      "task": "task-00064",
+      "scene": "clip_M18-2_07_20260120194139_DF_f101_201",
+      "state": "succeeded",
+      "official": "pass"
+    },
+    {
+      "task": "task-00065",
+      "scene": "clip_M18-2_07_20260120201839_DF_f101_201",
+      "state": "succeeded",
+      "official": "pass"
+    },
+    {
+      "task": "task-00066",
+      "scene": "clip_M18-2_07_20260120211309_DF_f1_101",
+      "state": "succeeded",
+      "official": "pass"
+    },
+    {
+      "task": "task-00067",
+      "scene": "clip_M18-2_07_20260121125640_DF_f192_292",
+      "state": "failed",
+      "official": null
+    },
+    {
+      "task": "task-00068",
+      "scene": "clip_M18-2_07_20260121153510_DF_f101_201",
+      "state": "succeeded",
+      "official": "pass"
+    },
+    {
+      "task": "task-00069",
+      "scene": "clip_M18-2_07_20260121163040_DF_f7_107",
+      "state": "succeeded",
+      "official": "pass"
+    },
+    {
+      "task": "task-00070",
+      "scene": "clip_M18-2_07_20260121205057_DF_f0_100",
+      "state": "succeeded",
+      "official": "pass"
+    },
+    {
+      "task": "task-00071",
+      "scene": "clip_M18-2_07_20260122093014_DF_f0_100",
+      "state": "succeeded",
+      "official": "pass"
+    },
+    {
+      "task": "task-00072",
+      "scene": "clip_M18-2_07_20260122094314_DF_f0_100",
+      "state": "succeeded",
+      "official": "pass"
+    },
+    {
+      "task": "task-00073",
+      "scene": "clip_M18-2_07_20260122102014_DF_f8_108",
+      "state": "succeeded",
+      "official": "pass"
+    },
+    {
+      "task": "task-00074",
+      "scene": "clip_M18-2_07_20260122133814_DF_f101_201",
+      "state": "failed",
+      "official": null
+    },
+    {
+      "task": "task-00075",
+      "scene": "clip_M18-2_07_20260122173752_DF_f95_195",
+      "state": "failed",
+      "official": null
+    },
+    {
+      "task": "task-00076",
+      "scene": "clip_M18-2_07_20260122183322_DF_f149_249",
+      "state": "succeeded",
+      "official": "pass"
+    },
+    {
+      "task": "task-00077",
+      "scene": "clip_M18-2_07_20260124160732_DF_f0_100",
+      "state": "succeeded",
+      "official": "pass"
+    },
+    {
+      "task": "task-00078",
+      "scene": "clip_M18-2_07_20260124161732_DF_f20_120",
+      "state": "succeeded",
+      "official": "pass"
+    },
+    {
+      "task": "task-00079",
+      "scene": "clip_M18-2_07_20260124162302_DF_f15_115",
+      "state": "succeeded",
+      "official": "pass"
+    },
+    {
+      "task": "task-00080",
+      "scene": "clip_M18-2_07_20260124175132_DF_f0_100",
+      "state": "succeeded",
+      "official": "pass"
+    },
+    {
+      "task": "task-00081",
+      "scene": "clip_M18-2_07_20260124205602_DF_f101_201",
+      "state": "succeeded",
+      "official": "pass"
+    },
+    {
+      "task": "task-00082",
+      "scene": "clip_M18-2_07_20260124205902_DF_f0_100",
+      "state": "succeeded",
+      "official": "pass"
+    },
+    {
+      "task": "task-00083",
+      "scene": "clip_M18-2_07_20260125141935_DF_f190_290",
+      "state": "failed",
+      "official": null
+    },
+    {
+      "task": "task-00084",
+      "scene": "clip_M18-2_07_20260128090321_DF_f93_193",
+      "state": "failed",
+      "official": null
+    },
+    {
+      "task": "task-00085",
+      "scene": "clip_M18-2_07_20260130201308_DF_f119_219",
+      "state": "succeeded",
+      "official": "pass"
+    },
+    {
+      "task": "task-00086",
+      "scene": "clip_M18-2_07_20260130203038_DF_f152_252",
+      "state": "succeeded",
+      "official": "pass"
+    },
+    {
+      "task": "task-00087",
+      "scene": "clip_M18-2_07_20260130221038_DF_f193_293",
+      "state": "failed",
+      "official": null
+    },
+    {
+      "task": "task-00089",
+      "scene": "clip_M18-2_07_20260130221938_DF_f101_201",
+      "state": "succeeded",
+      "official": "pass"
+    },
+    {
+      "task": "task-00090",
+      "scene": "clip_M18-2_07_20260130234008_DF_f134_234",
+      "state": "succeeded",
+      "official": "pass"
+    },
+    {
+      "task": "task-00091",
+      "scene": "clip_M18-2_07_20260211110046_DF_f121_221",
+      "state": "succeeded",
+      "official": "pass"
+    },
+    {
+      "task": "task-00092",
+      "scene": "clip_M18-2_07_20260211113346_DF_f56_156",
+      "state": "failed",
+      "official": null
+    },
+    {
+      "task": "task-00093",
+      "scene": "clip_M18-2_07_20260211113446_DF_f0_100",
+      "state": "succeeded",
+      "official": "pass"
+    },
+    {
+      "task": "task-00094",
+      "scene": "clip_M18-2_07_20260211113516_DF_f30_130",
+      "state": "succeeded",
+      "official": "pass"
+    },
+    {
+      "task": "task-00095",
+      "scene": "clip_M18-2_07_20260211114616_DF_f39_139",
+      "state": "succeeded",
+      "official": "pass"
+    },
+    {
+      "task": "task-00096",
+      "scene": "clip_M18-2_07_20260211123046_DF_f136_236",
+      "state": "failed",
+      "official": null
+    },
+    {
+      "task": "task-00097",
+      "scene": "clip_M18-2_07_20260211132346_DF_f76_176",
+      "state": "succeeded",
+      "official": "pass"
+    },
+    {
+      "task": "task-00098",
+      "scene": "clip_M18-2_07_20260211143116_DF_f59_159",
+      "state": "succeeded",
+      "official": "pass"
+    },
+    {
+      "task": "task-00099",
+      "scene": "clip_M18-2_07_20260211144516_DF_f0_100",
+      "state": "succeeded",
+      "official": "pass"
+    },
+    {
+      "task": "task-00100",
+      "scene": "clip_M18-2_07_20260211144546_DF_f83_183",
+      "state": "succeeded",
+      "official": "pass"
+    },
+    {
+      "task": "task-00101",
+      "scene": "clip_M18-2_07_20251202093240_DF_f0_100",
+      "state": "succeeded",
+      "official": "pass"
+    },
+    {
+      "task": "task-00102",
+      "scene": "clip_M18-2_07_20260109101544_DF_f0_100",
+      "state": "failed",
+      "official": null
+    },
+    {
+      "task": "task-00103",
+      "scene": "clip_M18-2_07_20260114105545_DF_f196_296",
+      "state": "failed",
+      "official": null
+    },
+    {
+      "task": "task-00104",
+      "scene": "clip_M18-2_07_20260129130852_DF_f10_110",
+      "state": "failed",
+      "official": null
+    },
+    {
+      "task": "task-00105",
+      "scene": "clip_M18-2_07_20260130102540_DF_f20_120",
+      "state": "failed",
+      "official": null
+    }
+  ]
+}

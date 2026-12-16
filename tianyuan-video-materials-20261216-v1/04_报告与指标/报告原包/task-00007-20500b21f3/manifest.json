@@ -1,0 +1,81 @@
+{
+  "title": "task-00007",
+  "display_name": "task-00007 · V6 RLv4a step5000 · T3 · 轨迹直控 200ms · clip_M18-2_07_20251223142254_DF_f30_130",
+  "dataset_name": "T3",
+  "renderer_model": "streetgs",
+  "source_path": "[internal-path-redacted]",
+  "generated_at": "2026-12-16T14:23:50.633922+08:00",
+  "rollouts": [
+    {
+      "partial_result": {
+        "schema": "alpasim-partial-result/v1",
+        "result_status": "partial_failed",
+        "original_exit_code": 1,
+        "finalization_status": "completed",
+        "artifacts": {
+          "metrics": "metrics.parquet",
+          "evaluation_video": "generated",
+          "camera_videos": [
+            "rollout_asl_frames/camera_cross_left_120fov.mp4",
+            "rollout_asl_frames/camera_cross_right_120fov.mp4",
+            "rollout_asl_frames/camera_front_tele_30fov.mp4",
+            "rollout_asl_frames/camera_front_wide_120fov.mp4",
+            "rollout_asl_frames/camera_rear_left_70fov.mp4",
+            "rollout_asl_frames/camera_rear_right_70fov.mp4",
+            "rollout_asl_frames/camera_rear_tele_30fov.mp4"
+          ]
+        },
+        "errors": {},
+        "termination": {
+          "schema": "alpasim-safety-stop/v1",
+          "status": "failed",
+          "failure_type": "safety_event",
+          "scene_id": "clip_M18-2_07_20251223142254_DF_f30_130",
+          "rollout_id": "e98a2516-f78d-11f1-94d7-0202160a96ee",
+          "stop_timestamp_us": 7200001,
+          "timestamp_us": 7100001,
+          "reasons": [
+            "collision"
+          ],
+          "collision_actor_ids": [
+            "2"
+          ],
+          "online_metrics": {
+            "collision_any": true,
+            "offroad": false
+          }
+        },
+        "failure_type": "safety_event",
+        "coverage": {
+          "start_us": 1,
+          "end_us": 7200001,
+          "duration_s": 7.2,
+          "ego_pose_count": 73
+        }
+      },
+      "termination": {
+        "schema": "alpasim-safety-stop/v1",
+        "status": "failed",
+        "failure_type": "safety_event",
+        "scene_id": "clip_M18-2_07_20251223142254_DF_f30_130",
+        "rollout_id": "e98a2516-f78d-11f1-94d7-0202160a96ee",
+        "stop_timestamp_us": 7200001,
+        "timestamp_us": 7100001,
+        "reasons": [
+          "collision"
+        ],
+        "collision_actor_ids": [
+          "2"
+        ],
+        "online_metrics": {
+          "collision_any": true,
+          "offroad": false
+        }
+      },
+      "scene_id": "clip_M18-2_07_20251223142254_DF_f30_130",
+      "rollout_id": "e98a2516-f78d-11f1-94d7-0202160a96ee",
+      "data": "data/rollout_0000.json"
+    }
+  ],
+  "source_state": "failed"
+}

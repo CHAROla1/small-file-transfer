@@ -1,0 +1,18 @@
+{
+  "title": "task-00008",
+  "display_name": "task-00008 · V6 RLv4a step5000 · T3 · 轨迹直控 200ms · clip_M18-2_07_20251223160440_DF_f114_214",
+  "dataset_name": "T3",
+  "renderer_model": "streetgs",
+  "source_path": "[internal-path-redacted]",
+  "generated_at": "2026-12-16T14:25:45.761037+08:00",
+  "rollouts": [
+    {
+      "partial_result": null,
+      "termination": null,
+      "scene_id": "clip_M18-2_07_20251223160440_DF_f114_214",
+      "rollout_id": "1abb66a4-f78e-11f1-9156-0202160a96ee",
+      "data": "data/rollout_0000.json"
+    }
+  ],
+  "source_state": "succeeded"
+}

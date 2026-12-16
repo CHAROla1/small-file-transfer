@@ -1,0 +1,15 @@
+{
+  "expected_tasks": 102,
+  "metric_tasks": 101,
+  "passed_tasks": 51,
+  "completion_rate": 0.5,
+  "safety_rate": 0.735632183908046,
+  "safety_evaluable": 87,
+  "average_progress": 0.8538910891089109,
+  "route_rmse_full": 2.7117225346534655,
+  "speed_ratio": 1.118262207920792,
+  "speed_evaluable": 101,
+  "incomplete_records": 37,
+  "missing_tasks": 1,
+  "completion_progress_threshold": 0.95
+}

@@ -1,0 +1,40 @@
+{
+  "runs": [
+    {
+      "id": "task-00008-a2b14842c6",
+      "name": "task-00008",
+      "scene_id": "clip_M18-2_07_20251223160440_DF_f114_214",
+      "display_name": "task-00008 · V6 RLv4a step5000 · T3 · 轨迹直控 200ms · clip_M18-2_07_20251223160440_DF_f114_214",
+      "dataset_name": "T3",
+      "renderer_model": "streetgs",
+      "source": "[internal-path-redacted]",
+      "source_state": "succeeded",
+      "status": "已生成",
+      "url": "task-00008-a2b14842c6/index.html"
+    },
+    {
+      "id": "task-00007-20500b21f3",
+      "name": "task-00007",
+      "scene_id": "clip_M18-2_07_20251223142254_DF_f30_130",
+      "display_name": "task-00007 · V6 RLv4a step5000 · T3 · 轨迹直控 200ms · clip_M18-2_07_20251223142254_DF_f30_130",
+      "dataset_name": "T3",
+      "renderer_model": "streetgs",
+      "source": "[internal-path-redacted]",
+      "source_state": "failed",
+      "status": "失败 · 部分结果已生成",
+      "url": "task-00007-20500b21f3/index.html"
+    },
+    {
+      "id": "task-00002-5fec06590f",
+      "name": "task-00002",
+      "scene_id": "clip_M18-2_07_20251215133209_DF_f179_279",
+      "display_name": "task-00002 · V6 RLv4a step5000 · T3 · 轨迹直控 200ms · clip_M18-2_07_20251215133209_DF_f179_279",
+      "dataset_name": "T3",
+      "renderer_model": "streetgs",
+      "source": "[internal-path-redacted]",
+      "source_state": "failed",
+      "status": "失败 · 部分结果已生成",
+      "url": "task-00002-5fec06590f/index.html"
+    }
+  ]
+}

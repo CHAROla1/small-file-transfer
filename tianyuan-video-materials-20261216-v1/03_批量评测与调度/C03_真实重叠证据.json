@@ -1,0 +1,9 @@
+{
+  "unix_time_s": 1797231102.609713,
+  "task_ids": [
+    "task-00000",
+    "task-00001"
+  ],
+  "max_simultaneously_running_tasks": 2,
+  "interpretation": "overlapping task lifecycle intervals; not guaranteed identical GPU render instant"
+}

@@ -1,0 +1,206 @@
+{
+  "items": [
+    {
+      "code": "A01",
+      "priority": "P0",
+      "status": "已验证可用",
+      "prefix": "01_场景与渲染/A01_",
+      "evidence": "主场景原始L3前广角，101帧/10fps，10.1秒",
+      "limitations": "完整已有窗口；相机不同于闭环T3"
+    },
+    {
+      "code": "A02",
+      "priority": "P0",
+      "status": "部分可用",
+      "prefix": "01_场景与渲染/A02_",
+      "evidence": "同场景原生重建校验帧0/50/100",
+      "limitations": "缺同相机连续原轨迹回放，不作为完整画质AB"
+    },
+    {
+      "code": "A03",
+      "priority": "P0",
+      "status": "已验证可用",
+      "prefix": "01_场景与渲染/A03_",
+      "evidence": "真实Mesh、ASL车框与GT的三维查看器及俯视至斜视录屏",
+      "limitations": "采用任务书允许的查看器替代；非高斯自由视角渲染，车框为4.0s快照"
+    },
+    {
+      "code": "A04",
+      "priority": "P0",
+      "status": "已验证可用",
+      "prefix": "01_场景与渲染/A04_",
+      "evidence": "备用右转场景七路T3原片及camera_surround同步拼接",
+      "limitations": "原生单路576×320/10fps；拼接1920×1080；约9.9秒"
+    },
+    {
+      "code": "B01",
+      "priority": "P0",
+      "status": "已验证可用",
+      "prefix": "06_同步对比预览/B01_",
+      "evidence": "主场景连续前视、真实BEV、速度及独立原片",
+      "limitations": "约9.9秒完整场景；速度来自实际位姿差分，非控制指令"
+    },
+    {
+      "code": "B02",
+      "priority": "P0",
+      "status": "部分可用",
+      "prefix": "06_同步对比预览/B02_",
+      "evidence": "原始GT与两条实际轨迹叠加；保留原始与闭环独立视频",
+      "limitations": "缺严格同相机GT回放/闭环分屏；B05是双Driver对比，不能替代成原始回放"
+    },
+    {
+      "code": "B03",
+      "priority": "P0",
+      "status": "已验证可用",
+      "prefix": "02_闭环与交互/B03_",
+      "evidence": "task-00005跟车过程原片",
+      "limitations": "traffic_enabled=false且guard=false，原始周车回放；无CATK接管"
+    },
+    {
+      "code": "C01",
+      "priority": "P0",
+      "status": "部分可用",
+      "prefix": "03_批量评测与调度/C01_",
+      "evidence": "真实历史配置、DLC资源摘录、102任务状态的清晰录屏与原始数值副本",
+      "limitations": "是资料查看实录；缺DLC控制台任务详情/历史提交界面"
+    },
+    {
+      "code": "C02",
+      "priority": "P0",
+      "status": "已验证可用",
+      "prefix": "03_批量评测与调度/C02_",
+      "evidence": "九个不同场景独立原片、ID/类别清单及九宫格",
+      "limitations": "约9.9秒每段；仅场景覆盖，非九任务同时渲染证明"
+    },
+    {
+      "code": "D01",
+      "priority": "P0",
+      "status": "已验证可用",
+      "prefix": "04_报告与指标/报告原包/index.html",
+      "evidence": "完整自包含三场景视频报告及全批指标与下载",
+      "limitations": "视频目录精选3例，不是102例全视频目录；全批指标101条，分母102"
+    },
+    {
+      "code": "D02",
+      "priority": "P0",
+      "status": "已验证可用",
+      "prefix": "04_报告与指标/D02_",
+      "evidence": "真实浏览器汇总→路线→主场景播放→异常→逐任务操作录屏及5张静帧",
+      "limitations": "1920×1080/30fps导出；源仿真视频仍10fps"
+    },
+    {
+      "code": "E01",
+      "priority": "P0",
+      "status": "缺失",
+      "prefix": "05_品牌/品牌状态.md",
+      "evidence": "仅确认任务书中文名称",
+      "limitations": "正式Logo、授权标准色及英文名待人工提供"
+    },
+    {
+      "code": "A05",
+      "priority": "P1",
+      "status": "部分可用",
+      "prefix": "01_场景与渲染/A05_",
+      "evidence": "同视角ground、ground+boxes、ground+boxes+GT独立HTML和截图",
+      "limitations": "缺独立导航线和配准前后图层；不把GT称作导航"
+    },
+    {
+      "code": "B04",
+      "priority": "P1",
+      "status": "缺失",
+      "prefix": "",
+      "evidence": "未取得同场景原始/左右0.5m/航向扰动完整对照",
+      "limitations": "现有偏移实验不满足受控三组，不据代码能力推定已跑"
+    },
+    {
+      "code": "B05",
+      "priority": "P1",
+      "status": "已验证可用",
+      "prefix": "06_同步对比预览/B05_",
+      "evidence": "step5000与ckpt40000同场景T3前视、速度、实际轨迹与对应指标",
+      "limitations": "同种子/相机/交通/运行补丁；模型版本包及checkpoint一起切换，非仅权重单变量"
+    },
+    {
+      "code": "B06",
+      "priority": "P1",
+      "status": "部分可用",
+      "prefix": "02_闭环与交互/B03_",
+      "evidence": "已取得原始周车回放组",
+      "limitations": "缺同场景进度调整回放与CATK交互组，不声称展示三模式"
+    },
+    {
+      "code": "B07",
+      "priority": "P1",
+      "status": "已验证可用",
+      "prefix": "02_闭环与交互/B07_",
+      "evidence": "task-00007碰撞、task-00002 offroad前视/BEV/终止证据和部分指标",
+      "limitations": "保留实际较短终止窗口，不拉长补帧；失败不是正常完成"
+    },
+    {
+      "code": "C03",
+      "priority": "P1",
+      "status": "部分可用",
+      "prefix": "03_批量评测与调度/C03_",
+      "evidence": "真实任务生命周期时间线及最大2重叠证据",
+      "limitations": "生命周期含初始化/收尾，非GPU瞬时并行渲染证据；缺注册和补跑链录屏"
+    },
+    {
+      "code": "D03",
+      "priority": "P1",
+      "status": "部分可用",
+      "prefix": "07_实验配置与复现说明/D03_",
+      "evidence": "原始Driver每次请求timing_s与gpu_peak_mem_gb",
+      "limitations": "未取得全链渲染/物理/通信/聚合耗时；不把5Hz控制或10fps视频当运行FPS"
+    },
+    {
+      "code": "A06",
+      "priority": "P2",
+      "status": "部分可用",
+      "prefix": "01_场景与渲染/A06_",
+      "evidence": "12月16日人物变体原轨迹原生1600×900真实渲染",
+      "limitations": "补充镜头；动作约0–3.8秒，之后保持末姿；非四种修复效果严格前后对照"
+    },
+    {
+      "code": "A07",
+      "priority": "P2",
+      "status": "部分可用",
+      "prefix": "07_实验配置与复现说明/A07_",
+      "evidence": "已有native转换契约/实际校验结果、L3和T3相机配置",
+      "limitations": "历史校验副本已脱敏，本次未重新转换或验证模型二进制；非预热优化对照"
+    }
+  ],
+  "best_shots": [
+    [
+      "双Driver同场景真实分歧",
+      "06_同步对比预览/B05_同场景双Driver_同步预览.mp4",
+      "0–9.8秒",
+      "原始仿真5.700001秒起出现持续位置差异；画面时间与仿真绝对时刻不同，以对齐JSON为准"
+    ],
+    [
+      "右转七相机同步",
+      "01_场景与渲染/A04_clip_M18-2_07_20251220162525_DF_f145_245_camera_surround.mp4",
+      "2–9.8秒",
+      "连续右转及侧后视角变化"
+    ],
+    [
+      "完整闭环前视/BEV/速度",
+      "06_同步对比预览/B01_闭环前视_BEV_速度_完整场景.mp4",
+      "0–9.8秒",
+      "自车与前方车辆、实际轨迹和速度变化"
+    ],
+    [
+      "原生人物动作补充",
+      "01_场景与渲染/A06_人物动作_原轨迹原生1600x900.mp4",
+      "0–3.8秒",
+      "人物变体动作；与基线采集场景区分"
+    ],
+    [
+      "真实报告汇总到异常",
+      "04_报告与指标/D02_真实报告操作录屏_46s.mp4",
+      "完整录屏",
+      "选汇总停留、主场景播放及异常定位三段；数字可用随附PNG"
+    ]
+  ],
+  "p0_verified": 8,
+  "internal_use_only": true
+}

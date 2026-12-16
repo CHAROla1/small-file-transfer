@@ -1,0 +1,12 @@
+{
+  "scene_id": "clip_M18-2_07_20251223160440_DF_f114_214",
+  "common_interval_s": [
+    1.600001,
+    9.800001
+  ],
+  "first_divergence_s": 5.700001000000003,
+  "editorial_divergence_rule": "same simulation time position separation >0.5m for 3 consecutive 0.1s samples; not a pass metric",
+  "maximum_position_difference_m": 6.815080702779783,
+  "camera": "T3 both closed-loop; original capture uses different L3 calibration",
+  "time_alignment": "absolute simulation time; never distance-aligned"
+}

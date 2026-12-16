@@ -1,0 +1,10 @@
+{
+  "page_errors": [],
+  "http_errors": [],
+  "main_playback": true,
+  "anomaly_detail": true,
+  "metric_overview": true,
+  "screen": "1920x1080",
+  "raw_capture": "Playwright Chromium real-page video",
+  "mp4": "30fps CFR export; scene source video remains original fps"
+}

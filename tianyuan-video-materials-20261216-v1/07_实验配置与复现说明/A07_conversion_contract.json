@@ -1,0 +1,12 @@
+{
+  "schema": "streetgs_native_known_view_sky_separate_v1",
+  "sky_composition": "separate_original_clip_v1",
+  "iteration": 60000,
+  "authoritative_inventory": "BUNDLE_MANIFEST.json",
+  "completion_marker": "NATIVE_READY.json",
+  "loader": "render_native.py",
+  "use_default_render_py": false,
+  "closed_loop_validated": false,
+  "ignore_unlisted_old_files": true,
+  "source_checkpoint_unchanged": true
+}

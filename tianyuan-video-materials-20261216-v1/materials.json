@@ -1,0 +1,302 @@
+{
+  "assets": [
+    {
+      "code": "A01",
+      "path": "01_场景与渲染/A01_clip_M18-2_07_20251223160440_DF_f114_214_L3原始前广角_0-10s.mp4",
+      "notes": "原始L3相机101帧/10fps；与T3不是同一相机标定；仅内部协作",
+      "width": 1600,
+      "height": 900,
+      "fps": "10/1",
+      "duration": 10.1,
+      "frames": "101"
+    },
+    {
+      "code": "A02",
+      "path": "01_场景与渲染/A02_clip_M18-2_07_20251223160440_DF_f114_214_原生重建校验帧0.jpg",
+      "notes": "仅静帧；不是连续原轨迹回放，分栏含义以原bundle说明为准"
+    },
+    {
+      "code": "A02",
+      "path": "01_场景与渲染/A02_clip_M18-2_07_20251223160440_DF_f114_214_原生重建校验帧50.jpg",
+      "notes": "仅静帧；不是连续原轨迹回放，分栏含义以原bundle说明为准"
+    },
+    {
+      "code": "A02",
+      "path": "01_场景与渲染/A02_clip_M18-2_07_20251223160440_DF_f114_214_原生重建校验帧100.jpg",
+      "notes": "仅静帧；不是连续原轨迹回放，分栏含义以原bundle说明为准"
+    },
+    {
+      "code": "A04",
+      "path": "01_场景与渲染/A04_clip_M18-2_07_20251220162525_DF_f145_245_camera_surround.mp4",
+      "notes": "T3；源视频帧率与分辨率保留；短于建议20秒",
+      "width": 1920,
+      "height": 1080,
+      "fps": "10/1",
+      "duration": 9.9,
+      "frames": "99"
+    },
+    {
+      "code": "A04",
+      "path": "01_场景与渲染/A04_clip_M18-2_07_20251220162525_DF_f145_245_camera_cross_left_120fov.mp4",
+      "notes": "T3；源视频帧率与分辨率保留；短于建议20秒",
+      "width": 576,
+      "height": 320,
+      "fps": "10/1",
+      "duration": 9.9,
+      "frames": "99"
+    },
+    {
+      "code": "A04",
+      "path": "01_场景与渲染/A04_clip_M18-2_07_20251220162525_DF_f145_245_camera_cross_right_120fov.mp4",
+      "notes": "T3；源视频帧率与分辨率保留；短于建议20秒",
+      "width": 576,
+      "height": 320,
+      "fps": "10/1",
+      "duration": 9.9,
+      "frames": "99"
+    },
+    {
+      "code": "A04",
+      "path": "01_场景与渲染/A04_clip_M18-2_07_20251220162525_DF_f145_245_camera_front_tele_30fov.mp4",
+      "notes": "T3；源视频帧率与分辨率保留；短于建议20秒",
+      "width": 576,
+      "height": 320,
+      "fps": "10/1",
+      "duration": 9.9,
+      "frames": "99"
+    },
+    {
+      "code": "A04",
+      "path": "01_场景与渲染/A04_clip_M18-2_07_20251220162525_DF_f145_245_camera_front_wide_120fov.mp4",
+      "notes": "T3；源视频帧率与分辨率保留；短于建议20秒",
+      "width": 576,
+      "height": 320,
+      "fps": "10/1",
+      "duration": 9.9,
+      "frames": "99"
+    },
+    {
+      "code": "A04",
+      "path": "01_场景与渲染/A04_clip_M18-2_07_20251220162525_DF_f145_245_camera_rear_left_70fov.mp4",
+      "notes": "T3；源视频帧率与分辨率保留；短于建议20秒",
+      "width": 576,
+      "height": 320,
+      "fps": "10/1",
+      "duration": 9.9,
+      "frames": "99"
+    },
+    {
+      "code": "A04",
+      "path": "01_场景与渲染/A04_clip_M18-2_07_20251220162525_DF_f145_245_camera_rear_right_70fov.mp4",
+      "notes": "T3；源视频帧率与分辨率保留；短于建议20秒",
+      "width": 576,
+      "height": 320,
+      "fps": "10/1",
+      "duration": 9.9,
+      "frames": "99"
+    },
+    {
+      "code": "A04",
+      "path": "01_场景与渲染/A04_clip_M18-2_07_20251220162525_DF_f145_245_camera_rear_tele_30fov.mp4",
+      "notes": "T3；源视频帧率与分辨率保留；短于建议20秒",
+      "width": 576,
+      "height": 320,
+      "fps": "10/1",
+      "duration": 9.9,
+      "frames": "99"
+    },
+    {
+      "code": "B05",
+      "path": "02_闭环与交互/B05_clip_M18-2_07_20251223160440_DF_f114_214_step5000_front.mp4",
+      "notes": "同场景同仿真时钟T3；种子/运行时差异见复现说明，不宣称严格单变量因果实验",
+      "width": 576,
+      "height": 320,
+      "fps": "10/1",
+      "duration": 9.9,
+      "frames": "99"
+    },
+    {
+      "code": "B05",
+      "path": "02_闭环与交互/B05_clip_M18-2_07_20251223160440_DF_f114_214_ckpt40000_front.mp4",
+      "notes": "同场景同仿真时钟T3；种子/运行时差异见复现说明，不宣称严格单变量因果实验",
+      "width": 576,
+      "height": 320,
+      "fps": "10/1",
+      "duration": 9.9,
+      "frames": "99"
+    },
+    {
+      "code": "B01",
+      "path": "02_闭环与交互/B01_clip_M18-2_07_20251223160440_DF_f114_214_step5000_BEV.mp4",
+      "notes": "",
+      "width": 800,
+      "height": 800,
+      "fps": "10/1",
+      "duration": 9.9,
+      "frames": "99"
+    },
+    {
+      "code": "B01",
+      "path": "02_闭环与交互/B01_clip_M18-2_07_20251223160440_DF_f114_214_step5000_front.mp4",
+      "notes": "",
+      "width": 576,
+      "height": 320,
+      "fps": "10/1",
+      "duration": 9.9,
+      "frames": "99"
+    },
+    {
+      "code": "B03",
+      "path": "02_闭环与交互/B03_clip_M18-2_07_20251221164406_DF_f133_233_前车跟随_原周车回放.mp4",
+      "notes": "traffic_enabled=false、replay_overtake_guard=false；非CATK接管",
+      "width": 576,
+      "height": 320,
+      "fps": "10/1",
+      "duration": 9.9,
+      "frames": "99"
+    },
+    {
+      "code": "B07",
+      "path": "02_闭环与交互/B07_clip_M18-2_07_20251223142254_DF_f30_130_collision_front.mp4",
+      "notes": "",
+      "width": 576,
+      "height": 320,
+      "fps": "10/1",
+      "duration": 7.3,
+      "frames": "73"
+    },
+    {
+      "code": "B07",
+      "path": "02_闭环与交互/B07_clip_M18-2_07_20251223142254_DF_f30_130_collision_BEV.mp4",
+      "notes": "",
+      "width": 800,
+      "height": 800,
+      "fps": "10/1",
+      "duration": 7.3,
+      "frames": "73"
+    },
+    {
+      "code": "B07",
+      "path": "02_闭环与交互/B07_clip_M18-2_07_20251215133209_DF_f179_279_offroad_front.mp4",
+      "notes": "",
+      "width": 576,
+      "height": 320,
+      "fps": "10/1",
+      "duration": 6.9,
+      "frames": "69"
+    },
+    {
+      "code": "B07",
+      "path": "02_闭环与交互/B07_clip_M18-2_07_20251215133209_DF_f179_279_offroad_BEV.mp4",
+      "notes": "",
+      "width": 800,
+      "height": 800,
+      "fps": "10/1",
+      "duration": 6.9,
+      "frames": "69"
+    },
+    {
+      "code": "C02",
+      "path": "03_批量评测与调度/C02_01_clip_M18-2_07_20251223160440_DF_f114_214_front.mp4",
+      "notes": "独立完整场景约10秒；不作为真实并发证明",
+      "width": 576,
+      "height": 320,
+      "fps": "10/1",
+      "duration": 9.9,
+      "frames": "99"
+    },
+    {
+      "code": "C02",
+      "path": "03_批量评测与调度/C02_02_clip_M18-2_07_20251220162525_DF_f145_245_front.mp4",
+      "notes": "独立完整场景约10秒；不作为真实并发证明",
+      "width": 576,
+      "height": 320,
+      "fps": "10/1",
+      "duration": 9.9,
+      "frames": "99"
+    },
+    {
+      "code": "C02",
+      "path": "03_批量评测与调度/C02_03_clip_M18-2_07_20251221164406_DF_f133_233_front.mp4",
+      "notes": "独立完整场景约10秒；不作为真实并发证明",
+      "width": 576,
+      "height": 320,
+      "fps": "10/1",
+      "duration": 9.9,
+      "frames": "99"
+    },
+    {
+      "code": "C02",
+      "path": "03_批量评测与调度/C02_04_clip_M18-2_07_20251223104156_DF_f114_214_front.mp4",
+      "notes": "独立完整场景约10秒；不作为真实并发证明",
+      "width": 576,
+      "height": 320,
+      "fps": "10/1",
+      "duration": 10.1,
+      "frames": "101"
+    },
+    {
+      "code": "C02",
+      "path": "03_批量评测与调度/C02_05_clip_M18-2_07_20251227121407_DF_f6_106_front.mp4",
+      "notes": "独立完整场景约10秒；不作为真实并发证明",
+      "width": 576,
+      "height": 320,
+      "fps": "10/1",
+      "duration": 9.9,
+      "frames": "99"
+    },
+    {
+      "code": "C02",
+      "path": "03_批量评测与调度/C02_06_clip_M18-2_07_20251230190307_DF_f188_288_front.mp4",
+      "notes": "独立完整场景约10秒；不作为真实并发证明",
+      "width": 576,
+      "height": 320,
+      "fps": "10/1",
+      "duration": 9.9,
+      "frames": "99"
+    },
+    {
+      "code": "C02",
+      "path": "03_批量评测与调度/C02_07_clip_M18-2_07_20251231162207_DF_f191_291_front.mp4",
+      "notes": "独立完整场景约10秒；不作为真实并发证明",
+      "width": 576,
+      "height": 320,
+      "fps": "10/1",
+      "duration": 9.9,
+      "frames": "99"
+    },
+    {
+      "code": "C02",
+      "path": "03_批量评测与调度/C02_08_clip_M18-2_07_20260104174754_DF_f91_191_front.mp4",
+      "notes": "独立完整场景约10秒；不作为真实并发证明",
+      "width": 576,
+      "height": 320,
+      "fps": "10/1",
+      "duration": 10.1,
+      "frames": "101"
+    },
+    {
+      "code": "C02",
+      "path": "03_批量评测与调度/C02_09_clip_M18-2_07_20260109085714_DF_f169_269_front.mp4",
+      "notes": "独立完整场景约10秒；不作为真实并发证明",
+      "width": 576,
+      "height": 320,
+      "fps": "10/1",
+      "duration": 10.1,
+      "frames": "101"
+    },
+    {
+      "code": "A06",
+      "path": "01_场景与渲染/A06_人物动作_原轨迹原生1600x900.mp4",
+      "notes": "新增人物变体，非主场景原始采集同内容AB；人物动作约3.8s后保持末姿态",
+      "width": 1600,
+      "height": 900,
+      "fps": "10/1",
+      "duration": 10.1,
+      "frames": "101"
+    }
+  ],
+  "scene_id": "clip_M18-2_07_20251223160440_DF_f114_214",
+  "backup_scene_id": "clip_M18-2_07_20251220162525_DF_f145_245",
+  "private_internal_only": true
+}

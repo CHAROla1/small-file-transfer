@@ -1,0 +1,1661 @@
+{
+  "videos": [
+    {
+      "path": "01_场景与渲染/A01_clip_M18-2_07_20251223160440_DF_f114_214_L3原始前广角_0-10s.mp4",
+      "bytes": 18899186,
+      "width": 1600,
+      "height": 900,
+      "fps": "10/1",
+      "duration_s": 10.1,
+      "frames": 101,
+      "decoded_samples": [
+        {
+          "index": 0,
+          "mean": 70.21945972222223,
+          "std": 43.62887790176778
+        },
+        {
+          "index": 50,
+          "mean": 62.08855439814815,
+          "std": 41.058251883170826
+        },
+        {
+          "index": 100,
+          "mean": 73.00697245370371,
+          "std": 44.011438388489154
+        }
+      ],
+      "full_decode": "passed"
+    },
+    {
+      "path": "01_场景与渲染/A03_地面Mesh与实际车框_三维查看器录屏.mp4",
+      "bytes": 4880504,
+      "width": 1920,
+      "height": 1080,
+      "fps": "30/1",
+      "duration_s": 21.733333,
+      "frames": 652,
+      "decoded_samples": [
+        {
+          "index": 0,
+          "mean": 255.0,
+          "std": 0.0
+        },
+        {
+          "index": 326,
+          "mean": 48.15968733924897,
+          "std": 80.34605024945523
+        },
+        {
+          "index": 651,
+          "mean": 46.694465663580246,
+          "std": 80.86077142530291
+        }
+      ],
+      "full_decode": "passed"
+    },
+    {
+      "path": "01_场景与渲染/A04_clip_M18-2_07_20251220162525_DF_f145_245_camera_cross_left_120fov.mp4",
+      "bytes": 615815,
+      "width": 576,
+      "height": 320,
+      "fps": "10/1",
+      "duration_s": 9.9,
+      "frames": 99,
+      "decoded_samples": [
+        {
+          "index": 0,
+          "mean": 118.10044849537037,
+          "std": 31.717254135064977
+        },
+        {
+          "index": 49,
+          "mean": 128.59089988425927,
+          "std": 33.18853208751837
+        },
+        {
+          "index": 98,
+          "mean": 155.41244212962962,
+          "std": 52.035064487272116
+        }
+      ],
+      "full_decode": "passed"
+    },
+    {
+      "path": "01_场景与渲染/A04_clip_M18-2_07_20251220162525_DF_f145_245_camera_cross_right_120fov.mp4",
+      "bytes": 808245,
+      "width": 576,
+      "height": 320,
+      "fps": "10/1",
+      "duration_s": 9.9,
+      "frames": 99,
+      "decoded_samples": [
+        {
+          "index": 0,
+          "mean": 122.72261103877315,
+          "std": 44.67808106379469
+        },
+        {
+          "index": 49,
+          "mean": 118.32220775462963,
+          "std": 47.40444551045394
+        },
+        {
+          "index": 98,
+          "mean": 139.55705656828704,
+          "std": 35.58254119498666
+        }
+      ],
+      "full_decode": "passed"
+    },
+    {
+      "path": "01_场景与渲染/A04_clip_M18-2_07_20251220162525_DF_f145_245_camera_front_tele_30fov.mp4",
+      "bytes": 400086,
+      "width": 576,
+      "height": 320,
+      "fps": "10/1",
+      "duration_s": 9.9,
+      "frames": 99,
+      "decoded_samples": [
+        {
+          "index": 0,
+          "mean": 141.46623083043983,
+          "std": 28.224120392169986
+        },
+        {
+          "index": 49,
+          "mean": 144.8370822482639,
+          "std": 24.75623146819765
+        },
+        {
+          "index": 98,
+          "mean": 142.81752567997685,
+          "std": 22.059450166532514
+        }
+      ],
+      "full_decode": "passed"
+    },
+    {
+      "path": "01_场景与渲染/A04_clip_M18-2_07_20251220162525_DF_f145_245_camera_front_wide_120fov.mp4",
+      "bytes": 449284,
+      "width": 576,
+      "height": 320,
+      "fps": "10/1",
+      "duration_s": 9.9,
+      "frames": 99,
+      "decoded_samples": [
+        {
+          "index": 0,
+          "mean": 99.12170319733796,
+          "std": 35.69066404993597
+        },
+        {
+          "index": 49,
+          "mean": 103.46782407407407,
+          "std": 33.095607633909786
+        },
+        {
+          "index": 98,
+          "mean": 103.97107024016204,
+          "std": 32.81829248394061
+        }
+      ],
+      "full_decode": "passed"
+    },
+    {
+      "path": "01_场景与渲染/A04_clip_M18-2_07_20251220162525_DF_f145_245_camera_rear_left_70fov.mp4",
+      "bytes": 586474,
+      "width": 576,
+      "height": 320,
+      "fps": "10/1",
+      "duration_s": 9.9,
+      "frames": 99,
+      "decoded_samples": [
+        {
+          "index": 0,
+          "mean": 129.0736942997685,
+          "std": 33.114621915425374
+        },
+        {
+          "index": 49,
+          "mean": 131.0706832320602,
+          "std": 32.059295263732956
+        },
+        {
+          "index": 98,
+          "mean": 129.08555953414353,
+          "std": 30.891540143062567
+        }
+      ],
+      "full_decode": "passed"
+    },
+    {
+      "path": "01_场景与渲染/A04_clip_M18-2_07_20251220162525_DF_f145_245_camera_rear_right_70fov.mp4",
+      "bytes": 809505,
+      "width": 576,
+      "height": 320,
+      "fps": "10/1",
+      "duration_s": 9.9,
+      "frames": 99,
+      "decoded_samples": [
+        {
+          "index": 0,
+          "mean": 121.93651801215277,
+          "std": 43.77218246737052
+        },
+        {
+          "index": 49,
+          "mean": 118.53347439236111,
+          "std": 41.6138199239226
+        },
+        {
+          "index": 98,
+          "mean": 123.33963939525464,
+          "std": 20.49968957710569
+        }
+      ],
+      "full_decode": "passed"
+    },
+    {
+      "path": "01_场景与渲染/A04_clip_M18-2_07_20251220162525_DF_f145_245_camera_rear_tele_30fov.mp4",
+      "bytes": 608429,
+      "width": 576,
+      "height": 320,
+      "fps": "10/1",
+      "duration_s": 9.9,
+      "frames": 99,
+      "decoded_samples": [
+        {
+          "index": 0,
+          "mean": 131.42368344907408,
+          "std": 27.84148885376355
+        },
+        {
+          "index": 49,
+          "mean": 131.74476996527778,
+          "std": 25.89630021014238
+        },
+        {
+          "index": 98,
+          "mean": 135.24401765046295,
+          "std": 25.9188358847618
+        }
+      ],
+      "full_decode": "passed"
+    },
+    {
+      "path": "01_场景与渲染/A04_clip_M18-2_07_20251220162525_DF_f145_245_camera_surround.mp4",
+      "bytes": 4800351,
+      "width": 1920,
+      "height": 1080,
+      "fps": "10/1",
+      "duration_s": 9.9,
+      "frames": 99,
+      "decoded_samples": [
+        {
+          "index": 0,
+          "mean": 70.93338541666667,
+          "std": 63.89173090898909
+        },
+        {
+          "index": 49,
+          "mean": 72.55954941486625,
+          "std": 64.53623469077
+        },
+        {
+          "index": 98,
+          "mean": 75.88605822402263,
+          "std": 67.06515660792495
+        }
+      ],
+      "full_decode": "passed"
+    },
+    {
+      "path": "01_场景与渲染/A06_人物动作_原轨迹原生1600x900.mp4",
+      "bytes": 10870025,
+      "width": 1600,
+      "height": 900,
+      "fps": "10/1",
+      "duration_s": 10.1,
+      "frames": 101,
+      "decoded_samples": [
+        {
+          "index": 0,
+          "mean": 78.63243287037037,
+          "std": 33.48293716177377
+        },
+        {
+          "index": 50,
+          "mean": 71.08302800925927,
+          "std": 32.8437919342179
+        },
+        {
+          "index": 100,
+          "mean": 79.43448958333333,
+          "std": 32.71442997754473
+        }
+      ],
+      "full_decode": "passed"
+    },
+    {
+      "path": "02_闭环与交互/B01_clip_M18-2_07_20251223160440_DF_f114_214_step5000_BEV.mp4",
+      "bytes": 1359296,
+      "width": 800,
+      "height": 800,
+      "fps": "10/1",
+      "duration_s": 9.9,
+      "frames": 99,
+      "decoded_samples": [
+        {
+          "index": 0,
+          "mean": 244.05847083333333,
+          "std": 42.22788064866998
+        },
+        {
+          "index": 49,
+          "mean": 243.28578854166668,
+          "std": 43.81487791826863
+        },
+        {
+          "index": 98,
+          "mean": 243.22741614583333,
+          "std": 43.8192845807351
+        }
+      ],
+      "full_decode": "passed"
+    },
+    {
+      "path": "02_闭环与交互/B01_clip_M18-2_07_20251223160440_DF_f114_214_step5000_front.mp4",
+      "bytes": 719780,
+      "width": 576,
+      "height": 320,
+      "fps": "10/1",
+      "duration_s": 9.9,
+      "frames": 99,
+      "decoded_samples": [
+        {
+          "index": 0,
+          "mean": 86.87524052372684,
+          "std": 40.13515195093429
+        },
+        {
+          "index": 49,
+          "mean": 83.35321361400463,
+          "std": 40.5146614522188
+        },
+        {
+          "index": 98,
+          "mean": 87.26632125289352,
+          "std": 37.57082261863368
+        }
+      ],
+      "full_decode": "passed"
+    },
+    {
+      "path": "02_闭环与交互/B03_clip_M18-2_07_20251221164406_DF_f133_233_前车跟随_原周车回放.mp4",
+      "bytes": 941483,
+      "width": 576,
+      "height": 320,
+      "fps": "10/1",
+      "duration_s": 9.9,
+      "frames": 99,
+      "decoded_samples": [
+        {
+          "index": 0,
+          "mean": 82.03105649594907,
+          "std": 44.51177460879873
+        },
+        {
+          "index": 49,
+          "mean": 90.33764467592593,
+          "std": 41.88374132238882
+        },
+        {
+          "index": 98,
+          "mean": 82.94902162905093,
+          "std": 43.234729226509636
+        }
+      ],
+      "full_decode": "passed"
+    },
+    {
+      "path": "02_闭环与交互/B05_clip_M18-2_07_20251223160440_DF_f114_214_ckpt40000_front.mp4",
+      "bytes": 702986,
+      "width": 576,
+      "height": 320,
+      "fps": "10/1",
+      "duration_s": 9.9,
+      "frames": 99,
+      "decoded_samples": [
+        {
+          "index": 0,
+          "mean": 86.89971245659723,
+          "std": 40.12784283879869
+        },
+        {
+          "index": 49,
+          "mean": 83.45414858217593,
+          "std": 40.51069794075983
+        },
+        {
+          "index": 98,
+          "mean": 81.35351381655093,
+          "std": 39.80158086372652
+        }
+      ],
+      "full_decode": "passed"
+    },
+    {
+      "path": "02_闭环与交互/B05_clip_M18-2_07_20251223160440_DF_f114_214_step5000_front.mp4",
+      "bytes": 719780,
+      "width": 576,
+      "height": 320,
+      "fps": "10/1",
+      "duration_s": 9.9,
+      "frames": 99,
+      "decoded_samples": [
+        {
+          "index": 0,
+          "mean": 86.87524052372684,
+          "std": 40.13515195093429
+        },
+        {
+          "index": 49,
+          "mean": 83.35321361400463,
+          "std": 40.5146614522188
+        },
+        {
+          "index": 98,
+          "mean": 87.26632125289352,
+          "std": 37.57082261863368
+        }
+      ],
+      "full_decode": "passed"
+    },
+    {
+      "path": "02_闭环与交互/B07_clip_M18-2_07_20251215133209_DF_f179_279_offroad_BEV.mp4",
+      "bytes": 1761252,
+      "width": 800,
+      "height": 800,
+      "fps": "10/1",
+      "duration_s": 6.9,
+      "frames": 69,
+      "decoded_samples": [
+        {
+          "index": 0,
+          "mean": 245.41113229166666,
+          "std": 40.22305463792395
+        },
+        {
+          "index": 34,
+          "mean": 242.68552604166666,
+          "std": 43.907087280087204
+        },
+        {
+          "index": 68,
+          "mean": 244.02665729166668,
+          "std": 42.795544803329726
+        }
+      ],
+      "full_decode": "passed"
+    },
+    {
+      "path": "02_闭环与交互/B07_clip_M18-2_07_20251215133209_DF_f179_279_offroad_front.mp4",
+      "bytes": 401911,
+      "width": 576,
+      "height": 320,
+      "fps": "10/1",
+      "duration_s": 6.9,
+      "frames": 69,
+      "decoded_samples": [
+        {
+          "index": 0,
+          "mean": 100.10916341145834,
+          "std": 34.2973173579682
+        },
+        {
+          "index": 34,
+          "mean": 100.69619864004629,
+          "std": 36.102100214791875
+        },
+        {
+          "index": 68,
+          "mean": 89.26542426215278,
+          "std": 36.63865922889741
+        }
+      ],
+      "full_decode": "passed"
+    },
+    {
+      "path": "02_闭环与交互/B07_clip_M18-2_07_20251223142254_DF_f30_130_collision_BEV.mp4",
+      "bytes": 1677998,
+      "width": 800,
+      "height": 800,
+      "fps": "10/1",
+      "duration_s": 7.3,
+      "frames": 73,
+      "decoded_samples": [
+        {
+          "index": 0,
+          "mean": 245.373621875,
+          "std": 39.14783319922728
+        },
+        {
+          "index": 36,
+          "mean": 244.21816927083333,
+          "std": 41.43653575527799
+        },
+        {
+          "index": 72,
+          "mean": 243.1121734375,
+          "std": 43.416415229619695
+        }
+      ],
+      "full_decode": "passed"
+    },
+    {
+      "path": "02_闭环与交互/B07_clip_M18-2_07_20251223142254_DF_f30_130_collision_front.mp4",
+      "bytes": 477480,
+      "width": 576,
+      "height": 320,
+      "fps": "10/1",
+      "duration_s": 7.3,
+      "frames": 73,
+      "decoded_samples": [
+        {
+          "index": 0,
+          "mean": 80.20612160011574,
+          "std": 45.16126233472089
+        },
+        {
+          "index": 36,
+          "mean": 86.03145435474536,
+          "std": 41.63522650439244
+        },
+        {
+          "index": 72,
+          "mean": 82.45933883101851,
+          "std": 38.209808520645375
+        }
+      ],
+      "full_decode": "passed"
+    },
+    {
+      "path": "03_批量评测与调度/C01_历史配置与结果查看_非控制台实录.mp4",
+      "bytes": 2357353,
+      "width": 1920,
+      "height": 1080,
+      "fps": "30/1",
+      "duration_s": 52.6,
+      "frames": 1578,
+      "decoded_samples": [
+        {
+          "index": 0,
+          "mean": 21.67738715277778,
+          "std": 8.316170724171322
+        },
+        {
+          "index": 789,
+          "mean": 26.08750675154321,
+          "std": 21.13212011499429
+        },
+        {
+          "index": 1577,
+          "mean": 26.766152102623458,
+          "std": 23.65777896698804
+        }
+      ],
+      "full_decode": "passed"
+    },
+    {
+      "path": "03_批量评测与调度/C02_01_clip_M18-2_07_20251223160440_DF_f114_214_front.mp4",
+      "bytes": 719780,
+      "width": 576,
+      "height": 320,
+      "fps": "10/1",
+      "duration_s": 9.9,
+      "frames": 99,
+      "decoded_samples": [
+        {
+          "index": 0,
+          "mean": 86.87524052372684,
+          "std": 40.13515195093429
+        },
+        {
+          "index": 49,
+          "mean": 83.35321361400463,
+          "std": 40.5146614522188
+        },
+        {
+          "index": 98,
+          "mean": 87.26632125289352,
+          "std": 37.57082261863368
+        }
+      ],
+      "full_decode": "passed"
+    },
+    {
+      "path": "03_批量评测与调度/C02_02_clip_M18-2_07_20251220162525_DF_f145_245_front.mp4",
+      "bytes": 449284,
+      "width": 576,
+      "height": 320,
+      "fps": "10/1",
+      "duration_s": 9.9,
+      "frames": 99,
+      "decoded_samples": [
+        {
+          "index": 0,
+          "mean": 99.12170319733796,
+          "std": 35.69066404993597
+        },
+        {
+          "index": 49,
+          "mean": 103.46782407407407,
+          "std": 33.095607633909786
+        },
+        {
+          "index": 98,
+          "mean": 103.97107024016204,
+          "std": 32.81829248394061
+        }
+      ],
+      "full_decode": "passed"
+    },
+    {
+      "path": "03_批量评测与调度/C02_03_clip_M18-2_07_20251221164406_DF_f133_233_front.mp4",
+      "bytes": 941483,
+      "width": 576,
+      "height": 320,
+      "fps": "10/1",
+      "duration_s": 9.9,
+      "frames": 99,
+      "decoded_samples": [
+        {
+          "index": 0,
+          "mean": 82.03105649594907,
+          "std": 44.51177460879873
+        },
+        {
+          "index": 49,
+          "mean": 90.33764467592593,
+          "std": 41.88374132238882
+        },
+        {
+          "index": 98,
+          "mean": 82.94902162905093,
+          "std": 43.234729226509636
+        }
+      ],
+      "full_decode": "passed"
+    },
+    {
+      "path": "03_批量评测与调度/C02_04_clip_M18-2_07_20251223104156_DF_f114_214_front.mp4",
+      "bytes": 672754,
+      "width": 576,
+      "height": 320,
+      "fps": "10/1",
+      "duration_s": 10.1,
+      "frames": 101,
+      "decoded_samples": [
+        {
+          "index": 0,
+          "mean": 94.65369104456019,
+          "std": 40.68776247298679
+        },
+        {
+          "index": 50,
+          "mean": 89.41854745370371,
+          "std": 43.68227321005075
+        },
+        {
+          "index": 100,
+          "mean": 90.77236508969908,
+          "std": 43.381685178478016
+        }
+      ],
+      "full_decode": "passed"
+    },
+    {
+      "path": "03_批量评测与调度/C02_05_clip_M18-2_07_20251227121407_DF_f6_106_front.mp4",
+      "bytes": 673969,
+      "width": 576,
+      "height": 320,
+      "fps": "10/1",
+      "duration_s": 9.9,
+      "frames": 99,
+      "decoded_samples": [
+        {
+          "index": 0,
+          "mean": 102.82062536168982,
+          "std": 38.13817384357583
+        },
+        {
+          "index": 49,
+          "mean": 109.2771412037037,
+          "std": 34.54000922363395
+        },
+        {
+          "index": 98,
+          "mean": 112.94055085358796,
+          "std": 36.56587518867091
+        }
+      ],
+      "full_decode": "passed"
+    },
+    {
+      "path": "03_批量评测与调度/C02_06_clip_M18-2_07_20251230190307_DF_f188_288_front.mp4",
+      "bytes": 342438,
+      "width": 576,
+      "height": 320,
+      "fps": "10/1",
+      "duration_s": 9.9,
+      "frames": 99,
+      "decoded_samples": [
+        {
+          "index": 0,
+          "mean": 86.50949797453704,
+          "std": 32.93026947627939
+        },
+        {
+          "index": 49,
+          "mean": 82.42826967592593,
+          "std": 35.708739931695305
+        },
+        {
+          "index": 98,
+          "mean": 79.83115415219908,
+          "std": 36.70492821781478
+        }
+      ],
+      "full_decode": "passed"
+    },
+    {
+      "path": "03_批量评测与调度/C02_07_clip_M18-2_07_20251231162207_DF_f191_291_front.mp4",
+      "bytes": 512393,
+      "width": 576,
+      "height": 320,
+      "fps": "10/1",
+      "duration_s": 9.9,
+      "frames": 99,
+      "decoded_samples": [
+        {
+          "index": 0,
+          "mean": 87.80599320023148,
+          "std": 41.23059030010055
+        },
+        {
+          "index": 49,
+          "mean": 86.98270037615741,
+          "std": 46.18203077958698
+        },
+        {
+          "index": 98,
+          "mean": 91.23225007233796,
+          "std": 44.765404330229416
+        }
+      ],
+      "full_decode": "passed"
+    },
+    {
+      "path": "03_批量评测与调度/C02_08_clip_M18-2_07_20260104174754_DF_f91_191_front.mp4",
+      "bytes": 387281,
+      "width": 576,
+      "height": 320,
+      "fps": "10/1",
+      "duration_s": 10.1,
+      "frames": 101,
+      "decoded_samples": [
+        {
+          "index": 0,
+          "mean": 97.47240668402777,
+          "std": 33.54395245891708
+        },
+        {
+          "index": 50,
+          "mean": 98.6119411892361,
+          "std": 33.460263348720886
+        },
+        {
+          "index": 100,
+          "mean": 99.90544885706018,
+          "std": 32.245663007758985
+        }
+      ],
+      "full_decode": "passed"
+    },
+    {
+      "path": "03_批量评测与调度/C02_09_clip_M18-2_07_20260109085714_DF_f169_269_front.mp4",
+      "bytes": 421369,
+      "width": 576,
+      "height": 320,
+      "fps": "10/1",
+      "duration_s": 10.1,
+      "frames": 101,
+      "decoded_samples": [
+        {
+          "index": 0,
+          "mean": 115.04805049189815,
+          "std": 35.76025042083242
+        },
+        {
+          "index": 50,
+          "mean": 118.61568467881945,
+          "std": 36.92367926655457
+        },
+        {
+          "index": 100,
+          "mean": 117.03891059027778,
+          "std": 35.66974303036872
+        }
+      ],
+      "full_decode": "passed"
+    },
+    {
+      "path": "04_报告与指标/D02_真实报告操作录屏_46s.mp4",
+      "bytes": 4670768,
+      "width": 1920,
+      "height": 1080,
+      "fps": "30/1",
+      "duration_s": 45.833333,
+      "frames": 1375,
+      "decoded_samples": [
+        {
+          "index": 0,
+          "mean": 148.04338268389918,
+          "std": 44.90200205232174
+        },
+        {
+          "index": 687,
+          "mean": 44.191412680041154,
+          "std": 63.14387968299039
+        },
+        {
+          "index": 1374,
+          "mean": 246.47442772633744,
+          "std": 17.01570182122381
+        }
+      ],
+      "full_decode": "passed"
+    },
+    {
+      "path": "04_报告与指标/报告原包/task-00002-5fec06590f/media/rollout_0000/00_camera_surround.mp4",
+      "bytes": 4453125,
+      "width": 1920,
+      "height": 1080,
+      "fps": "10/1",
+      "duration_s": 6.9,
+      "frames": 69,
+      "decoded_samples": [
+        {
+          "index": 0,
+          "mean": 69.34383166152263,
+          "std": 63.76346225729517
+        },
+        {
+          "index": 34,
+          "mean": 73.76120659722223,
+          "std": 67.86809736307282
+        },
+        {
+          "index": 68,
+          "mean": 70.27984776877572,
+          "std": 65.48989688800843
+        }
+      ],
+      "full_decode": "passed"
+    },
+    {
+      "path": "04_报告与指标/报告原包/task-00002-5fec06590f/media/rollout_0000/01_camera_cross_left_120fov.mp4",
+      "bytes": 548153,
+      "width": 576,
+      "height": 320,
+      "fps": "10/1",
+      "duration_s": 6.9,
+      "frames": 69,
+      "decoded_samples": [
+        {
+          "index": 0,
+          "mean": 143.95290617766204,
+          "std": 32.74694682649359
+        },
+        {
+          "index": 34,
+          "mean": 152.4462474681713,
+          "std": 34.13816748172386
+        },
+        {
+          "index": 68,
+          "mean": 130.51986762152777,
+          "std": 48.23298460511915
+        }
+      ],
+      "full_decode": "passed"
+    },
+    {
+      "path": "04_报告与指标/报告原包/task-00002-5fec06590f/media/rollout_0000/02_camera_cross_right_120fov.mp4",
+      "bytes": 604653,
+      "width": 576,
+      "height": 320,
+      "fps": "10/1",
+      "duration_s": 6.9,
+      "frames": 69,
+      "decoded_samples": [
+        {
+          "index": 0,
+          "mean": 131.5400444878472,
+          "std": 45.572855620889776
+        },
+        {
+          "index": 34,
+          "mean": 151.81595052083333,
+          "std": 35.467667397524096
+        },
+        {
+          "index": 68,
+          "mean": 137.22641239872686,
+          "std": 41.182554571211014
+        }
+      ],
+      "full_decode": "passed"
+    },
+    {
+      "path": "04_报告与指标/报告原包/task-00002-5fec06590f/media/rollout_0000/03_camera_front_tele_30fov.mp4",
+      "bytes": 483911,
+      "width": 576,
+      "height": 320,
+      "fps": "10/1",
+      "duration_s": 6.9,
+      "frames": 69,
+      "decoded_samples": [
+        {
+          "index": 0,
+          "mean": 122.29351490162037,
+          "std": 33.10573781388357
+        },
+        {
+          "index": 34,
+          "mean": 93.506884765625,
+          "std": 33.488107303681296
+        },
+        {
+          "index": 68,
+          "mean": 118.53758499710648,
+          "std": 30.09147316462804
+        }
+      ],
+      "full_decode": "passed"
+    },
+    {
+      "path": "04_报告与指标/报告原包/task-00002-5fec06590f/media/rollout_0000/04_camera_front_wide_120fov.mp4",
+      "bytes": 401911,
+      "width": 576,
+      "height": 320,
+      "fps": "10/1",
+      "duration_s": 6.9,
+      "frames": 69,
+      "decoded_samples": [
+        {
+          "index": 0,
+          "mean": 100.10916341145834,
+          "std": 34.2973173579682
+        },
+        {
+          "index": 34,
+          "mean": 100.69619864004629,
+          "std": 36.102100214791875
+        },
+        {
+          "index": 68,
+          "mean": 89.26542426215278,
+          "std": 36.63865922889741
+        }
+      ],
+      "full_decode": "passed"
+    },
+    {
+      "path": "04_报告与指标/报告原包/task-00002-5fec06590f/media/rollout_0000/05_camera_rear_left_70fov.mp4",
+      "bytes": 586718,
+      "width": 576,
+      "height": 320,
+      "fps": "10/1",
+      "duration_s": 6.9,
+      "frames": 69,
+      "decoded_samples": [
+        {
+          "index": 0,
+          "mean": 121.66184534143518,
+          "std": 42.23590783718075
+        },
+        {
+          "index": 34,
+          "mean": 149.8672381365741,
+          "std": 35.6317554126924
+        },
+        {
+          "index": 68,
+          "mean": 123.1681495949074,
+          "std": 38.51629930600727
+        }
+      ],
+      "full_decode": "passed"
+    },
+    {
+      "path": "04_报告与指标/报告原包/task-00002-5fec06590f/media/rollout_0000/06_camera_rear_right_70fov.mp4",
+      "bytes": 899950,
+      "width": 576,
+      "height": 320,
+      "fps": "10/1",
+      "duration_s": 6.9,
+      "frames": 69,
+      "decoded_samples": [
+        {
+          "index": 0,
+          "mean": 105.04164858217592,
+          "std": 46.343709003588174
+        },
+        {
+          "index": 34,
+          "mean": 133.48601164641204,
+          "std": 42.95388164053579
+        },
+        {
+          "index": 68,
+          "mean": 133.9022316261574,
+          "std": 38.58417331432288
+        }
+      ],
+      "full_decode": "passed"
+    },
+    {
+      "path": "04_报告与指标/报告原包/task-00002-5fec06590f/media/rollout_0000/07_camera_rear_tele_30fov.mp4",
+      "bytes": 565922,
+      "width": 576,
+      "height": 320,
+      "fps": "10/1",
+      "duration_s": 6.9,
+      "frames": 69,
+      "decoded_samples": [
+        {
+          "index": 0,
+          "mean": 108.05251012731482,
+          "std": 44.503194771024404
+        },
+        {
+          "index": 34,
+          "mean": 120.51420355902778,
+          "std": 44.85626999791455
+        },
+        {
+          "index": 68,
+          "mean": 147.3595015914352,
+          "std": 31.6568921283339
+        }
+      ],
+      "full_decode": "passed"
+    },
+    {
+      "path": "04_报告与指标/报告原包/task-00002-5fec06590f/media/rollout_0000/08_bev.mp4",
+      "bytes": 1761252,
+      "width": 800,
+      "height": 800,
+      "fps": "10/1",
+      "duration_s": 6.9,
+      "frames": 69,
+      "decoded_samples": [
+        {
+          "index": 0,
+          "mean": 245.41113229166666,
+          "std": 40.22305463792395
+        },
+        {
+          "index": 34,
+          "mean": 242.68552604166666,
+          "std": 43.907087280087204
+        },
+        {
+          "index": 68,
+          "mean": 244.02665729166668,
+          "std": 42.795544803329726
+        }
+      ],
+      "full_decode": "passed"
+    },
+    {
+      "path": "04_报告与指标/报告原包/task-00007-20500b21f3/media/rollout_0000/00_camera_surround.mp4",
+      "bytes": 5091571,
+      "width": 1920,
+      "height": 1080,
+      "fps": "10/1",
+      "duration_s": 7.3,
+      "frames": 73,
+      "decoded_samples": [
+        {
+          "index": 0,
+          "mean": 61.112635191615226,
+          "std": 61.69278416737743
+        },
+        {
+          "index": 36,
+          "mean": 62.23572273662551,
+          "std": 61.27759586353391
+        },
+        {
+          "index": 72,
+          "mean": 55.74465518904321,
+          "std": 55.564262958819945
+        }
+      ],
+      "full_decode": "passed"
+    },
+    {
+      "path": "04_报告与指标/报告原包/task-00007-20500b21f3/media/rollout_0000/01_camera_cross_left_120fov.mp4",
+      "bytes": 607939,
+      "width": 576,
+      "height": 320,
+      "fps": "10/1",
+      "duration_s": 7.3,
+      "frames": 73,
+      "decoded_samples": [
+        {
+          "index": 0,
+          "mean": 115.08053747106482,
+          "std": 51.33072419190374
+        },
+        {
+          "index": 36,
+          "mean": 122.45817780671297,
+          "std": 47.02025228289129
+        },
+        {
+          "index": 72,
+          "mean": 127.51491066261575,
+          "std": 35.49099464236735
+        }
+      ],
+      "full_decode": "passed"
+    },
+    {
+      "path": "04_报告与指标/报告原包/task-00007-20500b21f3/media/rollout_0000/02_camera_cross_right_120fov.mp4",
+      "bytes": 966861,
+      "width": 576,
+      "height": 320,
+      "fps": "10/1",
+      "duration_s": 7.3,
+      "frames": 73,
+      "decoded_samples": [
+        {
+          "index": 0,
+          "mean": 114.03799732349538,
+          "std": 40.82793142588155
+        },
+        {
+          "index": 36,
+          "mean": 115.60570384837963,
+          "std": 40.462115089813885
+        },
+        {
+          "index": 72,
+          "mean": 83.47971824363425,
+          "std": 40.58623984599586
+        }
+      ],
+      "full_decode": "passed"
+    },
+    {
+      "path": "04_报告与指标/报告原包/task-00007-20500b21f3/media/rollout_0000/03_camera_front_tele_30fov.mp4",
+      "bytes": 469505,
+      "width": 576,
+      "height": 320,
+      "fps": "10/1",
+      "duration_s": 7.3,
+      "frames": 73,
+      "decoded_samples": [
+        {
+          "index": 0,
+          "mean": 114.38435872395833,
+          "std": 41.53679310903497
+        },
+        {
+          "index": 36,
+          "mean": 126.65902958622685,
+          "std": 41.199610589369705
+        },
+        {
+          "index": 72,
+          "mean": 114.92003580729167,
+          "std": 35.95568323264278
+        }
+      ],
+      "full_decode": "passed"
+    },
+    {
+      "path": "04_报告与指标/报告原包/task-00007-20500b21f3/media/rollout_0000/04_camera_front_wide_120fov.mp4",
+      "bytes": 477480,
+      "width": 576,
+      "height": 320,
+      "fps": "10/1",
+      "duration_s": 7.3,
+      "frames": 73,
+      "decoded_samples": [
+        {
+          "index": 0,
+          "mean": 80.20612160011574,
+          "std": 45.16126233472089
+        },
+        {
+          "index": 36,
+          "mean": 86.03145435474536,
+          "std": 41.63522650439244
+        },
+        {
+          "index": 72,
+          "mean": 82.45933883101851,
+          "std": 38.209808520645375
+        }
+      ],
+      "full_decode": "passed"
+    },
+    {
+      "path": "04_报告与指标/报告原包/task-00007-20500b21f3/media/rollout_0000/05_camera_rear_left_70fov.mp4",
+      "bytes": 569832,
+      "width": 576,
+      "height": 320,
+      "fps": "10/1",
+      "duration_s": 7.3,
+      "frames": 73,
+      "decoded_samples": [
+        {
+          "index": 0,
+          "mean": 99.09355287905093,
+          "std": 51.05074124647222
+        },
+        {
+          "index": 36,
+          "mean": 98.15551396122684,
+          "std": 50.26157874822245
+        },
+        {
+          "index": 72,
+          "mean": 100.78762478298611,
+          "std": 42.612669424474944
+        }
+      ],
+      "full_decode": "passed"
+    },
+    {
+      "path": "04_报告与指标/报告原包/task-00007-20500b21f3/media/rollout_0000/06_camera_rear_right_70fov.mp4",
+      "bytes": 942592,
+      "width": 576,
+      "height": 320,
+      "fps": "10/1",
+      "duration_s": 7.3,
+      "frames": 73,
+      "decoded_samples": [
+        {
+          "index": 0,
+          "mean": 128.444873046875,
+          "std": 40.56956178998657
+        },
+        {
+          "index": 36,
+          "mean": 107.67541051793981,
+          "std": 42.200228019459914
+        },
+        {
+          "index": 72,
+          "mean": 64.79980107060184,
+          "std": 38.51052137741315
+        }
+      ],
+      "full_decode": "passed"
+    },
+    {
+      "path": "04_报告与指标/报告原包/task-00007-20500b21f3/media/rollout_0000/07_camera_rear_tele_30fov.mp4",
+      "bytes": 516369,
+      "width": 576,
+      "height": 320,
+      "fps": "10/1",
+      "duration_s": 7.3,
+      "frames": 73,
+      "decoded_samples": [
+        {
+          "index": 0,
+          "mean": 103.20441623263889,
+          "std": 44.13490738566621
+        },
+        {
+          "index": 36,
+          "mean": 101.58478551793982,
+          "std": 46.41539906617911
+        },
+        {
+          "index": 72,
+          "mean": 86.88711118344908,
+          "std": 41.90113534839944
+        }
+      ],
+      "full_decode": "passed"
+    },
+    {
+      "path": "04_报告与指标/报告原包/task-00007-20500b21f3/media/rollout_0000/08_bev.mp4",
+      "bytes": 1677998,
+      "width": 800,
+      "height": 800,
+      "fps": "10/1",
+      "duration_s": 7.3,
+      "frames": 73,
+      "decoded_samples": [
+        {
+          "index": 0,
+          "mean": 245.373621875,
+          "std": 39.14783319922728
+        },
+        {
+          "index": 36,
+          "mean": 244.21816927083333,
+          "std": 41.43653575527799
+        },
+        {
+          "index": 72,
+          "mean": 243.1121734375,
+          "std": 43.416415229619695
+        }
+      ],
+      "full_decode": "passed"
+    },
+    {
+      "path": "04_报告与指标/报告原包/task-00008-a2b14842c6/media/rollout_0000/00_camera_surround.mp4",
+      "bytes": 7255480,
+      "width": 1920,
+      "height": 1080,
+      "fps": "10/1",
+      "duration_s": 9.9,
+      "frames": 99,
+      "decoded_samples": [
+        {
+          "index": 0,
+          "mean": 61.88798611111111,
+          "std": 59.26533781522892
+        },
+        {
+          "index": 49,
+          "mean": 61.62095470036008,
+          "std": 59.017677541988824
+        },
+        {
+          "index": 98,
+          "mean": 64.62358844521604,
+          "std": 62.638514707522575
+        }
+      ],
+      "full_decode": "passed"
+    },
+    {
+      "path": "04_报告与指标/报告原包/task-00008-a2b14842c6/media/rollout_0000/01_camera_cross_left_120fov.mp4",
+      "bytes": 1193157,
+      "width": 576,
+      "height": 320,
+      "fps": "10/1",
+      "duration_s": 9.9,
+      "frames": 99,
+      "decoded_samples": [
+        {
+          "index": 0,
+          "mean": 126.38317057291667,
+          "std": 42.11603529032546
+        },
+        {
+          "index": 49,
+          "mean": 106.27657515914352,
+          "std": 45.904617525787835
+        },
+        {
+          "index": 98,
+          "mean": 141.06818214699075,
+          "std": 46.54730708115488
+        }
+      ],
+      "full_decode": "passed"
+    },
+    {
+      "path": "04_报告与指标/报告原包/task-00008-a2b14842c6/media/rollout_0000/02_camera_cross_right_120fov.mp4",
+      "bytes": 1245033,
+      "width": 576,
+      "height": 320,
+      "fps": "10/1",
+      "duration_s": 9.9,
+      "frames": 99,
+      "decoded_samples": [
+        {
+          "index": 0,
+          "mean": 117.46999240451389,
+          "std": 36.193369320785
+        },
+        {
+          "index": 49,
+          "mean": 120.96490885416667,
+          "std": 40.4613289771697
+        },
+        {
+          "index": 98,
+          "mean": 142.72467809606482,
+          "std": 41.58334904275924
+        }
+      ],
+      "full_decode": "passed"
+    },
+    {
+      "path": "04_报告与指标/报告原包/task-00008-a2b14842c6/media/rollout_0000/03_camera_front_tele_30fov.mp4",
+      "bytes": 662893,
+      "width": 576,
+      "height": 320,
+      "fps": "10/1",
+      "duration_s": 9.9,
+      "frames": 99,
+      "decoded_samples": [
+        {
+          "index": 0,
+          "mean": 127.886181640625,
+          "std": 31.17893446163447
+        },
+        {
+          "index": 49,
+          "mean": 120.84071180555556,
+          "std": 26.717706685006938
+        },
+        {
+          "index": 98,
+          "mean": 125.32673972800926,
+          "std": 27.145180206151622
+        }
+      ],
+      "full_decode": "passed"
+    },
+    {
+      "path": "04_报告与指标/报告原包/task-00008-a2b14842c6/media/rollout_0000/04_camera_front_wide_120fov.mp4",
+      "bytes": 719780,
+      "width": 576,
+      "height": 320,
+      "fps": "10/1",
+      "duration_s": 9.9,
+      "frames": 99,
+      "decoded_samples": [
+        {
+          "index": 0,
+          "mean": 86.87524052372684,
+          "std": 40.13515195093429
+        },
+        {
+          "index": 49,
+          "mean": 83.35321361400463,
+          "std": 40.5146614522188
+        },
+        {
+          "index": 98,
+          "mean": 87.26632125289352,
+          "std": 37.57082261863368
+        }
+      ],
+      "full_decode": "passed"
+    },
+    {
+      "path": "04_报告与指标/报告原包/task-00008-a2b14842c6/media/rollout_0000/05_camera_rear_left_70fov.mp4",
+      "bytes": 1058606,
+      "width": 576,
+      "height": 320,
+      "fps": "10/1",
+      "duration_s": 9.9,
+      "frames": 99,
+      "decoded_samples": [
+        {
+          "index": 0,
+          "mean": 96.51655635127315,
+          "std": 46.00031923785371
+        },
+        {
+          "index": 49,
+          "mean": 129.66510597511575,
+          "std": 36.476927012592874
+        },
+        {
+          "index": 98,
+          "mean": 126.1800564236111,
+          "std": 43.204147563878095
+        }
+      ],
+      "full_decode": "passed"
+    },
+    {
+      "path": "04_报告与指标/报告原包/task-00008-a2b14842c6/media/rollout_0000/06_camera_rear_right_70fov.mp4",
+      "bytes": 1156979,
+      "width": 576,
+      "height": 320,
+      "fps": "10/1",
+      "duration_s": 9.9,
+      "frames": 99,
+      "decoded_samples": [
+        {
+          "index": 0,
+          "mean": 98.14463433159722,
+          "std": 36.60163211311174
+        },
+        {
+          "index": 49,
+          "mean": 97.36594690393518,
+          "std": 37.12313380853343
+        },
+        {
+          "index": 98,
+          "mean": 87.9669288917824,
+          "std": 43.55710028980977
+        }
+      ],
+      "full_decode": "passed"
+    },
+    {
+      "path": "04_报告与指标/报告原包/task-00008-a2b14842c6/media/rollout_0000/07_camera_rear_tele_30fov.mp4",
+      "bytes": 801410,
+      "width": 576,
+      "height": 320,
+      "fps": "10/1",
+      "duration_s": 9.9,
+      "frames": 99,
+      "decoded_samples": [
+        {
+          "index": 0,
+          "mean": 96.82304144965278,
+          "std": 36.262250021203585
+        },
+        {
+          "index": 49,
+          "mean": 98.75607819733796,
+          "std": 35.939614195842005
+        },
+        {
+          "index": 98,
+          "mean": 83.52491319444445,
+          "std": 39.450235083831224
+        }
+      ],
+      "full_decode": "passed"
+    },
+    {
+      "path": "04_报告与指标/报告原包/task-00008-a2b14842c6/media/rollout_0000/08_bev.mp4",
+      "bytes": 1359296,
+      "width": 800,
+      "height": 800,
+      "fps": "10/1",
+      "duration_s": 9.9,
+      "frames": 99,
+      "decoded_samples": [
+        {
+          "index": 0,
+          "mean": 244.05847083333333,
+          "std": 42.22788064866998
+        },
+        {
+          "index": 49,
+          "mean": 243.28578854166668,
+          "std": 43.81487791826863
+        },
+        {
+          "index": 98,
+          "mean": 243.22741614583333,
+          "std": 43.8192845807351
+        }
+      ],
+      "full_decode": "passed"
+    },
+    {
+      "path": "06_同步对比预览/B01_闭环前视_BEV_速度_完整场景.mp4",
+      "bytes": 967345,
+      "width": 1280,
+      "height": 720,
+      "fps": "10/1",
+      "duration_s": 9.9,
+      "frames": 99,
+      "decoded_samples": [
+        {
+          "index": 0,
+          "mean": 56.302350983796295,
+          "std": 78.98414152097273
+        },
+        {
+          "index": 49,
+          "mean": 55.5348046875,
+          "std": 78.66029000410288
+        },
+        {
+          "index": 98,
+          "mean": 56.254703776041666,
+          "std": 78.58152988655239
+        }
+      ],
+      "full_decode": "passed"
+    },
+    {
+      "path": "06_同步对比预览/B05_同场景双Driver_同步预览.mp4",
+      "bytes": 1488780,
+      "width": 1280,
+      "height": 720,
+      "fps": "10/1",
+      "duration_s": 9.9,
+      "frames": 99,
+      "decoded_samples": [
+        {
+          "index": 0,
+          "mean": 45.52826931423611,
+          "std": 47.49624099747106
+        },
+        {
+          "index": 49,
+          "mean": 44.164558738425924,
+          "std": 46.47650752508709
+        },
+        {
+          "index": 98,
+          "mean": 44.4589330150463,
+          "std": 46.15837848807713
+        }
+      ],
+      "full_decode": "passed"
+    },
+    {
+      "path": "06_同步对比预览/C02_九场景覆盖_非并发证明.mp4",
+      "bytes": 2237243,
+      "width": 1280,
+      "height": 720,
+      "fps": "10/1",
+      "duration_s": 9.8,
+      "frames": 98,
+      "decoded_samples": [
+        {
+          "index": 0,
+          "mean": 75.47723596643519,
+          "std": 51.73131578241585
+        },
+        {
+          "index": 49,
+          "mean": 76.35430591724537,
+          "std": 52.66174390313555
+        },
+        {
+          "index": 97,
+          "mean": 77.04159758391204,
+          "std": 53.264811494606306
+        }
+      ],
+      "full_decode": "passed"
+    }
+  ],
+  "video_count": 61,
+  "uploaded_file_count_before_manifests": 136,
+  "upload_bytes_before_manifests": 155741745,
+  "max_file_bytes": 18899186,
+  "text_sensitive_pattern_findings": [],
+  "privacy_scope": "Text scan plus selected contact sheets; not full frame-by-frame privacy or publication clearance",
+  "excluded_upload": [
+    "07_实验配置与复现说明/来源映射_仅本机.json",
+    "04_报告与指标/原始录屏/*.webm"
+  ]
+}

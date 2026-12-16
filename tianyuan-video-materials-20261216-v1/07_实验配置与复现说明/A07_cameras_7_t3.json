@@ -1,0 +1,131 @@
+{
+  "version": "2.0",
+  "description": "L3/M18 Gaussian scene with fixed T3 calibration, VLA order, target resolution and physical GPU IDs",
+  "source_dataset": "L3",
+  "source_platform": "M18",
+  "target_interface": "T3_VLA",
+  "calibration_source": "T3_fixed",
+  "calibration": {
+    "directory": "[internal-path-redacted]",
+    "car_frame": "x_forward_y_left_z_up",
+    "camera_frame": "opencv",
+    "rig_from_car_center": [
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1
+      ]
+    ]
+  },
+  "output": {
+    "width": 576,
+    "height": 320,
+    "transform": "resize",
+    "source_view": "full_native"
+  },
+  "cameras": {
+    "camera_cross_left_120fov": {
+      "target_index": 0,
+      "selected_camera": "CAM_FRONT_LEFT",
+      "gpu_id": 0,
+      "calibration_camera": "left_front_camera",
+      "source": {
+        "dataset": "L3",
+        "camera_id": 0,
+        "name": "left_front_camera",
+        "logical_id": "camera_cross_left_120fov"
+      }
+    },
+    "camera_front_wide_120fov": {
+      "target_index": 1,
+      "selected_camera": "CAM_FRONT",
+      "gpu_id": 1,
+      "calibration_camera": "center_camera_fov120",
+      "source": {
+        "dataset": "L3",
+        "camera_id": 10,
+        "name": "center_camera_fov120",
+        "logical_id": "camera_front_wide_120fov"
+      }
+    },
+    "camera_cross_right_120fov": {
+      "target_index": 2,
+      "selected_camera": "CAM_FRONT_RIGHT",
+      "gpu_id": 2,
+      "calibration_camera": "right_front_camera",
+      "source": {
+        "dataset": "L3",
+        "camera_id": 1,
+        "name": "right_front_camera",
+        "logical_id": "camera_cross_right_120fov"
+      }
+    },
+    "camera_rear_left_70fov": {
+      "target_index": 3,
+      "selected_camera": "CAM_BACK_LEFT",
+      "gpu_id": 3,
+      "calibration_camera": "left_rear_camera",
+      "source": {
+        "dataset": "L3",
+        "camera_id": 3,
+        "name": "left_rear_camera",
+        "logical_id": "camera_rear_left_120fov"
+      }
+    },
+    "camera_rear_tele_30fov": {
+      "target_index": 4,
+      "selected_camera": "CAM_BACK",
+      "gpu_id": 4,
+      "calibration_camera": "rear_camera",
+      "source": {
+        "dataset": "L3",
+        "camera_id": 2,
+        "name": "rear_camera",
+        "logical_id": "camera_rear_120fov"
+      }
+    },
+    "camera_rear_right_70fov": {
+      "target_index": 5,
+      "selected_camera": "CAM_BACK_RIGHT",
+      "gpu_id": 5,
+      "calibration_camera": "right_rear_camera",
+      "source": {
+        "dataset": "L3",
+        "camera_id": 4,
+        "name": "right_rear_camera",
+        "logical_id": "camera_rear_right_120fov"
+      }
+    },
+    "camera_front_tele_30fov": {
+      "target_index": 6,
+      "selected_camera": "CAM_FRONT_30",
+      "gpu_id": 6,
+      "calibration_camera": "center_camera_fov30",
+      "source": {
+        "dataset": "L3",
+        "camera_id": 9,
+        "name": "center_camera_fov30",
+        "logical_id": "camera_front_tele_30fov"
+      }
+    }
+  }
+}

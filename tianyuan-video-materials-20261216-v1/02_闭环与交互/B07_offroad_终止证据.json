@@ -1,0 +1,117 @@
+{
+  "task": "task-00002",
+  "scene": "clip_M18-2_07_20251215133209_DF_f179_279",
+  "state": "failed",
+  "termination": {
+    "schema": "alpasim-safety-stop/v1",
+    "status": "failed",
+    "failure_type": "safety_event",
+    "scene_id": "clip_M18-2_07_20251215133209_DF_f179_279",
+    "rollout_id": "2e2034a6-f78c-11f1-8c47-0202160a96ee",
+    "stop_timestamp_us": 6800001,
+    "timestamp_us": 6700001,
+    "reasons": [
+      "offroad"
+    ],
+    "collision_actor_ids": [],
+    "online_metrics": {
+      "collision_any": false,
+      "offroad": true
+    }
+  },
+  "partial_result": {
+    "schema": "alpasim-partial-result/v1",
+    "result_status": "partial_failed",
+    "original_exit_code": 1,
+    "finalization_status": "completed",
+    "artifacts": {
+      "metrics": "metrics.parquet",
+      "evaluation_video": "generated",
+      "camera_videos": [
+        "rollout_asl_frames/camera_cross_left_120fov.mp4",
+        "rollout_asl_frames/camera_cross_right_120fov.mp4",
+        "rollout_asl_frames/camera_front_tele_30fov.mp4",
+        "rollout_asl_frames/camera_front_wide_120fov.mp4",
+        "rollout_asl_frames/camera_rear_left_70fov.mp4",
+        "rollout_asl_frames/camera_rear_right_70fov.mp4",
+        "rollout_asl_frames/camera_rear_tele_30fov.mp4"
+      ]
+    },
+    "errors": {},
+    "termination": {
+      "schema": "alpasim-safety-stop/v1",
+      "status": "failed",
+      "failure_type": "safety_event",
+      "scene_id": "clip_M18-2_07_20251215133209_DF_f179_279",
+      "rollout_id": "2e2034a6-f78c-11f1-8c47-0202160a96ee",
+      "stop_timestamp_us": 6800001,
+      "timestamp_us": 6700001,
+      "reasons": [
+        "offroad"
+      ],
+      "collision_actor_ids": [],
+      "online_metrics": {
+        "collision_any": false,
+        "offroad": true
+      }
+    },
+    "failure_type": "safety_event",
+    "coverage": {
+      "start_us": 1,
+      "end_us": 6800001,
+      "duration_s": 6.8,
+      "ego_pose_count": 69
+    }
+  },
+  "metrics": {
+    "task_id": "task-00002",
+    "n_frames": "53",
+    "s_gt_end": "23.6",
+    "s_ego_end": "23.6",
+    "progress_ratio": "1.0",
+    "div_time_s": "2.7",
+    "div_free": "0.52",
+    "d_rmse": "1.27",
+    "d_p90": "2.44",
+    "v_agree_pct": "100.0",
+    "d_band1_pct": "66.7",
+    "v_rmse_s": "0.708",
+    "a_rmse_s": "0.521",
+    "n_brake_gt": "0",
+    "n_brake_ego": "0",
+    "brake_onset_ds": "",
+    "brake_match_pct": "",
+    "lat_done_pct": "100.0",
+    "brake_miss": "0",
+    "brake_false": "0",
+    "n_accel_gt": "0",
+    "n_accel_ego": "0",
+    "accel_onset_ds": "",
+    "accel_miss": "0",
+    "accel_false": "0",
+    "n_lat_gt": "1",
+    "n_lat_ego": "1",
+    "lat_onset_ds": "2.5",
+    "lat_miss": "0",
+    "lat_false": "0",
+    "w1_accel": "0.321",
+    "jerk_ego": "3.36",
+    "jerk_gt": "3.33",
+    "brake_frac_ego": "0.0",
+    "brake_frac_gt": "0.0",
+    "stop_ego": "0.0",
+    "stop_gt": "0.0",
+    "route_rmse_full": "3.594711",
+    "mean_speed_ego": "5.544755",
+    "mean_speed_gt": "4.547108",
+    "speed_ratio": "1.219402",
+    "end_progress": "0.642",
+    "collision": "0",
+    "offroad": "1",
+    "scenario_pass": "0",
+    "safety_pass": "",
+    "record_complete": "0",
+    "category": "右转",
+    "tier": "复杂"
+  }
+}
