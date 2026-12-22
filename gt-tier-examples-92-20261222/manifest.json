@@ -1,0 +1,336 @@
+{
+  "selection_universe": "final selected 92 scenes; frozen original tiers",
+  "counts": {
+    "一般": 2,
+    "特定": 2,
+    "复杂": 2
+  },
+  "camera": "original L3 front wide 120fov",
+  "original_image_timestamps": "frames 0..100, nominal 0..10s at 0.1s intervals; 101 encoded frames display for10.1s",
+  "videos": [
+    {
+      "tier": "一般",
+      "behavior": "车道保持",
+      "category": "高架路、城市道路车道保持",
+      "clip": "clip_M18-2_07_20260124160732_DF_f0_100",
+      "complexity_score": 0.11916527632452986,
+      "tier_median_92": 0.1190846864588157,
+      "score_distance_to_median": 8.058986571415905e-05,
+      "yaw_accum_deg": 2.6719123755484047,
+      "speed_std_mps": 0.31414833028902744,
+      "mean_deceleration_mps2": 0.28255788670904614,
+      "gt_speed_start_mps": 16.59665554130228,
+      "gt_speed_end_mps": 17.19155575264873,
+      "gt_sha256": "6e34c5c4a662a469fe5cf1d354426acd4719cbc146aa9e79d296ad99f6cf9d21",
+      "frame_count": 101,
+      "frame_rate": 10,
+      "width": 1600,
+      "height": 900,
+      "file": "01_一般_车道保持_clip_M18-2_07_20260124160732_DF_f0_100.mp4",
+      "source": "original captured camera_front_wide_120fov JPEGs; not simulated or rendered",
+      "selection": "near median score within each frozen tier, with different behavior types; selected only from final 92",
+      "duration_s": 10.1,
+      "bytes": 10711174,
+      "sha256": "111f4098c484ae9b4951c72fa8eb24d24d30df641aa7e290a4dfd21e290bb20c",
+      "full_decode": "passed",
+      "decoded_samples": [
+        {
+          "frame": 0,
+          "mean": 104.8538138888889
+        },
+        {
+          "frame": 50,
+          "mean": 104.11779884259259
+        },
+        {
+          "frame": 100,
+          "mean": 107.29134930555556
+        }
+      ],
+      "original_frame_comparison": [
+        {
+          "frame": 0,
+          "mean_absolute_rgb_error_8bit": 1.401219212962963
+        },
+        {
+          "frame": 50,
+          "mean_absolute_rgb_error_8bit": 1.4379310185185186
+        },
+        {
+          "frame": 100,
+          "mean_absolute_rgb_error_8bit": 1.4624590277777778
+        }
+      ]
+    },
+    {
+      "tier": "一般",
+      "behavior": "跟车行驶",
+      "category": "低速与高速跟车行驶",
+      "clip": "clip_M18-2_07_20260122173752_DF_f95_195",
+      "complexity_score": 0.12454778973409761,
+      "tier_median_92": 0.1190846864588157,
+      "score_distance_to_median": 0.005463103275281905,
+      "yaw_accum_deg": 3.7036417992273036,
+      "speed_std_mps": 0.7437367897268713,
+      "mean_deceleration_mps2": 0.08527146952203178,
+      "gt_speed_start_mps": 12.06357254520041,
+      "gt_speed_end_mps": 14.203335786968191,
+      "gt_sha256": "f1be0660be66ffcb3065a9d9457a07004feb371a2437b1db9b48a99397e5de39",
+      "frame_count": 101,
+      "frame_rate": 10,
+      "width": 1600,
+      "height": 900,
+      "file": "02_一般_跟车行驶_clip_M18-2_07_20260122173752_DF_f95_195.mp4",
+      "source": "original captured camera_front_wide_120fov JPEGs; not simulated or rendered",
+      "selection": "near median score within each frozen tier, with different behavior types; selected only from final 92",
+      "duration_s": 10.1,
+      "bytes": 18190652,
+      "sha256": "ca5c1325aec876005c6a69b9b66b5e5cf300c28b70c2ee1d06d4c2ac842abdf7",
+      "full_decode": "passed",
+      "decoded_samples": [
+        {
+          "frame": 0,
+          "mean": 60.103628703703706
+        },
+        {
+          "frame": 50,
+          "mean": 70.2452699074074
+        },
+        {
+          "frame": 100,
+          "mean": 69.1453162037037
+        }
+      ],
+      "original_frame_comparison": [
+        {
+          "frame": 0,
+          "mean_absolute_rgb_error_8bit": 1.2981828703703704
+        },
+        {
+          "frame": 50,
+          "mean_absolute_rgb_error_8bit": 1.3855027777777777
+        },
+        {
+          "frame": 100,
+          "mean_absolute_rgb_error_8bit": 1.4367115740740741
+        }
+      ]
+    },
+    {
+      "tier": "特定",
+      "behavior": "弯道车道保持",
+      "category": "曲率道路与车道保持",
+      "clip": "clip_M18-2_07_20260211114616_DF_f39_139",
+      "complexity_score": 0.328622702452799,
+      "tier_median_92": 0.3092886144722944,
+      "score_distance_to_median": 0.019334087980504622,
+      "yaw_accum_deg": 37.909754610742674,
+      "speed_std_mps": 1.231760325668798,
+      "mean_deceleration_mps2": 0.06571813141922067,
+      "gt_speed_start_mps": 5.16576426832305,
+      "gt_speed_end_mps": 10.239164321857684,
+      "gt_sha256": "f26c03b5b6f7ededf9c63deed6448b39fb2cc1e33d419e211f61126fa56835f5",
+      "frame_count": 101,
+      "frame_rate": 10,
+      "width": 1600,
+      "height": 900,
+      "file": "03_特定_弯道车道保持_clip_M18-2_07_20260211114616_DF_f39_139.mp4",
+      "source": "original captured camera_front_wide_120fov JPEGs; not simulated or rendered",
+      "selection": "near median score within each frozen tier, with different behavior types; selected only from final 92",
+      "duration_s": 10.1,
+      "bytes": 14551705,
+      "sha256": "5c69e73743715ac1a7683b5b9318ba1da9bf19c1eb9f8190f3b7ae1a24ccdc64",
+      "full_decode": "passed",
+      "decoded_samples": [
+        {
+          "frame": 0,
+          "mean": 115.84450092592593
+        },
+        {
+          "frame": 50,
+          "mean": 114.86055393518518
+        },
+        {
+          "frame": 100,
+          "mean": 108.74649050925926
+        }
+      ],
+      "original_frame_comparison": [
+        {
+          "frame": 0,
+          "mean_absolute_rgb_error_8bit": 1.477629398148148
+        },
+        {
+          "frame": 50,
+          "mean_absolute_rgb_error_8bit": 1.5986782407407407
+        },
+        {
+          "frame": 100,
+          "mean_absolute_rgb_error_8bit": 1.8512224537037036
+        }
+      ]
+    },
+    {
+      "tier": "特定",
+      "behavior": "向右变道",
+      "category": "右变道与向右绕行",
+      "clip": "clip_M18-2_07_20260128090321_DF_f93_193",
+      "complexity_score": 0.34101735003911643,
+      "tier_median_92": 0.3092886144722944,
+      "score_distance_to_median": 0.03172873556682204,
+      "yaw_accum_deg": 9.090139232880937,
+      "speed_std_mps": 0.9719121045573356,
+      "mean_deceleration_mps2": 0.7489079427784925,
+      "gt_speed_start_mps": 14.750387700608789,
+      "gt_speed_end_mps": 14.068752297871521,
+      "gt_sha256": "db870213749c9515e252cba8c535a0ca4bd3c70ae9f6b332ba48a206b8864bf4",
+      "frame_count": 101,
+      "frame_rate": 10,
+      "width": 1600,
+      "height": 900,
+      "file": "04_特定_向右变道_clip_M18-2_07_20260128090321_DF_f93_193.mp4",
+      "source": "original captured camera_front_wide_120fov JPEGs; not simulated or rendered",
+      "selection": "near median score within each frozen tier, with different behavior types; selected only from final 92",
+      "duration_s": 10.1,
+      "bytes": 14114416,
+      "sha256": "33816a7303c8a73afcbe856365314ba9755a8933a2c2a4738692cb6e6467a8da",
+      "full_decode": "passed",
+      "decoded_samples": [
+        {
+          "frame": 0,
+          "mean": 84.55217337962964
+        },
+        {
+          "frame": 50,
+          "mean": 81.33677662037037
+        },
+        {
+          "frame": 100,
+          "mean": 83.14685208333333
+        }
+      ],
+      "original_frame_comparison": [
+        {
+          "frame": 0,
+          "mean_absolute_rgb_error_8bit": 1.32314375
+        },
+        {
+          "frame": 50,
+          "mean_absolute_rgb_error_8bit": 1.533361574074074
+        },
+        {
+          "frame": 100,
+          "mean_absolute_rgb_error_8bit": 1.6520115740740742
+        }
+      ]
+    },
+    {
+      "tier": "复杂",
+      "behavior": "右转",
+      "category": "右转",
+      "clip": "clip_M18-2_07_20251231170037_DF_f164_264",
+      "complexity_score": 0.5903910444807008,
+      "tier_median_92": 0.576932154750377,
+      "score_distance_to_median": 0.01345888973032383,
+      "yaw_accum_deg": 70.83852271975918,
+      "speed_std_mps": 1.3635061476866284,
+      "mean_deceleration_mps2": 0.4659097939844354,
+      "gt_speed_start_mps": 7.75798153810609,
+      "gt_speed_end_mps": 5.9417268972690405,
+      "gt_sha256": "43307986f87df0e6861f01093387447fec716fb56dc67d085f0665d2c61719ee",
+      "frame_count": 101,
+      "frame_rate": 10,
+      "width": 1600,
+      "height": 900,
+      "file": "05_复杂_右转_clip_M18-2_07_20251231170037_DF_f164_264.mp4",
+      "source": "original captured camera_front_wide_120fov JPEGs; not simulated or rendered",
+      "selection": "near median score within each frozen tier, with different behavior types; selected only from final 92",
+      "duration_s": 10.1,
+      "bytes": 12713032,
+      "sha256": "4855db6b6a0081d8da04270fcf05e573f6948f76392ba7f6afe3e05ab89f446c",
+      "full_decode": "passed",
+      "decoded_samples": [
+        {
+          "frame": 0,
+          "mean": 77.0988412037037
+        },
+        {
+          "frame": 50,
+          "mean": 76.76828333333333
+        },
+        {
+          "frame": 100,
+          "mean": 70.75494467592593
+        }
+      ],
+      "original_frame_comparison": [
+        {
+          "frame": 0,
+          "mean_absolute_rgb_error_8bit": 1.2600638888888889
+        },
+        {
+          "frame": 50,
+          "mean_absolute_rgb_error_8bit": 1.3501423611111112
+        },
+        {
+          "frame": 100,
+          "mean_absolute_rgb_error_8bit": 1.3906238425925925
+        }
+      ]
+    },
+    {
+      "tier": "复杂",
+      "behavior": "减速停车",
+      "category": "减速停车",
+      "clip": "clip_M18-2_07_20260125141935_DF_f190_290",
+      "complexity_score": 0.5634732650200531,
+      "tier_median_92": 0.576932154750377,
+      "score_distance_to_median": 0.01345888973032383,
+      "yaw_accum_deg": 1.6633461574074448,
+      "speed_std_mps": 3.051091038518247,
+      "mean_deceleration_mps2": 0.8243224617263025,
+      "gt_speed_start_mps": 8.015044439457107,
+      "gt_speed_end_mps": 0.03891499875725414,
+      "gt_sha256": "97801d6fd672d3b43e4fc2fd9c8b75bce3881f02ac84a85310800e2a5fb684e6",
+      "frame_count": 101,
+      "frame_rate": 10,
+      "width": 1600,
+      "height": 900,
+      "file": "06_复杂_减速停车_clip_M18-2_07_20260125141935_DF_f190_290.mp4",
+      "source": "original captured camera_front_wide_120fov JPEGs; not simulated or rendered",
+      "selection": "near median score within each frozen tier, with different behavior types; selected only from final 92",
+      "duration_s": 10.1,
+      "bytes": 15011646,
+      "sha256": "6c44ac772c2e6434a141ad14fb6b0d3fb8bed929f2afc91783f35920228080e4",
+      "full_decode": "passed",
+      "decoded_samples": [
+        {
+          "frame": 0,
+          "mean": 73.43728009259259
+        },
+        {
+          "frame": 50,
+          "mean": 67.8586712962963
+        },
+        {
+          "frame": 100,
+          "mean": 74.49037222222222
+        }
+      ],
+      "original_frame_comparison": [
+        {
+          "frame": 0,
+          "mean_absolute_rgb_error_8bit": 1.2645627314814816
+        },
+        {
+          "frame": 50,
+          "mean_absolute_rgb_error_8bit": 1.5289087962962964
+        },
+        {
+          "frame": 100,
+          "mean_absolute_rgb_error_8bit": 1.4927335648148148
+        }
+      ]
+    }
+  ]
+}
