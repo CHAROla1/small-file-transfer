@@ -1,0 +1,198 @@
+{
+  "selection": "用户指定六场景，按顺序两两分组；41_141替换为20_120",
+  "counts": {
+    "一般": 2,
+    "特定": 2,
+    "复杂": 2
+  },
+  "classification": "与当前正式92场景报告分类一致",
+  "camera": "GT原始采集camera_front_wide_120fov",
+  "videos": [
+    {
+      "order": 1,
+      "clip": "clip_M18-2_07_20260120160046_DF_f101_201",
+      "formal_tier": "一般",
+      "category": "路口直行",
+      "file": "01_一般_clip_M18-2_07_20260120160046_DF_f101_201.mp4",
+      "width": 1600,
+      "height": 900,
+      "frame_rate": 10,
+      "frames": 101,
+      "duration_s": 10.1,
+      "bytes": 22989252,
+      "sha256": "daf12ab8bbceb339bf6f43a19346fb79fd6e78729d97949a6b145e934fd4072a",
+      "source": "GT original captured front wide 120fov JPEG sequence, not closed-loop rendering",
+      "full_decode_verified": true,
+      "frame_checks": [
+        {
+          "frame": 0,
+          "mae": 1.6004516203703705
+        },
+        {
+          "frame": 50,
+          "mae": 1.6964872685185186
+        },
+        {
+          "frame": 100,
+          "mae": 1.672223611111111
+        }
+      ],
+      "tier": "一般"
+    },
+    {
+      "order": 2,
+      "clip": "clip_M18-2_07_20260120201839_DF_f101_201",
+      "formal_tier": "一般",
+      "category": "高架路、城市道路车道保持",
+      "file": "02_一般_clip_M18-2_07_20260120201839_DF_f101_201.mp4",
+      "width": 1600,
+      "height": 900,
+      "frame_rate": 10,
+      "frames": 101,
+      "duration_s": 10.1,
+      "bytes": 11248396,
+      "sha256": "08efd5506df9ff36ebb35dfcbc95b8c10a2074f9a3166afcf3d93ba17ea23109",
+      "source": "GT original captured front wide 120fov JPEG sequence, not closed-loop rendering",
+      "full_decode_verified": true,
+      "frame_checks": [
+        {
+          "frame": 0,
+          "mae": 1.2533895833333333
+        },
+        {
+          "frame": 50,
+          "mae": 1.5845002314814816
+        },
+        {
+          "frame": 100,
+          "mae": 1.351613888888889
+        }
+      ],
+      "tier": "一般"
+    },
+    {
+      "order": 3,
+      "clip": "clip_M18-2_07_20260124161732_DF_f20_120",
+      "formal_tier": "特定",
+      "category": "低速与高速跟车行驶",
+      "file": "03_特定_clip_M18-2_07_20260124161732_DF_f20_120.mp4",
+      "width": 1600,
+      "height": 900,
+      "frame_rate": 10,
+      "frames": 101,
+      "duration_s": 10.1,
+      "bytes": 9576817,
+      "sha256": "82e486459bd64267f77fd35f636892a005166273070bd3b43218f3e1670762a5",
+      "source": "GT original captured front wide 120fov JPEG sequence, not closed-loop rendering",
+      "full_decode_verified": true,
+      "frame_checks": [
+        {
+          "frame": 0,
+          "mae": 1.4869479166666666
+        },
+        {
+          "frame": 50,
+          "mae": 1.610655324074074
+        },
+        {
+          "frame": 100,
+          "mae": 1.5096298611111112
+        }
+      ],
+      "tier": "特定"
+    },
+    {
+      "order": 4,
+      "clip": "clip_M18-2_07_20251230190307_DF_f188_288",
+      "formal_tier": "特定",
+      "category": "曲率道路与车道保持",
+      "file": "04_特定_clip_M18-2_07_20251230190307_DF_f188_288.mp4",
+      "width": 1600,
+      "height": 900,
+      "frame_rate": 10,
+      "frames": 101,
+      "duration_s": 10.1,
+      "bytes": 13720656,
+      "sha256": "5b75202c3e27b8637dc741b8f8350f979808a382c7bc12f0b66376440cad5e5d",
+      "source": "GT original captured front wide 120fov JPEG sequence, not closed-loop rendering",
+      "full_decode_verified": true,
+      "frame_checks": [
+        {
+          "frame": 0,
+          "mae": 1.3519328703703704
+        },
+        {
+          "frame": 50,
+          "mae": 1.7184833333333334
+        },
+        {
+          "frame": 100,
+          "mae": 1.6848675925925927
+        }
+      ],
+      "tier": "特定"
+    },
+    {
+      "order": 5,
+      "clip": "clip_M18-2_07_20260130203038_DF_f152_252",
+      "formal_tier": "复杂",
+      "category": "右转",
+      "file": "05_复杂_clip_M18-2_07_20260130203038_DF_f152_252.mp4",
+      "width": 1600,
+      "height": 900,
+      "frame_rate": 10,
+      "frames": 101,
+      "duration_s": 10.1,
+      "bytes": 14991431,
+      "sha256": "0cfe58d2d05f222161c1e192511936e7fa9a5727b2f4abaabfc2a816f1e5b557",
+      "source": "GT original captured front wide 120fov JPEG sequence, not closed-loop rendering",
+      "full_decode_verified": true,
+      "frame_checks": [
+        {
+          "frame": 0,
+          "mae": 0.9236418981481481
+        },
+        {
+          "frame": 50,
+          "mae": 1.0267935185185184
+        },
+        {
+          "frame": 100,
+          "mae": 1.0441030092592594
+        }
+      ],
+      "tier": "复杂"
+    },
+    {
+      "order": 6,
+      "clip": "clip_M18-2_07_20251215133209_DF_f179_279",
+      "formal_tier": "复杂",
+      "category": "右转",
+      "file": "06_复杂_clip_M18-2_07_20251215133209_DF_f179_279.mp4",
+      "width": 1600,
+      "height": 900,
+      "frame_rate": 10,
+      "frames": 101,
+      "duration_s": 10.1,
+      "bytes": 18494588,
+      "sha256": "d7dcee35cff2cdb0223a35197d33f49df392b33aa61ff31d9613a7f6c7d9fba2",
+      "source": "GT original captured front wide 120fov JPEG sequence, not closed-loop rendering",
+      "full_decode_verified": true,
+      "frame_checks": [
+        {
+          "frame": 0,
+          "mae": 1.4737958333333334
+        },
+        {
+          "frame": 50,
+          "mae": 1.7774347222222222
+        },
+        {
+          "frame": 100,
+          "mae": 1.7291104166666666
+        }
+      ],
+      "tier": "复杂"
+    }
+  ]
+}
