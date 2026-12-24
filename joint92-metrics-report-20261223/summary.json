@@ -1,0 +1,73 @@
+{
+  "input": {
+    "source": "/mnt/data/VLA_Group/xiaozhe_workspace/doc_scenes/双候选场景评分_最终版.csv",
+    "source_sha256": "3533a404894639fd556ec4a9ae8b1e544ffe56d99a608fa4d7aa65f731e241b7",
+    "final_scenes": 41,
+    "final_rows": 369,
+    "changed_runs": 6,
+    "total_scenes": 92,
+    "tier_counts": {
+      "特定": 31,
+      "一般": 51,
+      "复杂": 10
+    },
+    "source_rows_session_time_text_verified": 369
+  },
+  "tiers": [
+    {
+      "tier": "一般",
+      "scenes": 51,
+      "acceleration_pct": 99.10100459937061,
+      "turn_pass": 20,
+      "turn_applicable": 20,
+      "turn_pct": 100.0
+    },
+    {
+      "tier": "特定",
+      "scenes": 31,
+      "acceleration_pct": 98.02765301029899,
+      "turn_pass": 15,
+      "turn_applicable": 15,
+      "turn_pct": 100.0
+    },
+    {
+      "tier": "复杂",
+      "scenes": 10,
+      "acceleration_pct": 97.75,
+      "turn_pass": 7,
+      "turn_applicable": 7,
+      "turn_pct": 100.0
+    }
+  ],
+  "completion_pass": 81,
+  "completion_total": 92,
+  "completion_pct": 88.04347826086956,
+  "unchanged_runs_recomputed_equal": 86,
+  "scene_understanding_from_final_csv": [
+    {
+      "tier": "特定",
+      "scenes": 31,
+      "sampled_frames": 279,
+      "valid_frames": 257,
+      "weighted_score_pct": 98.44357976653697,
+      "coverage_pct": 100.0
+    },
+    {
+      "tier": "复杂",
+      "scenes": 10,
+      "sampled_frames": 90,
+      "valid_frames": 77,
+      "weighted_score_pct": 98.05194805194805,
+      "coverage_pct": 100.0
+    },
+    {
+      "tier": "总体",
+      "scenes": 41,
+      "sampled_frames": 369,
+      "valid_frames": 334,
+      "weighted_score_pct": 98.35329341317366,
+      "coverage_pct": 100.0
+    }
+  ],
+  "formal_report_overwritten": false
+}

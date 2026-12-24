@@ -1,0 +1,4 @@
+﻿tier,scenes,sampled_frames,valid_frames,weighted_score_pct,coverage_pct
+特定,31,279,257,98.44357976653697,100.0
+复杂,10,90,77,98.05194805194805,100.0
+总体,41,369,334,98.35329341317366,100.0
