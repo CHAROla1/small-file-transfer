@@ -1,0 +1,48 @@
+{
+  "total_scenes": 101,
+  "passed_scenes": 80,
+  "failed_scenes": 21,
+  "scene_pass_rate_pct": 79.20792079207921,
+  "anthropomorphism_scenes": 80,
+  "tiers": [
+    {
+      "tier": "一般",
+      "scenes": 54,
+      "passed": 46,
+      "pass_rate_pct": 85.18518518518519,
+      "acceleration_pct": 99.00328770799786,
+      "turn_pass": 20,
+      "turn_applicable": 20,
+      "turn_pct": 100.0,
+      "acceleration_target": 99,
+      "turn_target": 98
+    },
+    {
+      "tier": "特定",
+      "scenes": 34,
+      "passed": 25,
+      "pass_rate_pct": 73.52941176470588,
+      "acceleration_pct": 99.50367244882013,
+      "turn_pass": 11,
+      "turn_applicable": 11,
+      "turn_pct": 100.0,
+      "acceleration_target": 98,
+      "turn_target": 97
+    },
+    {
+      "tier": "复杂",
+      "scenes": 13,
+      "passed": 9,
+      "pass_rate_pct": 69.23076923076923,
+      "acceleration_pct": 97.5,
+      "turn_pass": 6,
+      "turn_applicable": 6,
+      "turn_pct": 100.0,
+      "acceleration_target": 97,
+      "turn_target": 96
+    }
+  ],
+  "kept_original_runs": 91,
+  "changed_runs": 10,
+  "unclassified": []
+}
