@@ -1,0 +1,79 @@
+{
+  "scene_universe": 106,
+  "batches": 8,
+  "batch_audit": [
+    {
+      "registry": "/mnt/code/ynz_workspace/project/VLA_V5_driver/deploy/dlc/edge_l3_full106_roadgt_mpc100ms_load_p8_20261130T021807Z/registry/edge-l3-full106-roadgt-mpc100ms-load-p8-20261130T021807Z",
+      "tasks": 106,
+      "in_universe": 106,
+      "driver_sources": 103,
+      "scorable_sources": 103
+    },
+    {
+      "registry": "/mnt/code/ynz_workspace/project/VLA_V6_driver/deploy/dlc/v65_t3_full106_road_direct200ms_ckpt42305_navupdate_p8_20261207T082929Z/registry/v65-t3-full106-road-direct200ms-ckpt42305-navupdate-p8-20261207T082929Z",
+      "tasks": 102,
+      "in_universe": 102,
+      "driver_sources": 101,
+      "scorable_sources": 101
+    },
+    {
+      "registry": "/mnt/code/ynz_workspace/project/VLA_V6_driver/deploy/dlc/v6_t3_full102_rlv4a_step17000_v3score_p5_20261225T052000Z/registry/v6-t3-full102-rlv4a-step17000-v3score-p5-20261225T052000Z",
+      "tasks": 102,
+      "in_universe": 102,
+      "driver_sources": 101,
+      "scorable_sources": 101
+    },
+    {
+      "registry": "/mnt/code/ynz_workspace/project/VLA_V6_driver/deploy/dlc/v6_t3_full102_road_direct_rlv4a_step17000_p5_20261221T062700Z/registry/v6-t3-full102-road-direct-rlv4a-step17000-p5-20261221T062700Z",
+      "tasks": 102,
+      "in_universe": 102,
+      "driver_sources": 101,
+      "scorable_sources": 101
+    },
+    {
+      "registry": "/mnt/code/ynz_workspace/project/VLA_V6_driver/deploy/dlc/v6_t3_full102_road_direct_rlv4a_step5000_p9_20261214T005244Z/registry/v6-t3-full102-road-direct-rlv4a-step5000-p9-20261214T005244Z",
+      "tasks": 102,
+      "in_universe": 102,
+      "driver_sources": 101,
+      "scorable_sources": 101
+    },
+    {
+      "registry": "/mnt/code/ynz_workspace/project/VLA_V6_driver/deploy/dlc/v6_t3_full102_road_direct_rlv4a_step7000_p5_20261216T011407Z/registry/v6-t3-full102-road-direct-rlv4a-step7000-p5-20261216T011407Z",
+      "tasks": 102,
+      "in_universe": 102,
+      "driver_sources": 101,
+      "scorable_sources": 101
+    },
+    {
+      "registry": "/mnt/code/ynz_workspace/project/alpamayo2-edge-driver/deploy/dlc/edge_rl_step3000_l3_full106_roadgt_mpc100ms_p8_20261224T071333Z/registry/edge-rl-step3000-l3-full106-roadgt-mpc100ms-p8-20261224T071333Z",
+      "tasks": 106,
+      "in_universe": 106,
+      "driver_sources": 0,
+      "scorable_sources": 0
+    },
+    {
+      "registry": "/mnt/code/ynz_workspace/project/alpamayo2-edge-driver/deploy/dlc/edge_rl_step3000_l3_full106_roadgt_mpc100ms_p8_20261228T013036Z/registry/edge-rl-step3000-l3-full106-roadgt-mpc100ms-p8-20261228T013036Z",
+      "tasks": 106,
+      "in_universe": 106,
+      "driver_sources": 105,
+      "scorable_sources": 105
+    }
+  ],
+  "candidate_sources": 828,
+  "scorable_sources": 713,
+  "selected_with_driver": 105,
+  "selected_scorable": 105,
+  "large_deviation_scenes": 98,
+  "exported_points": 275104,
+  "horizon_s": 3.0,
+  "ade_threshold_m": 3.0,
+  "fde_threshold_m": 5.0,
+  "rig_to_scene_max_error_m": 1.5226070217977394e-05,
+  "selection": "per_scene_max_mean_3s_ADE_across_available_batches",
+  "missing": [
+    {
+      "clip": "clip_M18-2_07_20251223180751_DF_f191_291",
+      "status": "missing_driver_log"
+    }
+  ]
+}

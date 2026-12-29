@@ -1,0 +1,13 @@
+{
+  "unique_scenes": 106,
+  "candidate_records": 828,
+  "scorable_candidate_sources": 713,
+  "driver_scenes": 105,
+  "planning_points": 275104,
+  "all_converted_timestamps_unchanged": 275104,
+  "independent_exported_csv_rescore_max_error_m": 3.552713678800501e-15,
+  "per_scene_largest_candidate_ade_verified": true,
+  "zip_verification": "CRC and 106/20 converted Driver/GT members passed",
+  "full_zip_bytes": 37077664,
+  "top20_zip_bytes": 2591947
+}

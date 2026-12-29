@@ -1,0 +1,3606 @@
+[
+  {
+    "clip": "clip_M18-2_07_20260122093014_DF_f0_100",
+    "scene_registry": "/mnt/data/WM_Group/tang-workspace/alpasim_renderer/Alpasim_WorldModel_ClosedLoop/data/scenes/clip_M18-2_07_20260122093014_DF_f0_100/l3-scenes.yaml",
+    "scene_registry_sha256": "350f4ca8ab21642ad51c45f2548127dd0e8aed6d81d8859e7819f77b15f98b12",
+    "gt_sha256": "ccfb00be93b8d1e505f57bab61e79d3475a1f0db06d407bc9dbb8fa38e3a424e",
+    "model_from_alpasim": [
+      [
+        -0.3626433543648987,
+        -0.931261543280529,
+        -0.03523826814333893,
+        -2.842170943040401e-14
+      ],
+      [
+        0.9299653441621971,
+        -0.3640735552551719,
+        0.051136142024457,
+        1.4277468096679513e-13
+      ],
+      [
+        -0.060450444103088606,
+        -0.014226186088571026,
+        0.998069816915186,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "driver_points": 1386,
+    "gt_points": 101
+  },
+  {
+    "clip": "clip_M18-2_07_20260113172038_DF_f181_281",
+    "scene_registry": "/mnt/data/WM_Group/tang-workspace/alpasim_renderer/Alpasim_WorldModel_ClosedLoop/data/scenes/clip_M18-2_07_20260113172038_DF_f181_281/l3-scenes.yaml",
+    "scene_registry_sha256": "c679942b7fb726c7c420c1ec4dc4fb656190fabcb50c0ec1527d6a7e46e75919",
+    "gt_sha256": "c8e51e7fba0b32bc4b2017b53997b4f2d09297a2c57ae95e4163160d3d07405d",
+    "model_from_alpasim": [
+      [
+        -0.09964085301889011,
+        0.9930991910832748,
+        -0.0618522196805683,
+        0.0
+      ],
+      [
+        -0.9932737022988795,
+        -0.10295812069365802,
+        -0.05298091830751233,
+        0.0
+      ],
+      [
+        -0.058983495413082176,
+        0.05615711934363704,
+        0.9966781452484443,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "driver_points": 1353,
+    "gt_points": 101
+  },
+  {
+    "clip": "clip_M18-2_07_20260122094314_DF_f0_100",
+    "scene_registry": "/mnt/data/WM_Group/tang-workspace/alpasim_renderer/Alpasim_WorldModel_ClosedLoop/data/scenes/clip_M18-2_07_20260122094314_DF_f0_100/l3-scenes.yaml",
+    "scene_registry_sha256": "06e0b235a176bab1a9ebe905bda3e38d04fe8e4a302045fba8447fa620281658",
+    "gt_sha256": "c91677b1aba26c33454a23e78b7aabd706cc97705e92b8cfa946d480a6e0bd55",
+    "model_from_alpasim": [
+      [
+        0.9853006820951953,
+        -0.165625240429677,
+        0.04184310690370916,
+        -1.3455903058456897e-13
+      ],
+      [
+        0.16453345754867474,
+        0.9859644086597003,
+        0.02833595248807787,
+        -8.412714969097124e-14
+      ],
+      [
+        -0.045948963098442014,
+        -0.021034842260874077,
+        0.9987222978392136,
+        4.973799150320701e-14
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "driver_points": 1386,
+    "gt_points": 101
+  },
+  {
+    "clip": "clip_M18-2_07_20260124205602_DF_f101_201",
+    "scene_registry": "/mnt/data/WM_Group/tang-workspace/alpasim_renderer/Alpasim_WorldModel_ClosedLoop/data/scenes/clip_M18-2_07_20260124205602_DF_f101_201/l3-scenes.yaml",
+    "scene_registry_sha256": "8377b58109ab948f6468cd47694bb269f51abdc4a7ec88ed07bddec69fe50ef5",
+    "gt_sha256": "912805f8082d6a1b7619060f75294f6653f350c797ed159ed25269666865899c",
+    "model_from_alpasim": [
+      [
+        0.5870867642106669,
+        -0.8095200881090596,
+        0.002521554391448956,
+        0.0
+      ],
+      [
+        0.8086326138512326,
+        0.5865835885321151,
+        0.04508868462163541,
+        4.263256414560601e-14
+      ],
+      [
+        -0.03797929837124294,
+        -0.02443195883850576,
+        0.9989798057431097,
+        -7.105427357601002e-15
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "driver_points": 1386,
+    "gt_points": 101
+  },
+  {
+    "clip": "clip_M18-2_07_20260104191524_DF_f195_295",
+    "scene_registry": "/mnt/data/WM_Group/tang-workspace/alpasim_renderer/Alpasim_WorldModel_ClosedLoop/data/scenes/clip_M18-2_07_20260104191524_DF_f195_295/l3-scenes.yaml",
+    "scene_registry_sha256": "e297c8cd70c13b2a0089960576dfd47bc60279be83d858c72687b9954021addd",
+    "gt_sha256": "d6f11d4b006953e1ba72dacfa6c2d7afe17f4392c2801ab58205e1e4a1d51ff2",
+    "model_from_alpasim": [
+      [
+        -0.8798166247631608,
+        0.47459680769011714,
+        -0.026087869225172016,
+        0.0
+      ],
+      [
+        -0.4714286527748286,
+        -0.8783134954376487,
+        -0.07950112624994522,
+        0.0
+      ],
+      [
+        -0.060644308333674055,
+        -0.057647843519507955,
+        0.9964933487004721,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "driver_points": 1353,
+    "gt_points": 101
+  },
+  {
+    "clip": "clip_M18-2_07_20260211144546_DF_f83_183",
+    "scene_registry": "/mnt/data/WM_Group/tang-workspace/alpasim_renderer/Alpasim_WorldModel_ClosedLoop/data/scenes/clip_M18-2_07_20260211144546_DF_f83_183/l3-scenes.yaml",
+    "scene_registry_sha256": "93a2a4e8a2bfd3c1bb31696af94dc283bb879f2bce736ca0d2c7024c5a8ac709",
+    "gt_sha256": "ead6826d6db404b7d8ed3cfa68974bef1567007ddf9d51f7a0b6027b720ad4e0",
+    "model_from_alpasim": [
+      [
+        0.5365330445003716,
+        -0.8438564537318588,
+        0.006211091228885656,
+        0.0
+      ],
+      [
+        0.8426237933592364,
+        0.5361216229385296,
+        0.0505840714321011,
+        3.552713678800501e-15
+      ],
+      [
+        -0.0460155954438613,
+        -0.02190641259650556,
+        0.9987004926719014,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "driver_points": 5525,
+    "gt_points": 101
+  },
+  {
+    "clip": "clip_M18-2_07_20260120194139_DF_f101_201",
+    "scene_registry": "/mnt/data/WM_Group/tang-workspace/alpasim_renderer/Alpasim_WorldModel_ClosedLoop/data/scenes/clip_M18-2_07_20260120194139_DF_f101_201/l3-scenes.yaml",
+    "scene_registry_sha256": "770bf62046656c848a34f16167524471517dbf6ee907a1b25ed078da61969809",
+    "gt_sha256": "3d34240e606a1fd4c07d2225166c0ae239bab1da1d4cb056309590c0c231ed44",
+    "model_from_alpasim": [
+      [
+        -0.9843587160111498,
+        0.16421552918603724,
+        -0.06380578490255223,
+        0.0
+      ],
+      [
+        -0.16374807855847465,
+        -0.9864226918776575,
+        -0.012523566474612186,
+        0.0
+      ],
+      [
+        -0.0649960381968673,
+        -0.001879607136121273,
+        0.9978837517946293,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "driver_points": 1386,
+    "gt_points": 101
+  },
+  {
+    "clip": "clip_M18-2_07_20260122183322_DF_f149_249",
+    "scene_registry": "/mnt/data/WM_Group/tang-workspace/alpasim_renderer/Alpasim_WorldModel_ClosedLoop/data/scenes/clip_M18-2_07_20260122183322_DF_f149_249/l3-scenes.yaml",
+    "scene_registry_sha256": "8a00cb96f11745fe191714d3b2251bc9b1fe6394c01e52350656f0574f23f1d6",
+    "gt_sha256": "bbe61ce38aa3a62c550169e973e917ed91d75275324320f81eabd7611cf17061",
+    "model_from_alpasim": [
+      [
+        0.7867511360408659,
+        0.6145168486410613,
+        0.05823824065565916,
+        0.0
+      ],
+      [
+        -0.6138545813621765,
+        0.7888192565305945,
+        -0.030769034225781908,
+        0.0
+      ],
+      [
+        -0.06484753564380334,
+        -0.011542238204935154,
+        0.9978284290689189,
+        1.4210854715202004e-14
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "driver_points": 4290,
+    "gt_points": 101
+  },
+  {
+    "clip": "clip_M18-2_07_20260124205902_DF_f0_100",
+    "scene_registry": "/mnt/data/WM_Group/tang-workspace/alpasim_renderer/Alpasim_WorldModel_ClosedLoop/data/scenes/clip_M18-2_07_20260124205902_DF_f0_100/l3-scenes.yaml",
+    "scene_registry_sha256": "a4af4bc4465970f72c90ec195a4ee6dc5ad9568c0fb9c260e0612381ee109121",
+    "gt_sha256": "6bf6d66dddc206a02cc51c06cdbdf0728f7132ccf154d83f3288de85433b31d5",
+    "model_from_alpasim": [
+      [
+        0.9998330616831131,
+        0.0015451374703257924,
+        0.018206079082833084,
+        1.3322676295501878e-15
+      ],
+      [
+        -0.0017658104909627546,
+        0.9999250998937582,
+        0.01211100804095508,
+        0.0
+      ],
+      [
+        -0.018186002273248035,
+        -0.01214113473510068,
+        0.9997609025005241,
+        7.105427357601002e-15
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "driver_points": 1353,
+    "gt_points": 101
+  },
+  {
+    "clip": "clip_M18-2_07_20260120193739_DF_f95_195",
+    "scene_registry": "/mnt/data/WM_Group/tang-workspace/alpasim_renderer/Alpasim_WorldModel_ClosedLoop/data/scenes/clip_M18-2_07_20260120193739_DF_f95_195/l3-scenes.yaml",
+    "scene_registry_sha256": "34137d6b08634ad8c57b8473bacb370bfbf34da73919a37510c81f2e98607b19",
+    "gt_sha256": "ce0441b3f8beef766f97bc391131b4f4de08ee0a7e685f0f8bc43129d735367c",
+    "model_from_alpasim": [
+      [
+        -0.8531999627387945,
+        0.520751978797578,
+        -0.029448262443255,
+        0.0
+      ],
+      [
+        -0.5198330131351182,
+        -0.853601739958286,
+        -0.033729927290918546,
+        0.0
+      ],
+      [
+        -0.042702014441754976,
+        -0.013470193710322969,
+        0.9989970429605998,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "driver_points": 1353,
+    "gt_points": 101
+  },
+  {
+    "clip": "clip_M18-2_07_20260211114616_DF_f39_139",
+    "scene_registry": "/mnt/data/WM_Group/tang-workspace/alpasim_renderer/Alpasim_WorldModel_ClosedLoop/data/scenes/clip_M18-2_07_20260211114616_DF_f39_139/l3-scenes.yaml",
+    "scene_registry_sha256": "55a86d7709df1aa2e61070a76e1c09159473a5820bf73215c382f2aac35e98fe",
+    "gt_sha256": "f26c03b5b6f7ededf9c63deed6448b39fb2cc1e33d419e211f61126fa56835f5",
+    "model_from_alpasim": [
+      [
+        -0.9590893106443481,
+        0.23818099238877355,
+        -0.15302780489979015,
+        -2.842170943040401e-14
+      ],
+      [
+        -0.21522953742364637,
+        -0.9645959049946633,
+        -0.15241714564946365,
+        0.0
+      ],
+      [
+        -0.18391286096451334,
+        -0.11324555148978546,
+        0.9763972063866335,
+        -1.4210854715202004e-14
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "driver_points": 5525,
+    "gt_points": 101
+  },
+  {
+    "clip": "clip_M18-2_07_20251223104156_DF_f114_214",
+    "scene_registry": "/mnt/data/WM_Group/tang-workspace/alpasim_renderer/Alpasim_WorldModel_ClosedLoop/data/scenes/clip_M18-2_07_20251223104156_DF_f114_214/l3-scenes.yaml",
+    "scene_registry_sha256": "6a5372446d7b1451cc6d0029b46e0c04106e794f7f8cf7c6a2c0a8e5f450c43d",
+    "gt_sha256": "1869d3706e7ac7c82e853c1cb796512f72682b6c05069cfb076794ce6af04c05",
+    "model_from_alpasim": [
+      [
+        -0.8557290018862613,
+        0.5170274962349087,
+        -0.020259404428665154,
+        0.0
+      ],
+      [
+        -0.5172328290768933,
+        -0.8558214384158176,
+        0.0063139585834991515,
+        -2.842170943040401e-14
+      ],
+      [
+        -0.014073942441830523,
+        0.015881866544660343,
+        0.9997748198765567,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "driver_points": 1386,
+    "gt_points": 101
+  },
+  {
+    "clip": "clip_M18-2_07_20260120160046_DF_f101_201",
+    "scene_registry": "/mnt/data/WM_Group/tang-workspace/alpasim_renderer/Alpasim_WorldModel_ClosedLoop/data/scenes/clip_M18-2_07_20260120160046_DF_f101_201/l3-scenes.yaml",
+    "scene_registry_sha256": "286cdb11d019f5a686ebcd6797be05ad7cfdcb1fb9ff2366d398788520e1870b",
+    "gt_sha256": "cfa475a80c445ca33363a9f71c01b799d21a2094e521aac18e29e2119dd99824",
+    "model_from_alpasim": [
+      [
+        -0.24684182426596074,
+        0.9689547857374969,
+        -0.013990603612917242,
+        7.105427357601002e-15
+      ],
+      [
+        -0.967924729118664,
+        -0.24722535862633693,
+        -0.04473634777940467,
+        0.0
+      ],
+      [
+        -0.04680633027287359,
+        0.0024990495153748146,
+        0.9989008570413314,
+        2.1316282072803006e-14
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "driver_points": 1353,
+    "gt_points": 101
+  },
+  {
+    "clip": "clip_M18-2_07_20260211132346_DF_f76_176",
+    "scene_registry": "/mnt/data/WM_Group/tang-workspace/alpasim_renderer/Alpasim_WorldModel_ClosedLoop/data/scenes/clip_M18-2_07_20260211132346_DF_f76_176/l3-scenes.yaml",
+    "scene_registry_sha256": "5f04f6857a45566ea47f1e5cfbc3687df0270c593988110b9f1890c95d37c3f6",
+    "gt_sha256": "90a3acb40e95db3a645f20a61a2f17f6955cd065c08a29063899752e38ab8a72",
+    "model_from_alpasim": [
+      [
+        -0.5666712087988399,
+        -0.8238266203473822,
+        -0.013908297001130172,
+        0.0
+      ],
+      [
+        0.823822223115719,
+        -0.5667969444441281,
+        0.007626825648623903,
+        0.0
+      ],
+      [
+        -0.01416636224074657,
+        -0.007136061645621042,
+        0.999874187488133,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "driver_points": 5460,
+    "gt_points": 101
+  },
+  {
+    "clip": "clip_M18-2_07_20260113172038_DF_f80_180",
+    "scene_registry": "/mnt/data/WM_Group/tang-workspace/alpasim_renderer/Alpasim_WorldModel_ClosedLoop/data/scenes/clip_M18-2_07_20260113172038_DF_f80_180/l3-scenes.yaml",
+    "scene_registry_sha256": "bfd6ad34252e65b008afd28afcbdd881f4b39aa69dc9e5d70eccac7fb3d2bcd2",
+    "gt_sha256": "2598223e48735390ceaf3f18a8fd13d88b29e1bb35a26eb97241ac961410dfd4",
+    "model_from_alpasim": [
+      [
+        -0.6449488412029761,
+        0.7625021457209865,
+        -0.051297855723508125,
+        -7.105427357601002e-15
+      ],
+      [
+        -0.7606619416485407,
+        -0.646968333493548,
+        -0.05315435997219141,
+        0.0
+      ],
+      [
+        -0.07371840176245217,
+        0.004738483668099692,
+        0.9972678396569885,
+        -7.105427357601002e-15
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "driver_points": 1386,
+    "gt_points": 101
+  },
+  {
+    "clip": "clip_M18-2_07_20260120201839_DF_f101_201",
+    "scene_registry": "/mnt/data/WM_Group/tang-workspace/alpasim_renderer/Alpasim_WorldModel_ClosedLoop/data/scenes/clip_M18-2_07_20260120201839_DF_f101_201/l3-scenes.yaml",
+    "scene_registry_sha256": "9aa3118fb1462f45a3388bbd424698ec2e4e167d1bf6cd8ab325f72b592986cd",
+    "gt_sha256": "e533bc29f4d017be5f7edccc41700eb97e20bb7c705ae0195f3c1a8b08d613e5",
+    "model_from_alpasim": [
+      [
+        0.4392860556697731,
+        -0.8982823235678402,
+        0.010799465711587387,
+        0.0
+      ],
+      [
+        0.8971335760344752,
+        0.4392855558155363,
+        0.046685620949394976,
+        0.0
+      ],
+      [
+        -0.04668091736125543,
+        -0.01081977899025575,
+        0.9988512523578845,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "driver_points": 1122,
+    "gt_points": 101
+  },
+  {
+    "clip": "clip_M18-2_07_20251231124323_DF_f0_100",
+    "scene_registry": "/mnt/data/WM_Group/tang-workspace/alpasim_renderer/Alpasim_WorldModel_ClosedLoop/data/scenes/clip_M18-2_07_20251231124323_DF_f0_100/l3-scenes.yaml",
+    "scene_registry_sha256": "d0aa6fd9cdf70566815ccd008dfddebf1a6828ab7b3506fb838cb5dd6d48c9a7",
+    "gt_sha256": "6f97f56bb69e341bb062ecde3b643f4dd3b21830521e720b5fb53c43633eb98f",
+    "model_from_alpasim": [
+      [
+        0.5756748973389908,
+        -0.8171700854744449,
+        -0.02883511712185569,
+        -1.2878587085651816e-14
+      ],
+      [
+        0.8176400878243226,
+        0.5749470995252681,
+        0.030008657586030548,
+        2.220446049250313e-16
+      ],
+      [
+        -0.007943510330867603,
+        -0.04085197857105778,
+        0.9991336329492936,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "driver_points": 1353,
+    "gt_points": 101
+  },
+  {
+    "clip": "clip_M18-2_07_20251227122407_DF_f139_239",
+    "scene_registry": "/mnt/data/WM_Group/tang-workspace/alpasim_renderer/Alpasim_WorldModel_ClosedLoop/data/scenes/clip_M18-2_07_20251227122407_DF_f139_239/l3-scenes.yaml",
+    "scene_registry_sha256": "75b30251d9b3247fd4e56091836252a89ca1c5b78c4b4c9406938ae857ee8242",
+    "gt_sha256": "572b30bb3886bb1e902b577e8eb79041ead7e395f9ef089275c08cc5bb6fa7aa",
+    "model_from_alpasim": [
+      [
+        0.14176042153177196,
+        -0.9893439965214765,
+        -0.03320300338894978,
+        0.0
+      ],
+      [
+        0.9894533867437074,
+        0.1406080222840811,
+        0.03480487797373085,
+        3.552713678800501e-14
+      ],
+      [
+        -0.02976538843256132,
+        -0.03778677832617713,
+        0.9988424205224701,
+        3.552713678800501e-15
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "driver_points": 825,
+    "gt_points": 101
+  },
+  {
+    "clip": "clip_M18-2_07_20260108155930_DF_f140_240",
+    "scene_registry": "/mnt/data/WM_Group/tang-workspace/alpasim_renderer/Alpasim_WorldModel_ClosedLoop/data/scenes/clip_M18-2_07_20260108155930_DF_f140_240/l3-scenes.yaml",
+    "scene_registry_sha256": "ea4d1f4babfaeba83863d22d562b4f861807dd7f7303a25de7982644b9d29101",
+    "gt_sha256": "982f34b70030c252db2850b7823d1a9fef8150483595c368393c454c1b4ed485",
+    "model_from_alpasim": [
+      [
+        -0.918002203174664,
+        0.39651405138046525,
+        -0.0069686458019409345,
+        -1.4210854715202004e-14
+      ],
+      [
+        -0.3964218165515053,
+        -0.9179940796120677,
+        -0.011688163208893905,
+        -7.105427357601002e-15
+      ],
+      [
+        -0.011031696536249889,
+        -0.00796723634912021,
+        0.9999074081216169,
+        -3.552713678800501e-15
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "driver_points": 1353,
+    "gt_points": 101
+  },
+  {
+    "clip": "clip_M18-2_07_20251215133209_DF_f179_279",
+    "scene_registry": "/mnt/data/WM_Group/tang-workspace/alpasim_renderer/Alpasim_WorldModel_ClosedLoop/data/scenes/clip_M18-2_07_20251215133209_DF_f179_279/l3-scenes.yaml",
+    "scene_registry_sha256": "c48041ef07d305d8156eaa3151b3650fce7d55354e425be31e35684125cb9661",
+    "gt_sha256": "76581e396fc29541635b76abfa1214e771a648687c9a3ddb3ac4a2dc697879d3",
+    "model_from_alpasim": [
+      [
+        -0.61144908356817,
+        0.7887431119577659,
+        -0.0633586737773478,
+        0.0
+      ],
+      [
+        -0.786382309801523,
+        -0.61460888585675,
+        -0.0621190812645048,
+        -1.7763568394002505e-15
+      ],
+      [
+        -0.08793680136817987,
+        0.011841484919713824,
+        0.9960556702313529,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "driver_points": 1386,
+    "gt_points": 101
+  },
+  {
+    "clip": "clip_M18-2_07_20260128090321_DF_f93_193",
+    "scene_registry": "/mnt/data/WM_Group/tang-workspace/alpasim_renderer/Alpasim_WorldModel_ClosedLoop/data/scenes/clip_M18-2_07_20260128090321_DF_f93_193/l3-scenes.yaml",
+    "scene_registry_sha256": "17127d50e250cae50e2464f449f760a58520070d49bf1caca2caba5d54ebfff8",
+    "gt_sha256": "db870213749c9515e252cba8c535a0ca4bd3c70ae9f6b332ba48a206b8864bf4",
+    "model_from_alpasim": [
+      [
+        0.34596657520699503,
+        -0.9382308134167077,
+        0.005483575016930199,
+        1.4210854715202004e-14
+      ],
+      [
+        0.9374384077276866,
+        0.34590513963072034,
+        0.03948247831674101,
+        5.684341886080802e-14
+      ],
+      [
+        -0.03894047452873021,
+        -0.008519103971400961,
+        0.9992052163149481,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "driver_points": 1056,
+    "gt_points": 101
+  },
+  {
+    "clip": "clip_M18-2_07_20260121153510_DF_f101_201",
+    "scene_registry": "/mnt/data/WM_Group/tang-workspace/alpasim_renderer/Alpasim_WorldModel_ClosedLoop/data/scenes/clip_M18-2_07_20260121153510_DF_f101_201/l3-scenes.yaml",
+    "scene_registry_sha256": "ade427ba9748215caecb6dfe9cd6a9ed9ac7254f7e1fc53d12fd34bf378a715e",
+    "gt_sha256": "4fb07e72f8a91b4e796263d7ac7faac37c27808906155130aa2e301fdf6312b1",
+    "model_from_alpasim": [
+      [
+        -0.8683078209948808,
+        0.4939079492165233,
+        -0.045787178334667646,
+        0.0
+      ],
+      [
+        -0.4933858070864872,
+        -0.8695098993304065,
+        -0.022868763238148997,
+        0.0
+      ],
+      [
+        -0.05110746877647261,
+        0.0027336179606979247,
+        0.9986894181716892,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "driver_points": 1353,
+    "gt_points": 101
+  },
+  {
+    "clip": "clip_M18-2_07_20251227085337_DF_f189_289",
+    "scene_registry": "/mnt/data/WM_Group/tang-workspace/alpasim_renderer/Alpasim_WorldModel_ClosedLoop/data/scenes/clip_M18-2_07_20251227085337_DF_f189_289/l3-scenes.yaml",
+    "scene_registry_sha256": "a21df801cacdd5125639618a9f5dc779a3f94ac1db97a4d1d83a7650fb64d16d",
+    "gt_sha256": "9c5f217b1557aa97d60ddad322314903e744e419bfe96b63cdf1044d99a90fa5",
+    "model_from_alpasim": [
+      [
+        -0.9614469873451436,
+        -0.27216887048900906,
+        -0.03929117536653837,
+        0.0
+      ],
+      [
+        0.27235187400149236,
+        -0.9621974525851302,
+        0.0007203933375315881,
+        3.552713678800501e-15
+      ],
+      [
+        -0.03800193748774264,
+        -0.010008405238724738,
+        0.9992275439416965,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "driver_points": 1386,
+    "gt_points": 101
+  },
+  {
+    "clip": "clip_M18-2_07_20260105150846_DF_f0_100",
+    "scene_registry": "/mnt/data/WM_Group/tang-workspace/alpasim_renderer/Alpasim_WorldModel_ClosedLoop/data/scenes/clip_M18-2_07_20260105150846_DF_f0_100/l3-scenes.yaml",
+    "scene_registry_sha256": "fe59baf6380d4622b788171d0ead08bb0f3ac865a0f90e42391b08a45ec4a4cf",
+    "gt_sha256": "35d18876ff3a3ef91601bc23992f34904c632a8855d763efc835a0580b39044d",
+    "model_from_alpasim": [
+      [
+        -0.4905017537145827,
+        0.8713080927823753,
+        -0.01517356434259356,
+        0.0
+      ],
+      [
+        -0.8708883324725292,
+        -0.49073639048981127,
+        -0.02704269609801146,
+        0.0
+      ],
+      [
+        -0.031008740157201016,
+        -5.000971325919205e-05,
+        0.999519112139879,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "driver_points": 1353,
+    "gt_points": 101
+  },
+  {
+    "clip": "clip_M18-2_07_20260120123132_DF_f109_209",
+    "scene_registry": "/mnt/data/WM_Group/tang-workspace/alpasim_renderer/Alpasim_WorldModel_ClosedLoop/data/scenes/clip_M18-2_07_20260120123132_DF_f109_209/l3-scenes.yaml",
+    "scene_registry_sha256": "180d04ec78e7c74948e703d3f03fd04caad639551548f68a606f5387f395d6a8",
+    "gt_sha256": "6d1e991004b265664306a31795255567b91dc4a4e0bc98a2b8dae706ca827196",
+    "model_from_alpasim": [
+      [
+        -0.7711733038668086,
+        0.6353538931648633,
+        -0.040214000589377956,
+        -5.684341886080802e-14
+      ],
+      [
+        -0.6344858765289869,
+        -0.7722210970456176,
+        -0.033200147031396975,
+        0.0
+      ],
+      [
+        -0.052147942321766505,
+        -8.785166237755376e-05,
+        0.9986393665351329,
+        -4.973799150320701e-14
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "driver_points": 1353,
+    "gt_points": 101
+  },
+  {
+    "clip": "clip_M18-2_07_20251230193207_DF_f26_126",
+    "scene_registry": "/mnt/data/WM_Group/tang-workspace/alpasim_renderer/Alpasim_WorldModel_ClosedLoop/data/scenes/clip_M18-2_07_20251230193207_DF_f26_126/l3-scenes.yaml",
+    "scene_registry_sha256": "ddca33d8608b4967c75f0478a2ca09d1e8c1d3d02c3c74994bc8de70ef79abbe",
+    "gt_sha256": "19d51b63c59c65c1c1f33c3535d995df89a342d42e504f3b26a0064a73d0cff9",
+    "model_from_alpasim": [
+      [
+        -0.9694272706395194,
+        -0.24372851893050687,
+        -0.02841084300674441,
+        0.0
+      ],
+      [
+        0.24396556541252176,
+        -0.969770240604002,
+        -0.005146195857642432,
+        0.0
+      ],
+      [
+        -0.02629771536390354,
+        -0.011920129982437494,
+        0.999583083424205,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "driver_points": 792,
+    "gt_points": 101
+  },
+  {
+    "clip": "clip_M18-2_07_20260120111032_DF_f184_284",
+    "scene_registry": "/mnt/data/WM_Group/tang-workspace/alpasim_renderer/Alpasim_WorldModel_ClosedLoop/data/scenes/clip_M18-2_07_20260120111032_DF_f184_284/l3-scenes.yaml",
+    "scene_registry_sha256": "deb5030600f2fc2f7ac2ccf2e14e06b77a7ea2361ba8191347e4006e255ec191",
+    "gt_sha256": "e590607000947a9f092b85c76c8e3fe8a4c07071e8affc5023060e8726674f71",
+    "model_from_alpasim": [
+      [
+        0.5935328021466201,
+        0.804240512623272,
+        0.030265667536628665,
+        1.4210854715202004e-13
+      ],
+      [
+        -0.8037474820933544,
+        0.5942616418671987,
+        -0.029035943826472534,
+        -2.842170943040401e-14
+      ],
+      [
+        -0.041337607630026536,
+        -0.00709216897414177,
+        0.9991200645241132,
+        -1.4566126083082054e-13
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "driver_points": 5460,
+    "gt_points": 101
+  },
+  {
+    "clip": "clip_M18-2_07_20260107205137_DF_f156_256",
+    "scene_registry": "/mnt/data/WM_Group/tang-workspace/alpasim_renderer/Alpasim_WorldModel_ClosedLoop/data/scenes/clip_M18-2_07_20260107205137_DF_f156_256/l3-scenes.yaml",
+    "scene_registry_sha256": "4010b0f73a00274fbd115bf4761e5d493de12ca6d66a4ffed65283a1d002811b",
+    "gt_sha256": "d8c0e9d8d701b792aada07f05b74772f69230a9bf78386a351b0ecf0f00abc29",
+    "model_from_alpasim": [
+      [
+        0.2592532941329454,
+        -0.9657204040299074,
+        0.01310842177872561,
+        0.0
+      ],
+      [
+        0.9651411638996679,
+        0.2595548501497439,
+        0.03367214739422708,
+        0.0
+      ],
+      [
+        -0.03592023423658433,
+        0.003921862319923548,
+        0.9993469646565865,
+        1.7763568394002505e-15
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "driver_points": 1386,
+    "gt_points": 101
+  },
+  {
+    "clip": "clip_M18-2_07_20260121163040_DF_f7_107",
+    "scene_registry": "/mnt/data/WM_Group/tang-workspace/alpasim_renderer/Alpasim_WorldModel_ClosedLoop/data/scenes/clip_M18-2_07_20260121163040_DF_f7_107/l3-scenes.yaml",
+    "scene_registry_sha256": "c7b3ea1271be223ac606b9aa3bca8b42e20d943f46f761635e2b9570a29a8d01",
+    "gt_sha256": "4d141ba0f52a748bc3129424c31ba152151cef9d1f370a53a3e17987a66c8205",
+    "model_from_alpasim": [
+      [
+        0.8375153828705764,
+        -0.5463128963588327,
+        0.010497748671766274,
+        1.9539925233402755e-14
+      ],
+      [
+        0.5458129622073566,
+        0.8373407967677217,
+        0.030799356402822838,
+        3.552713678800501e-15
+      ],
+      [
+        -0.025616278839498165,
+        -0.020065127470832413,
+        0.9994704582517667,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "driver_points": 957,
+    "gt_points": 101
+  },
+  {
+    "clip": "clip_M18-2_07_20260125141935_DF_f190_290",
+    "scene_registry": "/mnt/data/WM_Group/tang-workspace/alpasim_renderer/Alpasim_WorldModel_ClosedLoop/data/scenes/clip_M18-2_07_20260125141935_DF_f190_290/l3-scenes.yaml",
+    "scene_registry_sha256": "6dad89278638289b42f367e4c3cbafef8cde2408c47a6a273297f835a56af171",
+    "gt_sha256": "97801d6fd672d3b43e4fc2fd9c8b75bce3881f02ac84a85310800e2a5fb684e6",
+    "model_from_alpasim": [
+      [
+        -0.8510218065894273,
+        0.5242544189770586,
+        -0.03031812811329604,
+        0.0
+      ],
+      [
+        -0.5246280258096053,
+        -0.8513142470006326,
+        0.005430229172167056,
+        -7.105427357601002e-15
+      ],
+      [
+        -0.022963432765672614,
+        0.020526983138613415,
+        0.9995255493076922,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "driver_points": 5525,
+    "gt_points": 101
+  },
+  {
+    "clip": "clip_M18-2_07_20260104191324_DF_f150_250",
+    "scene_registry": "/mnt/data/WM_Group/tang-workspace/alpasim_renderer/Alpasim_WorldModel_ClosedLoop/data/scenes/clip_M18-2_07_20260104191324_DF_f150_250/l3-scenes.yaml",
+    "scene_registry_sha256": "ee36fa860a1f027a2301f15ebfef539f33a63cbcf31236a65ac19f6aab0205d4",
+    "gt_sha256": "2d127a1ab8ea39c40040376eca9ea5e0359fc81fc37f64ceb10820bd8b7d57ac",
+    "model_from_alpasim": [
+      [
+        -0.26807485980827317,
+        0.9633856939065526,
+        -0.004886134972051994,
+        0.0
+      ],
+      [
+        -0.9630350441681007,
+        -0.268109615892422,
+        -0.026090948050286323,
+        0.0
+      ],
+      [
+        -0.02644566586266029,
+        -0.002288808032224052,
+        0.999647631975824,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "driver_points": 693,
+    "gt_points": 101
+  },
+  {
+    "clip": "clip_M18-2_07_20260124160732_DF_f0_100",
+    "scene_registry": "/mnt/data/WM_Group/tang-workspace/alpasim_renderer/Alpasim_WorldModel_ClosedLoop/data/scenes/clip_M18-2_07_20260124160732_DF_f0_100/l3-scenes.yaml",
+    "scene_registry_sha256": "399459a1548421129d7a626aabb20d630fbc5f26305d2e843edf8aff77dca9c7",
+    "gt_sha256": "6e34c5c4a662a469fe5cf1d354426acd4719cbc146aa9e79d296ad99f6cf9d21",
+    "model_from_alpasim": [
+      [
+        -0.2902583488201465,
+        -0.9566729943615714,
+        -0.022953709928189736,
+        0.0
+      ],
+      [
+        0.9559673957511584,
+        -0.29096317216004014,
+        0.03829844262258408,
+        8.881784197001252e-16
+      ],
+      [
+        -0.043317770036679824,
+        -0.010826555584864676,
+        0.999002680923939,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "driver_points": 5525,
+    "gt_points": 101
+  },
+  {
+    "clip": "clip_M18-2_07_20260108210048_DF_f144_244",
+    "scene_registry": "/mnt/data/WM_Group/tang-workspace/alpasim_renderer/Alpasim_WorldModel_ClosedLoop/data/scenes/clip_M18-2_07_20260108210048_DF_f144_244/l3-scenes.yaml",
+    "scene_registry_sha256": "8a5e73a05b2acdb695a064d6381e6cb9beb6674dacb51e90e96839dc62d7e56a",
+    "gt_sha256": "2e88bb24cf989a8a2bd1658a223cf97963679983bf60aa7803e5b8b092d8be4f",
+    "model_from_alpasim": [
+      [
+        -0.46297758625403024,
+        0.8863676974513717,
+        -0.0020148303019820444,
+        0.0
+      ],
+      [
+        -0.8855981658359462,
+        -0.462668086347899,
+        -0.04067100371494319,
+        0.0
+      ],
+      [
+        -0.03698166159598418,
+        -0.017045433110567117,
+        0.9991705609732872,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "driver_points": 1353,
+    "gt_points": 101
+  },
+  {
+    "clip": "clip_M18-2_07_20260124161732_DF_f20_120",
+    "scene_registry": "/mnt/data/WM_Group/tang-workspace/alpasim_renderer/Alpasim_WorldModel_ClosedLoop/data/scenes/clip_M18-2_07_20260124161732_DF_f20_120/l3-scenes.yaml",
+    "scene_registry_sha256": "81f1d48bbbd5135e00f1d20a98998888c8d79a5f22bd65ec6c1fb7686a8f061d",
+    "gt_sha256": "6f676af405cac82ff25631a0d82c601eaa82816be5f560232230facf53ab814c",
+    "model_from_alpasim": [
+      [
+        -0.49540685312276156,
+        -0.8672483759926003,
+        -0.04952074532153351,
+        0.0
+      ],
+      [
+        0.8686190164295472,
+        -0.49401630641198774,
+        -0.03806433102030603,
+        0.0
+      ],
+      [
+        0.008547173566092456,
+        -0.06187199154104146,
+        0.9980474951057071,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "driver_points": 1122,
+    "gt_points": 101
+  },
+  {
+    "clip": "clip_M18-2_07_20260211113346_DF_f56_156",
+    "scene_registry": "/mnt/data/WM_Group/tang-workspace/alpasim_renderer/Alpasim_WorldModel_ClosedLoop/data/scenes/clip_M18-2_07_20260211113346_DF_f56_156/l3-scenes.yaml",
+    "scene_registry_sha256": "6fbac31aa6fed55d5a425d47d5a232a269746c05f58708220cbe02c22e67d9dd",
+    "gt_sha256": "5bc2c36201d579652b4fc94591356afcdf46e6ca94c6019fb509568ff0592327",
+    "model_from_alpasim": [
+      [
+        -0.7087309537513926,
+        -0.7048895448081507,
+        -0.028829929150099107,
+        -2.842170943040401e-14
+      ],
+      [
+        0.7049341643027718,
+        -0.7091977242606543,
+        0.010315614487850852,
+        4.263256414560601e-14
+      ],
+      [
+        -0.02771748894460373,
+        -0.013012206717827015,
+        0.9995311017086653,
+        -7.105427357601002e-15
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "driver_points": 2080,
+    "gt_points": 101
+  },
+  {
+    "clip": "clip_M18-2_07_20251230193337_DF_f130_230",
+    "scene_registry": "/mnt/data/WM_Group/tang-workspace/alpasim_renderer/Alpasim_WorldModel_ClosedLoop/data/scenes/clip_M18-2_07_20251230193337_DF_f130_230/l3-scenes.yaml",
+    "scene_registry_sha256": "3fcb6c329f6f92c3f015c3161e89a8ea83107256b76390eec0a42cde1189e6a0",
+    "gt_sha256": "9ad2491cc089bda15f09565e931ebb6e4176f6391d08d7a42e00bd183f83a634",
+    "model_from_alpasim": [
+      [
+        -0.5764995447946102,
+        0.8169715591973035,
+        -0.014343859812985043,
+        1.4210854715202004e-14
+      ],
+      [
+        -0.8165536801658193,
+        -0.5766674441138127,
+        -0.02635804064986517,
+        7.105427357601002e-15
+      ],
+      [
+        -0.029805406544187164,
+        -0.0034828669182495674,
+        0.9995496522828498,
+        1.4210854715202004e-14
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "driver_points": 825,
+    "gt_points": 101
+  },
+  {
+    "clip": "clip_M18-2_07_20260108161600_DF_f187_287",
+    "scene_registry": "/mnt/data/WM_Group/tang-workspace/alpasim_renderer/Alpasim_WorldModel_ClosedLoop/data/scenes/clip_M18-2_07_20260108161600_DF_f187_287/l3-scenes.yaml",
+    "scene_registry_sha256": "56f8745cd5d926e275d3c99d567ff1a113f279e55303d3abc1fac4dc014cacfa",
+    "gt_sha256": "c63b9c40aeb9fd87eb25449ad9d2ed90679b4ce1af19896815023692e26a5c03",
+    "model_from_alpasim": [
+      [
+        0.06422650384204374,
+        -0.9978471054897851,
+        -0.013270654463361271,
+        0.0
+      ],
+      [
+        0.9974841560460141,
+        0.06379195033565462,
+        0.03091836848128484,
+        0.0
+      ],
+      [
+        -0.030005243565068302,
+        -0.015223046279617153,
+        0.9994338118257605,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "driver_points": 1353,
+    "gt_points": 101
+  },
+  {
+    "clip": "clip_M18-2_07_20260111091359_DF_f101_201",
+    "scene_registry": "/mnt/data/WM_Group/tang-workspace/alpasim_renderer/Alpasim_WorldModel_ClosedLoop/data/scenes/clip_M18-2_07_20260111091359_DF_f101_201/l3-scenes.yaml",
+    "scene_registry_sha256": "9ecfa8edf521d20c6320dfb46f5fe59b8c2fe390e2fee1cb2571f1c0ed87c39f",
+    "gt_sha256": "d1dfcbb7676f017d147c706ce21d01be32a2b7f9b6b90e44f2504b2327d660db",
+    "model_from_alpasim": [
+      [
+        0.674729401613323,
+        0.7377378986211436,
+        0.021977887445953637,
+        1.4210854715202004e-14
+      ],
+      [
+        -0.7372653054322608,
+        0.6750852432810851,
+        -0.02645342529794706,
+        0.0
+      ],
+      [
+        -0.034352641883894766,
+        0.0016453699213097017,
+        0.9994084193929024,
+        -1.4210854715202004e-14
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "driver_points": 1690,
+    "gt_points": 101
+  },
+  {
+    "clip": "clip_M18-2_07_20251231170037_DF_f164_264",
+    "scene_registry": "/mnt/data/WM_Group/tang-workspace/alpasim_renderer/Alpasim_WorldModel_ClosedLoop/data/scenes/clip_M18-2_07_20251231170037_DF_f164_264/l3-scenes.yaml",
+    "scene_registry_sha256": "271dc4135e74e54a1657392e530118d391b0fa0ac3ee139e6fe86b19490e112c",
+    "gt_sha256": "43307986f87df0e6861f01093387447fec716fb56dc67d085f0665d2c61719ee",
+    "model_from_alpasim": [
+      [
+        -0.48588610349663114,
+        -0.8734845125178569,
+        -0.030651277629211653,
+        0.0
+      ],
+      [
+        0.87319846891835,
+        -0.4866517528719964,
+        0.026353468562276647,
+        0.0
+      ],
+      [
+        -0.03793584462629694,
+        -0.01395986454287332,
+        0.9991826629172637,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "driver_points": 5525,
+    "gt_points": 101
+  },
+  {
+    "clip": "clip_M18-2_07_20260130203038_DF_f152_252",
+    "scene_registry": "/mnt/data/WM_Group/tang-workspace/alpasim_renderer/Alpasim_WorldModel_ClosedLoop/data/scenes/clip_M18-2_07_20260130203038_DF_f152_252/l3-scenes.yaml",
+    "scene_registry_sha256": "ca010cbd53d859392dad707387d872c4c49af29292839d0095bdca3be2e82d2e",
+    "gt_sha256": "b165cfbb5f7d81a06841e4897527f10499d6a6dc44557cf3f66dc215171871fb",
+    "model_from_alpasim": [
+      [
+        0.36539698833712353,
+        -0.9303317061907465,
+        -0.031112013280638902,
+        0.0
+      ],
+      [
+        0.9298239667830954,
+        0.3632193853062429,
+        0.05915292835949949,
+        0.0
+      ],
+      [
+        -0.04373135842743882,
+        -0.050542997477094745,
+        0.9977639869709276,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "driver_points": 5525,
+    "gt_points": 101
+  },
+  {
+    "clip": "clip_M18-2_07_20260122133814_DF_f101_201",
+    "scene_registry": "/mnt/data/WM_Group/tang-workspace/alpasim_renderer/Alpasim_WorldModel_ClosedLoop/data/scenes/clip_M18-2_07_20260122133814_DF_f101_201/l3-scenes.yaml",
+    "scene_registry_sha256": "5db38ba7147a1846286177f8e19390904ba787ade1cf52ca92a4eb3755557b23",
+    "gt_sha256": "ed2ccfd1ab60ebc3a5173f496169defb9ced0fdbb14a3f76ca629b80b9e6e630",
+    "model_from_alpasim": [
+      [
+        -0.8877550256176463,
+        0.4591656133015682,
+        0.03252620561957753,
+        -1.4210854715202004e-14
+      ],
+      [
+        -0.45810135133300334,
+        -0.8881984742263803,
+        0.03530753869652054,
+        0.0
+      ],
+      [
+        0.04510173386343898,
+        0.016444146171962035,
+        0.9988470471794901,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "driver_points": 5525,
+    "gt_points": 101
+  },
+  {
+    "clip": "clip_M18-2_07_20260124162302_DF_f15_115",
+    "scene_registry": "/mnt/data/WM_Group/tang-workspace/alpasim_renderer/Alpasim_WorldModel_ClosedLoop/data/scenes/clip_M18-2_07_20260124162302_DF_f15_115/l3-scenes.yaml",
+    "scene_registry_sha256": "d7878742ab65a2366c49c438551dd4d89f17790dbfb4c0f188e7c28dc991a841",
+    "gt_sha256": "a12f697492277916463291f0d330a1cf5164a03dbac015e7b8ef5894410c042a",
+    "model_from_alpasim": [
+      [
+        0.947212755603425,
+        0.3183413349058763,
+        0.03803669429000117,
+        2.4868995751603507e-14
+      ],
+      [
+        -0.3189141921678398,
+        0.9477316469907542,
+        0.00992286884555652,
+        0.0
+      ],
+      [
+        -0.03288971961115624,
+        -0.02152950957492177,
+        0.9992270745738242,
+        -3.552713678800501e-14
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "driver_points": 1353,
+    "gt_points": 101
+  },
+  {
+    "clip": "clip_M18-2_07_20260211123046_DF_f136_236",
+    "scene_registry": "/mnt/data/WM_Group/tang-workspace/alpasim_renderer/Alpasim_WorldModel_ClosedLoop/data/scenes/clip_M18-2_07_20260211123046_DF_f136_236/l3-scenes.yaml",
+    "scene_registry_sha256": "dddcd40cf01ec94bef8e89f1ce502b1b7f5dd99e0523c9d56c89874fe48d7999",
+    "gt_sha256": "bdc7eca5e0ea227de51df019fccf6358185a90d5266d3ca8fe9b3041353eba0d",
+    "model_from_alpasim": [
+      [
+        0.9924310594382465,
+        0.12228246984603333,
+        0.0112955668575611,
+        2.842170943040401e-14
+      ],
+      [
+        -0.12195162753950739,
+        0.9921848236043229,
+        -0.02640220350129818,
+        2.842170943040401e-14
+      ],
+      [
+        -0.014435816663596427,
+        0.024824854030036637,
+        0.9995875818654624,
+        -1.4210854715202004e-14
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "driver_points": 2600,
+    "gt_points": 101
+  },
+  {
+    "clip": "clip_M18-2_07_20260104174754_DF_f91_191",
+    "scene_registry": "/mnt/data/WM_Group/tang-workspace/alpasim_renderer/Alpasim_WorldModel_ClosedLoop/data/scenes/clip_M18-2_07_20260104174754_DF_f91_191/l3-scenes.yaml",
+    "scene_registry_sha256": "240bc38136079b3128666986141061903fe9db4f27e2f2363c02e9b86ad34848",
+    "gt_sha256": "8831863a519d2c3dabec96b439363fe23e4b62dc29302616d5e9f56a8d1917bd",
+    "model_from_alpasim": [
+      [
+        -0.5822098599725978,
+        0.8129161401718308,
+        -0.014107728336617827,
+        -8.526512829121202e-14
+      ],
+      [
+        -0.8121466194953774,
+        -0.5822961518065563,
+        -0.03672955259060513,
+        -2.842170943040401e-14
+      ],
+      [
+        -0.03807292204333788,
+        -0.009926763793289073,
+        0.9992256561796606,
+        -7.815970093361102e-14
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "driver_points": 5525,
+    "gt_points": 101
+  },
+  {
+    "clip": "clip_M18-2_07_20260211113446_DF_f0_100",
+    "scene_registry": "/mnt/data/WM_Group/tang-workspace/alpasim_renderer/Alpasim_WorldModel_ClosedLoop/data/scenes/clip_M18-2_07_20260211113446_DF_f0_100/l3-scenes.yaml",
+    "scene_registry_sha256": "5cf528d7e47354e785743eac599e8d2d45fa80b6c083aa923f6e689883182eb9",
+    "gt_sha256": "b2a667f3610c3d9bbf75030ff663421219c366366a60b5e1d828d3f5c183cb1d",
+    "model_from_alpasim": [
+      [
+        -0.2012778537430634,
+        0.9795227998053616,
+        -0.004723373164565899,
+        0.0
+      ],
+      [
+        -0.9778375105298844,
+        -0.20121057239924556,
+        -0.05786284261498105,
+        -2.842170943040401e-14
+      ],
+      [
+        -0.05762836622102076,
+        -0.00702781731647327,
+        0.9983133682318706,
+        -4.263256414560601e-14
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "driver_points": 1386,
+    "gt_points": 101
+  },
+  {
+    "clip": "clip_M18-2_07_20260129130852_DF_f10_110",
+    "scene_registry": "/mnt/data/WM_Group/tang-workspace/alpasim_renderer/Alpasim_WorldModel_ClosedLoop/data/scenes/clip_M18-2_07_20260129130852_DF_f10_110/l3-scenes.yaml",
+    "scene_registry_sha256": "81f390a05b73e51cc0e7490d391b957bdcef1b4fc56b5e0e2c6da12a167239e0",
+    "gt_sha256": "c888e1761a1c7f96f4db59d6aef4bf6cebb764c3f0f2a009989e0528a22e7ec6",
+    "model_from_alpasim": [
+      [
+        -0.8856254816055298,
+        -0.46292051672935486,
+        -0.0370413176715374,
+        18.337695615774813
+      ],
+      [
+        0.46322616934776306,
+        -0.8862400054931641,
+        0.00037169427378103137,
+        -8.797774141899097
+      ],
+      [
+        -0.032999563962221146,
+        -0.01682932674884796,
+        0.9993136525154114,
+        0.6351062523910365
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "driver_points": 858,
+    "gt_points": 101
+  },
+  {
+    "clip": "clip_M18-2_07_20260112212553_DF_f14_114",
+    "scene_registry": "/mnt/data/WM_Group/tang-workspace/alpasim_renderer/Alpasim_WorldModel_ClosedLoop/data/scenes/clip_M18-2_07_20260112212553_DF_f14_114/l3-scenes.yaml",
+    "scene_registry_sha256": "df06aeac13618f6bede8125a95a638030a137d58385fa4dd20b6bab21805f82f",
+    "gt_sha256": "ae3e17b064863a36d73d786b601e903ca12f1e9df62b30c0d09b8602dd5e8768",
+    "model_from_alpasim": [
+      [
+        -0.9924630502934573,
+        0.11602353537332445,
+        -0.03944151419102845,
+        0.0
+      ],
+      [
+        -0.11550692203384233,
+        -0.9931912613644308,
+        -0.015141641641459622,
+        3.552713678800501e-15
+      ],
+      [
+        -0.04092975402410875,
+        -0.010471751945373642,
+        0.999107150233007,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "driver_points": 1353,
+    "gt_points": 101
+  },
+  {
+    "clip": "clip_M18-2_07_20260104180554_DF_f63_163",
+    "scene_registry": "/mnt/data/WM_Group/tang-workspace/alpasim_renderer/Alpasim_WorldModel_ClosedLoop/data/scenes/clip_M18-2_07_20260104180554_DF_f63_163/l3-scenes.yaml",
+    "scene_registry_sha256": "0039d5b5fccc613e3d0558f39a966f81cc53a8fd8c4ca54674efc22bee1c8846",
+    "gt_sha256": "e3e948b19779c80ef42bf0113fd6bd9e8cc6676d3b01a5c3c70526a1b028643c",
+    "model_from_alpasim": [
+      [
+        -0.744299098019671,
+        -0.6672534580215653,
+        -0.028136727694730936,
+        0.0
+      ],
+      [
+        0.6666099785705654,
+        -0.744823957114928,
+        0.029468786500466155,
+        0.0
+      ],
+      [
+        -0.04062005855798994,
+        0.003177367766400795,
+        0.9991696128169744,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "driver_points": 1353,
+    "gt_points": 101
+  },
+  {
+    "clip": "clip_M18-2_07_20260122102014_DF_f8_108",
+    "scene_registry": "/mnt/data/WM_Group/tang-workspace/alpasim_renderer/Alpasim_WorldModel_ClosedLoop/data/scenes/clip_M18-2_07_20260122102014_DF_f8_108/l3-scenes.yaml",
+    "scene_registry_sha256": "e24444d2c631ecdf4a5bc0b4588670976798a89742a5e8da74dd5d42258c5e40",
+    "gt_sha256": "7edff200d589ce2025b8789cc0075e9c02443ea578665ebe6462d3701a3e217e",
+    "model_from_alpasim": [
+      [
+        0.08174823530533301,
+        0.996288754665228,
+        0.026943335949232827,
+        0.0
+      ],
+      [
+        -0.9966047397588771,
+        0.08198046828560446,
+        -0.007628598155236674,
+        0.0
+      ],
+      [
+        -0.009809113854216666,
+        -0.026228231874877054,
+        0.9996078536796882,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "driver_points": 5460,
+    "gt_points": 101
+  },
+  {
+    "clip": "clip_M18-2_07_20260108185400_DF_f120_220",
+    "scene_registry": "/mnt/data/WM_Group/tang-workspace/alpasim_renderer/Alpasim_WorldModel_ClosedLoop/data/scenes/clip_M18-2_07_20260108185400_DF_f120_220/l3-scenes.yaml",
+    "scene_registry_sha256": "556a1059632370962659b3094f67feab221ec51f51771cfdd3286011ae249f22",
+    "gt_sha256": "7ca57de4208ff3c32977668f61a481790a87c695403e7cb9e2e33f93f59a18db",
+    "model_from_alpasim": [
+      [
+        -0.9049597712612458,
+        -0.3906189050399419,
+        -0.1687147990669181,
+        0.0
+      ],
+      [
+        0.396275852243179,
+        -0.9181314859670137,
+        0.00015298675000521194,
+        3.552713678800501e-15
+      ],
+      [
+        -0.15496212868870832,
+        -0.06671915393198899,
+        0.9856648990254568,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "driver_points": 5525,
+    "gt_points": 101
+  },
+  {
+    "clip": "clip_M18-2_07_20251230190307_DF_f188_288",
+    "scene_registry": "/mnt/data/WM_Group/tang-workspace/alpasim_renderer/Alpasim_WorldModel_ClosedLoop/data/scenes/clip_M18-2_07_20251230190307_DF_f188_288/l3-scenes.yaml",
+    "scene_registry_sha256": "7a3d6593cd9d311da4c77adb9cceaad88b6fd3d38fa06fbec403cde5193ca307",
+    "gt_sha256": "5fb355817017563a37a2bcc185b57ec3e6df46585ec02305ec0216cb7d2af9fe",
+    "model_from_alpasim": [
+      [
+        0.8323904622762721,
+        0.552103954702336,
+        0.04803479482141608,
+        0.0
+      ],
+      [
+        -0.5529430024964528,
+        0.8332028386821495,
+        0.005202461169122192,
+        0.0
+      ],
+      [
+        -0.03715042801506078,
+        -0.030890982730394843,
+        0.9988321144638114,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "driver_points": 990,
+    "gt_points": 101
+  },
+  {
+    "clip": "clip_M18-2_07_20260112162553_DF_f114_214",
+    "scene_registry": "/mnt/data/WM_Group/tang-workspace/alpasim_renderer/Alpasim_WorldModel_ClosedLoop/data/scenes/clip_M18-2_07_20260112162553_DF_f114_214/l3-scenes.yaml",
+    "scene_registry_sha256": "f75001dabe9589bc5fd470b6c55cdba195df69d16cd87eb355f49699e2fdff4c",
+    "gt_sha256": "0d3e279bca0cfdbceb0d3f0792194db15ee10c6f1659dae123b949a76782deda",
+    "model_from_alpasim": [
+      [
+        0.05547259717515315,
+        -0.9973800683082423,
+        0.046430488949490714,
+        4.440892098500626e-16
+      ],
+      [
+        0.9984359687188367,
+        0.05573528017620128,
+        0.00438119985374523,
+        0.0
+      ],
+      [
+        -0.00695753771971836,
+        0.04611483367774336,
+        0.9989119154278584,
+        3.552713678800501e-15
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "driver_points": 825,
+    "gt_points": 101
+  },
+  {
+    "clip": "clip_M18-2_07_20260211113516_DF_f30_130",
+    "scene_registry": "/mnt/data/WM_Group/tang-workspace/alpasim_renderer/Alpasim_WorldModel_ClosedLoop/data/scenes/clip_M18-2_07_20260211113516_DF_f30_130/l3-scenes.yaml",
+    "scene_registry_sha256": "cab9725092e2392f5ff4519e4b51b94e7e38e3882bbb35ff3ff4eb9087929560",
+    "gt_sha256": "509dfbb91188d8ab7b0f47556b6a84663828ab8a419bf5b3d40fcc1932fe98be",
+    "model_from_alpasim": [
+      [
+        -0.8539350085783943,
+        0.5180533139949106,
+        -0.049150432176210304,
+        2.842170943040401e-14
+      ],
+      [
+        -0.5169296561316695,
+        -0.8553394193905695,
+        -0.034325038211162,
+        0.0
+      ],
+      [
+        -0.059822501918689694,
+        -0.0039040357957310008,
+        0.9982013958959856,
+        2.1316282072803006e-14
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "driver_points": 1353,
+    "gt_points": 101
+  },
+  {
+    "clip": "clip_M18-2_07_20251215131209_DF_f68_168",
+    "scene_registry": "/mnt/data/WM_Group/tang-workspace/alpasim_renderer/Alpasim_WorldModel_ClosedLoop/data/scenes/clip_M18-2_07_20251215131209_DF_f68_168/l3-scenes.yaml",
+    "scene_registry_sha256": "4f01fcde1a25625d3818d31321a7db7da86d65bfe6efa70f3e7b12997c7a9ac0",
+    "gt_sha256": "329ab12532ef0df0a2d78298d5a6320fc473e9ef0dc3b27132d50bdfd98ff218",
+    "model_from_alpasim": [
+      [
+        -0.5736473925259231,
+        0.818770711541836,
+        -0.023306457677760198,
+        0.0
+      ],
+      [
+        -0.8174308578683339,
+        -0.5740618267624705,
+        -0.047537476361028785,
+        0.0
+      ],
+      [
+        -0.05230164101487996,
+        -0.008218331668363336,
+        0.9985975152040684,
+        3.552713678800501e-15
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "driver_points": 693,
+    "gt_points": 101
+  },
+  {
+    "clip": "clip_M18-2_07_20251202093240_DF_f0_100",
+    "scene_registry": "/mnt/data/WM_Group/tang-workspace/alpasim_renderer/Alpasim_WorldModel_ClosedLoop/data/scenes/clip_M18-2_07_20251202093240_DF_f0_100/l3-scenes.yaml",
+    "scene_registry_sha256": "a8b1c0b3f38a15f1a27913d03f04b66c09cf04f86041fdff710ce3739de72b7f",
+    "gt_sha256": "32675f4aca2afad1e073778163918c8843c2380bddff641beb8965610a1aa843",
+    "model_from_alpasim": [
+      [
+        -0.2673420538621073,
+        -0.9635945381643698,
+        0.0037137927493777426,
+        15.353021530820612
+      ],
+      [
+        0.9626610044932968,
+        -0.2669088282683393,
+        0.045204732278591335,
+        -51.382009368875025
+      ],
+      [
+        -0.042567789051665327,
+        0.015660249430241205,
+        0.9989708403767529,
+        2.688624819181664
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "driver_points": 5460,
+    "gt_points": 101
+  },
+  {
+    "clip": "clip_M18-2_07_20260120194139_DF_f0_100",
+    "scene_registry": "/mnt/data/WM_Group/tang-workspace/alpasim_renderer/Alpasim_WorldModel_ClosedLoop/data/scenes/clip_M18-2_07_20260120194139_DF_f0_100/l3-scenes.yaml",
+    "scene_registry_sha256": "014419e71eded841a461f6b6ab49e5a8bae20c4047a8762e4b87fd7ac252d45d",
+    "gt_sha256": "08049e19ac48fcf8d37615969ddb28983ad064ecd4a5784fcbc8d39c42ca3ea7",
+    "model_from_alpasim": [
+      [
+        -0.9844228564916166,
+        0.16907656791597153,
+        -0.048215700748222366,
+        0.0
+      ],
+      [
+        -0.1688063059208452,
+        -0.9856019763041403,
+        -0.009652739856190721,
+        0.0
+      ],
+      [
+        -0.049153542072207394,
+        -0.0013632634115093947,
+        0.9987903037247743,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "driver_points": 1353,
+    "gt_points": 101
+  },
+  {
+    "clip": "clip_M18-2_07_20260109085714_DF_f169_269",
+    "scene_registry": "/mnt/data/WM_Group/tang-workspace/alpasim_renderer/Alpasim_WorldModel_ClosedLoop/data/scenes/clip_M18-2_07_20260109085714_DF_f169_269/l3-scenes.yaml",
+    "scene_registry_sha256": "705ef42950abb186b5379b212f74111d1c5c94d9a049c3418ef1d49818320ad9",
+    "gt_sha256": "2ce3d5f464120aed9b6c52a4ce31e8e877ebbf15b2bd8b76448a184c9975f8da",
+    "model_from_alpasim": [
+      [
+        -0.18525941971483975,
+        -0.9819824135317682,
+        0.03727582220748745,
+        0.0
+      ],
+      [
+        0.9826596155064368,
+        -0.18482386544170096,
+        0.014839771424454825,
+        -5.684341886080802e-14
+      ],
+      [
+        -0.007682933011740485,
+        0.03937865256089127,
+        0.9991948229763932,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "driver_points": 5525,
+    "gt_points": 101
+  },
+  {
+    "clip": "clip_M18-2_07_20260109101544_DF_f0_100",
+    "scene_registry": "/mnt/data/WM_Group/tang-workspace/alpasim_renderer/Alpasim_WorldModel_ClosedLoop/data/scenes/clip_M18-2_07_20260109101544_DF_f0_100/l3-scenes.yaml",
+    "scene_registry_sha256": "32fa64965d6caf3a1cc12404a31641d09517045c9b51dbdb7acab08f34dbdbb8",
+    "gt_sha256": "2a808d235cccec997dbfd4bbddcbe6c4f6e356f852fe17d3c3c396481fa9ef40",
+    "model_from_alpasim": [
+      [
+        -0.14328748545743286,
+        -0.9895669805074585,
+        -0.01502955756625399,
+        5.6030918593185906
+      ],
+      [
+        0.9893267863993137,
+        -0.14362599813417204,
+        0.02457808724798804,
+        -56.00052769418935
+      ],
+      [
+        -0.02648029879160862,
+        -0.011347411568907947,
+        0.9995849288712756,
+        1.8389454053294045
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "driver_points": 924,
+    "gt_points": 101
+  },
+  {
+    "clip": "clip_M18-2_07_20260124175132_DF_f0_100",
+    "scene_registry": "/mnt/data/WM_Group/tang-workspace/alpasim_renderer/Alpasim_WorldModel_ClosedLoop/data/scenes/clip_M18-2_07_20260124175132_DF_f0_100/l3-scenes.yaml",
+    "scene_registry_sha256": "c05ea9c0b2f67c968939f8dae6721192e222fc1c78829b37634875ca36e69a18",
+    "gt_sha256": "bf68b8896159299583a25c233b67269ad4911225b5ab74181a36fab4456b6fbf",
+    "model_from_alpasim": [
+      [
+        0.7601635326782776,
+        -0.649304086769937,
+        0.023571306496239494,
+        -1.3766765505351941e-14
+      ],
+      [
+        0.6487537269012876,
+        0.7605094202332398,
+        0.02727679541645787,
+        -6.661338147750939e-16
+      ],
+      [
+        -0.03563713537548867,
+        -0.005442852226549364,
+        0.9993499737038418,
+        -7.105427357601002e-15
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "driver_points": 5525,
+    "gt_points": 101
+  },
+  {
+    "clip": "clip_M18-2_07_20260121205057_DF_f0_100",
+    "scene_registry": "/mnt/data/WM_Group/tang-workspace/alpasim_renderer/Alpasim_WorldModel_ClosedLoop/data/scenes/clip_M18-2_07_20260121205057_DF_f0_100/l3-scenes.yaml",
+    "scene_registry_sha256": "2d4d866a8f00229348a2b62f9a86611b86692ba230c9dfdb68a6b6f796e8b78b",
+    "gt_sha256": "c608792ead6dee9a3d351b6dd1714926c452966579703d96ba5be50c32c06034",
+    "model_from_alpasim": [
+      [
+        0.8196254865532495,
+        0.5725497128692032,
+        0.020022189833836485,
+        1.3322676295501878e-15
+      ],
+      [
+        -0.5724389512730358,
+        0.8198673779120088,
+        -0.011451187759983843,
+        0.0
+      ],
+      [
+        -0.022971914543114074,
+        -0.0020757960112816245,
+        0.9997339557167916,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "driver_points": 1353,
+    "gt_points": 101
+  },
+  {
+    "clip": "clip_M18-2_07_20251221164406_DF_f133_233",
+    "scene_registry": "/mnt/data/WM_Group/tang-workspace/alpasim_renderer/Alpasim_WorldModel_ClosedLoop/data/scenes/clip_M18-2_07_20251221164406_DF_f133_233/l3-scenes.yaml",
+    "scene_registry_sha256": "d54cb1b3c80d4aab4e7bb1e89f20b9bfe64b77d9b2cc249f486cb601aa4007fd",
+    "gt_sha256": "0aeafb3ea2db7885f72907a815024607c3dc09d2b65e182c2e48ca4fff97f1ec",
+    "model_from_alpasim": [
+      [
+        -0.5939412185497462,
+        -0.8040972123816602,
+        -0.02571968016298372,
+        0.0
+      ],
+      [
+        0.8035897077470728,
+        -0.5944871097406467,
+        0.02878641963125443,
+        0.0
+      ],
+      [
+        -0.03843709810348642,
+        -0.0035706291120486777,
+        0.9992546422694906,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "driver_points": 5460,
+    "gt_points": 101
+  },
+  {
+    "clip": "clip_M18-2_07_20260130221138_DF_f89_189",
+    "scene_registry": "/mnt/data/WM_Group/tang-workspace/alpasim_renderer/Alpasim_WorldModel_ClosedLoop/data/scenes/clip_M18-2_07_20260130221138_DF_f89_189/l3-scenes.yaml",
+    "scene_registry_sha256": "373450535c21398fedf30c046f7c91782635055b7ac4cefbe9d3a9f87030d073",
+    "gt_sha256": "f0f1b7451bf72cc898056df245b28671c5c0bb6f19a191c0f3f6a0111f1a71cb",
+    "model_from_alpasim": [
+      [
+        0.15034500446008348,
+        0.9879594458833423,
+        0.036503601517891136,
+        2.761679773755077e-15
+      ],
+      [
+        -0.9882805197135275,
+        0.1511755412326643,
+        -0.021155852329117396,
+        1.7763568394002505e-15
+      ],
+      [
+        -0.026419575860673332,
+        -0.03289512156673893,
+        0.9991095620543584,
+        -7.105427357601002e-15
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "driver_points": 5525,
+    "gt_points": 101
+  },
+  {
+    "clip": "clip_M18-2_07_20251227120037_DF_f181_281",
+    "scene_registry": "/mnt/data/WM_Group/tang-workspace/alpasim_renderer/Alpasim_WorldModel_ClosedLoop/data/scenes/clip_M18-2_07_20251227120037_DF_f181_281/l3-scenes.yaml",
+    "scene_registry_sha256": "4a2c4a70ae1da6cc32cc20f8dd41b22074235bd2e33c7323c332fbb824ddc304",
+    "gt_sha256": "f10fddcf6cca589720e4d78e0eb4f606b96d95c14832ba486e05dc57f538e23b",
+    "model_from_alpasim": [
+      [
+        0.9478483002027956,
+        0.3182611725475362,
+        0.017129677502460534,
+        0.0
+      ],
+      [
+        -0.31798022795963193,
+        0.9479403105547458,
+        -0.01725520941955232,
+        -1.7763568394002505e-15
+      ],
+      [
+        -0.021729574993805095,
+        0.01090842216085856,
+        0.9997043722503914,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "driver_points": 792,
+    "gt_points": 101
+  },
+  {
+    "clip": "clip_M18-2_07_20251230184537_DF_f183_283",
+    "scene_registry": "/mnt/data/WM_Group/tang-workspace/alpasim_renderer/Alpasim_WorldModel_ClosedLoop/data/scenes/clip_M18-2_07_20251230184537_DF_f183_283/l3-scenes.yaml",
+    "scene_registry_sha256": "fadf6563736861c29d770e1e3dddfa0342be67e094b529710eb4d2a80fb676ce",
+    "gt_sha256": "fe8ed94b9bc61d28aedb6a78d56a7cc910c5d745ccee323e953e326847b8296d",
+    "model_from_alpasim": [
+      [
+        0.8173478106141524,
+        -0.5751753597394649,
+        0.03340452114353599,
+        0.0
+      ],
+      [
+        0.5756763020446398,
+        0.8176467768575707,
+        -0.007109399316047155,
+        0.0
+      ],
+      [
+        -0.023223947736343835,
+        0.02504104316923567,
+        0.9994166270422643,
+        -3.552713678800501e-15
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "driver_points": 1353,
+    "gt_points": 101
+  },
+  {
+    "clip": "clip_M18-2_07_20251223142254_DF_f30_130",
+    "scene_registry": "/mnt/data/WM_Group/tang-workspace/alpasim_renderer/Alpasim_WorldModel_ClosedLoop/data/scenes/clip_M18-2_07_20251223142254_DF_f30_130/l3-scenes.yaml",
+    "scene_registry_sha256": "36818697aa00d27ca41cb682ce470e9df6506d51628f4079ecad4d98ae4400f1",
+    "gt_sha256": "4e427763d416a8f03255fa825e1ca2b5d9e56ce5b1ed69a1e4f037dfc93938db",
+    "model_from_alpasim": [
+      [
+        0.02649747182725342,
+        -0.9995052391270836,
+        -0.016945823800432542,
+        2.1094237467877974e-14
+      ],
+      [
+        0.9968324336537416,
+        0.02514741842396108,
+        0.07545002692225573,
+        2.4868995751603507e-14
+      ],
+      [
+        -0.07498655347942591,
+        -0.018891381741990648,
+        0.9970055829799327,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "driver_points": 792,
+    "gt_points": 101
+  },
+  {
+    "clip": "clip_M18-2_07_20260130102540_DF_f20_120",
+    "scene_registry": "/mnt/data/WM_Group/tang-workspace/alpasim_renderer/Alpasim_WorldModel_ClosedLoop/data/scenes/clip_M18-2_07_20260130102540_DF_f20_120/l3-scenes.yaml",
+    "scene_registry_sha256": "039c878962750854963575d8f6e0fa920880f250741c67e0c47179df76f21498",
+    "gt_sha256": "717c232c6cfe441be11d6cb666f30b0b906b48d66c69f8dda34157531a67ed5e",
+    "model_from_alpasim": [
+      [
+        0.9661814570426941,
+        -0.256371408700943,
+        0.027695555239915848,
+        -19.032445907310326
+      ],
+      [
+        0.2564398944377899,
+        0.9665595293045044,
+        0.001110387616790831,
+        -4.3521542514339
+      ],
+      [
+        -0.0270540751516819,
+        0.006029409356415272,
+        0.9996157884597778,
+        0.49239001339787336
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "driver_points": 5460,
+    "gt_points": 101
+  },
+  {
+    "clip": "clip_M18-2_07_20260121125640_DF_f192_292",
+    "scene_registry": "/mnt/data/WM_Group/tang-workspace/alpasim_renderer/Alpasim_WorldModel_ClosedLoop/data/scenes/clip_M18-2_07_20260121125640_DF_f192_292/l3-scenes.yaml",
+    "scene_registry_sha256": "1038dd101ee196bc4f46acb5bc08b22f8fa8b62df7250fed3dcd9871cd662986",
+    "gt_sha256": "2d15b57873562671967a3a1eaedc2d5458bb2a5522e890961e5011478ccd8e6a",
+    "model_from_alpasim": [
+      [
+        0.9417231892035821,
+        0.3346335118234477,
+        0.034319785560813894,
+        0.0
+      ],
+      [
+        -0.334260220781543,
+        0.9423405149570159,
+        -0.016262185388807218,
+        0.0
+      ],
+      [
+        -0.03778279660517225,
+        0.003842737989034562,
+        0.9992785866040759,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "driver_points": 5525,
+    "gt_points": 101
+  },
+  {
+    "clip": "clip_M18-2_07_20260120211309_DF_f1_101",
+    "scene_registry": "/mnt/data/WM_Group/tang-workspace/alpasim_renderer/Alpasim_WorldModel_ClosedLoop/data/scenes/clip_M18-2_07_20260120211309_DF_f1_101/l3-scenes.yaml",
+    "scene_registry_sha256": "d93976d39909078803a2607d3235c00811a89885b256852ebd67a3179c053c65",
+    "gt_sha256": "d5c0cd1c5388bb927b50fb414392eb0483be7336f0886fac3ea79eb94cc0f49b",
+    "model_from_alpasim": [
+      [
+        -0.5117498134508137,
+        0.8588686899010708,
+        -0.02137058587580456,
+        0.0
+      ],
+      [
+        -0.8583816369926983,
+        -0.5121842846788753,
+        -0.029124281994996868,
+        0.0
+      ],
+      [
+        -0.035959612161319744,
+        0.003439772609737609,
+        0.9993473241359085,
+        7.105427357601002e-15
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "driver_points": 594,
+    "gt_points": 101
+  },
+  {
+    "clip": "clip_M18-2_07_20260101074025_DF_f175_275",
+    "scene_registry": "/mnt/data/WM_Group/tang-workspace/alpasim_renderer/Alpasim_WorldModel_ClosedLoop/data/scenes/clip_M18-2_07_20260101074025_DF_f175_275/l3-scenes.yaml",
+    "scene_registry_sha256": "52d823eba52c2922f3c7790d5d8e9e4163437f1103801c121d703221488c88db",
+    "gt_sha256": "e6a58fdd6ec3e15b5ff12a23e1502a55ab50aada4ae9ea10aa2bbf19e4fef2d9",
+    "model_from_alpasim": [
+      [
+        0.9682164014865905,
+        0.24808072518184132,
+        0.03182693333654464,
+        0.0
+      ],
+      [
+        -0.24844579111902312,
+        0.9686126215744338,
+        0.008017368766936749,
+        -3.552713678800501e-15
+      ],
+      [
+        -0.02883901467803334,
+        -0.015669815568604726,
+        0.9994612389244747,
+        7.105427357601002e-15
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "driver_points": 1386,
+    "gt_points": 101
+  },
+  {
+    "clip": "clip_M18-2_07_20260104183624_DF_f0_100",
+    "scene_registry": "/mnt/data/WM_Group/tang-workspace/alpasim_renderer/Alpasim_WorldModel_ClosedLoop/data/scenes/clip_M18-2_07_20260104183624_DF_f0_100/l3-scenes.yaml",
+    "scene_registry_sha256": "b2b26b02786bbc8107da786c952dc1d5a102c4b2ca3d4534173e8c1e05d99262",
+    "gt_sha256": "d8b736c0bab762d85ff5f17fdd91d8ef2220e221523d16560842a30b33047518",
+    "model_from_alpasim": [
+      [
+        0.8854801473254958,
+        -0.4636467465145599,
+        0.030929001582362232,
+        2.9976021664879227e-14
+      ],
+      [
+        0.46330353813286906,
+        0.886018836758941,
+        0.017901186047250845,
+        2.653433028854124e-14
+      ],
+      [
+        -0.03570350467367972,
+        -0.0015216289943952614,
+        0.9993612682104605,
+        -7.105427357601002e-15
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "driver_points": 5525,
+    "gt_points": 101
+  },
+  {
+    "clip": "clip_M18-2_07_20251230193407_DF_f56_156",
+    "scene_registry": "/mnt/data/WM_Group/tang-workspace/alpasim_renderer/Alpasim_WorldModel_ClosedLoop/data/scenes/clip_M18-2_07_20251230193407_DF_f56_156/l3-scenes.yaml",
+    "scene_registry_sha256": "bc54dff03c6ddc83ec176f3033229f9c326c80ca83232d22c47e22bbb35a6cd6",
+    "gt_sha256": "20bafe5c48db772b3e314a56982b60796246b3a7fde3f36a43d9ecf2e21b9d5a",
+    "model_from_alpasim": [
+      [
+        0.10130060132492316,
+        0.9941781008170885,
+        -0.036716372736646706,
+        7.327471962526033e-15
+      ],
+      [
+        -0.9945285942393555,
+        0.10025172094544887,
+        -0.029367800186043926,
+        0.0
+      ],
+      [
+        -0.02551594426041349,
+        0.039490458381781876,
+        0.9988941086448034,
+        -2.1316282072803006e-14
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "driver_points": 2145,
+    "gt_points": 101
+  },
+  {
+    "clip": "clip_M18-2_07_20260211110046_DF_f121_221",
+    "scene_registry": "/mnt/data/WM_Group/tang-workspace/alpasim_renderer/Alpasim_WorldModel_ClosedLoop/data/scenes/clip_M18-2_07_20260211110046_DF_f121_221/l3-scenes.yaml",
+    "scene_registry_sha256": "6d956750d05dd54105195d351f9b3e8d3df3d01755dcbc6d032136c12fd38702",
+    "gt_sha256": "38936edbe40b87ae8ff9970876b352cd1eee9407ee8f2e479ed3b9bdf4e65f73",
+    "model_from_alpasim": [
+      [
+        0.7974667911213711,
+        0.6026170842362275,
+        0.029989445563577976,
+        2.842170943040401e-14
+      ],
+      [
+        -0.6023574704550076,
+        0.7980220856576175,
+        -0.018061799182548924,
+        -2.842170943040401e-14
+      ],
+      [
+        -0.034816588655809985,
+        -0.00366068153403909,
+        0.9993870144068705,
+        -2.842170943040401e-14
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "driver_points": 1353,
+    "gt_points": 101
+  },
+  {
+    "clip": "clip_M18-2_07_20260130234008_DF_f134_234",
+    "scene_registry": "/mnt/data/WM_Group/tang-workspace/alpasim_renderer/Alpasim_WorldModel_ClosedLoop/data/scenes/clip_M18-2_07_20260130234008_DF_f134_234/l3-scenes.yaml",
+    "scene_registry_sha256": "37b9e1920cbc9c3ded7e4b4b392cae1ff0f2e1e8017d3a7d58bb492157dcc833",
+    "gt_sha256": "8f91932e66527711d12aad34b17a3b5de6bdb89e86e2bec7ed4c49e37588f57b",
+    "model_from_alpasim": [
+      [
+        0.653840473213741,
+        -0.7561334962551156,
+        0.0274731037315781,
+        2.842170943040401e-14
+      ],
+      [
+        0.7553728415885849,
+        0.6544158225216451,
+        0.03393820006578305,
+        2.842170943040401e-14
+      ],
+      [
+        -0.043640643648069286,
+        -0.0014377323580541035,
+        0.9990462587626503,
+        -3.552713678800501e-15
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "driver_points": 1386,
+    "gt_points": 101
+  },
+  {
+    "clip": "clip_M18-2_07_20260104144424_DF_f3_103",
+    "scene_registry": "/mnt/data/WM_Group/tang-workspace/alpasim_renderer/Alpasim_WorldModel_ClosedLoop/data/scenes/clip_M18-2_07_20260104144424_DF_f3_103/l3-scenes.yaml",
+    "scene_registry_sha256": "4a2641b17ddcf539cd40bc126b224dfb41bdc43fb62b4175cdda3c68a47c097f",
+    "gt_sha256": "0aa7533b9577ba58b8e1c5be0ac3daa03812c233823329d591e1cd0219ec2fc9",
+    "model_from_alpasim": [
+      [
+        -0.582935864137635,
+        0.811735092656052,
+        -0.03566395453086559,
+        0.0
+      ],
+      [
+        -0.8114018896425843,
+        -0.5838739773899513,
+        -0.026798358369169998,
+        0.0
+      ],
+      [
+        -0.04257642289521915,
+        0.013316075905069414,
+        0.9990044696276079,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "driver_points": 1320,
+    "gt_points": 101
+  },
+  {
+    "clip": "clip_M18-2_07_20260211143116_DF_f59_159",
+    "scene_registry": "/mnt/data/WM_Group/tang-workspace/alpasim_renderer/Alpasim_WorldModel_ClosedLoop/data/scenes/clip_M18-2_07_20260211143116_DF_f59_159/l3-scenes.yaml",
+    "scene_registry_sha256": "7e94580c35dd22149ee397d87d21824d17b215bb87c4c960908b268b0f75dbcf",
+    "gt_sha256": "9da99931aa9653c11a108afc4187a8b1f5d8d18c11a561275693a5864a6e1488",
+    "model_from_alpasim": [
+      [
+        0.9603344746177347,
+        0.2772369153346695,
+        0.02995646234783225,
+        0.0
+      ],
+      [
+        -0.27632254427288067,
+        0.9605537613709803,
+        -0.03134203316034185,
+        1.7763568394002505e-15
+      ],
+      [
+        -0.037463961179268514,
+        0.02182118905512075,
+        0.9990597015799303,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "driver_points": 1353,
+    "gt_points": 101
+  },
+  {
+    "clip": "clip_M18-2_07_20260114105545_DF_f196_296",
+    "scene_registry": "/mnt/data/WM_Group/tang-workspace/alpasim_renderer/Alpasim_WorldModel_ClosedLoop/data/scenes/clip_M18-2_07_20260114105545_DF_f196_296/l3-scenes.yaml",
+    "scene_registry_sha256": "efcd4893480e5c66232d7e9157eed9e2b846f423cd7903edd3fec020534127c7",
+    "gt_sha256": "19ce2d787abc8f61d06d58483e1d6bc62401eedabac8ec2446392e48cdcdf12a",
+    "model_from_alpasim": [
+      [
+        0.9875968916442093,
+        -0.15368713730966593,
+        0.03213476995804099,
+        -73.4581408257389
+      ],
+      [
+        0.1532439868898952,
+        0.9880614079570424,
+        0.015840914999984013,
+        -11.699416892683395
+      ],
+      [
+        -0.03418567092783094,
+        -0.010719978148624507,
+        0.9993580049070039,
+        2.943605791415706
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "driver_points": 1023,
+    "gt_points": 101
+  },
+  {
+    "clip": "clip_M18-2_07_20260130201308_DF_f119_219",
+    "scene_registry": "/mnt/data/WM_Group/tang-workspace/alpasim_renderer/Alpasim_WorldModel_ClosedLoop/data/scenes/clip_M18-2_07_20260130201308_DF_f119_219/l3-scenes.yaml",
+    "scene_registry_sha256": "1a4d2fb6f8fd5313fa029cdcfb64138c0d1a302a439993ce4117d1caab2144dd",
+    "gt_sha256": "b6a66544c5b8380766c3c46d9915dfe2e99167092dbb1eb5698ca34de5e9c1ce",
+    "model_from_alpasim": [
+      [
+        0.2778676209559957,
+        0.9603362084371969,
+        0.023322778323427343,
+        2.1316282072803006e-14
+      ],
+      [
+        -0.9593233252484917,
+        0.27867168958415045,
+        -0.045175735284456814,
+        -3.552713678800501e-14
+      ],
+      [
+        -0.04988329237762385,
+        -0.00982121116683392,
+        0.9987067642470361,
+        -4.618527782440651e-14
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "driver_points": 1353,
+    "gt_points": 101
+  },
+  {
+    "clip": "clip_M18-2_07_20260107180637_DF_f189_289",
+    "scene_registry": "/mnt/data/WM_Group/tang-workspace/alpasim_renderer/Alpasim_WorldModel_ClosedLoop/data/scenes/clip_M18-2_07_20260107180637_DF_f189_289/l3-scenes.yaml",
+    "scene_registry_sha256": "e6ca670b69a5dbdf8c3970beecb172a04c7a3d5f317b1960889e4fd411e1f685",
+    "gt_sha256": "b5622a81ab790b66398a143e0ff6702f0c94f0bc832b28ca80afb0b101c7f41e",
+    "model_from_alpasim": [
+      [
+        0.4506273947560354,
+        -0.8913872842066796,
+        -0.048617493251187104,
+        0.0
+      ],
+      [
+        0.8926733395014675,
+        0.449431374292633,
+        0.03384891053983328,
+        0.0
+      ],
+      [
+        -0.008322261632912999,
+        -0.05865278643062241,
+        0.9982437531010337,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "driver_points": 1353,
+    "gt_points": 101
+  },
+  {
+    "clip": "clip_M18-2_07_20260112210023_DF_f8_108",
+    "scene_registry": "/mnt/data/WM_Group/tang-workspace/alpasim_renderer/Alpasim_WorldModel_ClosedLoop/data/scenes/clip_M18-2_07_20260112210023_DF_f8_108/l3-scenes.yaml",
+    "scene_registry_sha256": "a35ed6117581716ccd66b51bb3638470470aac6e7ba21dafe74d254fed3700be",
+    "gt_sha256": "3e8cf4c21b08d855d4afd30ad3d704a2429578ab56675e3f855bfb5747611c9f",
+    "model_from_alpasim": [
+      [
+        0.9506838792229585,
+        0.3101614367981541,
+        0.00021191718215968864,
+        5.329070518200751e-15
+      ],
+      [
+        -0.3100800113620964,
+        0.9504495181913296,
+        -0.022273300688315987,
+        7.105427357601002e-15
+      ],
+      [
+        -0.007109735527405538,
+        0.02110915661921573,
+        0.9997518968061808,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "driver_points": 5525,
+    "gt_points": 101
+  },
+  {
+    "clip": "clip_M18-2_07_20260104180324_DF_f143_243",
+    "scene_registry": "/mnt/data/WM_Group/tang-workspace/alpasim_renderer/Alpasim_WorldModel_ClosedLoop/data/scenes/clip_M18-2_07_20260104180324_DF_f143_243/l3-scenes.yaml",
+    "scene_registry_sha256": "16a25c3d8eb752545483273dd8152b2d9f143e078c642aa64b5fbc011e159525",
+    "gt_sha256": "97edbb895b143331f797ec43c260b6cf6279b91c21b977abf3aa70f8bcc146e1",
+    "model_from_alpasim": [
+      [
+        -0.8854218348250951,
+        0.46364486690503415,
+        -0.03258238492768007,
+        0.0
+      ],
+      [
+        -0.4622672365193915,
+        -0.8857442623927879,
+        -0.04202503633528265,
+        0.0
+      ],
+      [
+        -0.04834435288311721,
+        -0.02214811574084751,
+        0.9985851413442136,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "driver_points": 1386,
+    "gt_points": 101
+  },
+  {
+    "clip": "clip_M18-2_07_20260101081125_DF_f189_289",
+    "scene_registry": "/mnt/data/WM_Group/tang-workspace/alpasim_renderer/Alpasim_WorldModel_ClosedLoop/data/scenes/clip_M18-2_07_20260101081125_DF_f189_289/l3-scenes.yaml",
+    "scene_registry_sha256": "83f1df4b5a74fcb00f118ffee694197f753aa56d76f41365578bd300bba20d01",
+    "gt_sha256": "d454ff86c30ac9b448db3fd1ee80738456c5401e3f4a26c31ef5def3b8a8dcdc",
+    "model_from_alpasim": [
+      [
+        -0.9101068757555585,
+        -0.4134796673156229,
+        -0.027203665543784353,
+        0.0
+      ],
+      [
+        0.41331149415266694,
+        -0.9105132138273834,
+        0.011802383107636118,
+        0.0
+      ],
+      [
+        -0.029649342383033257,
+        -0.0005021576357700444,
+        0.9995602354705606,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "driver_points": 5525,
+    "gt_points": 101
+  },
+  {
+    "clip": "clip_M18-2_07_20260101081125_DF_f72_172",
+    "scene_registry": "/mnt/data/WM_Group/tang-workspace/alpasim_renderer/Alpasim_WorldModel_ClosedLoop/data/scenes/clip_M18-2_07_20260101081125_DF_f72_172/l3-scenes.yaml",
+    "scene_registry_sha256": "420780ab0227226eccd7d5cbe848e1f5e1702472bd4f49ef0ba803fcca477691",
+    "gt_sha256": "1fea8c6602ee7c355830acf0cf976f21abb8b7cfcb0080bb8976969a7a0025ed",
+    "model_from_alpasim": [
+      [
+        -0.9382682201194253,
+        -0.34417675792901264,
+        -0.0345703111845918,
+        0.0
+      ],
+      [
+        0.343997968667492,
+        -0.9389038258552356,
+        0.011180489570714013,
+        3.1086244689504383e-15
+      ],
+      [
+        -0.03630626208472676,
+        -0.001401818774125025,
+        0.9993397271386542,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "driver_points": 627,
+    "gt_points": 101
+  },
+  {
+    "clip": "clip_M18-2_07_20251227115007_DF_f138_238",
+    "scene_registry": "/mnt/data/WM_Group/tang-workspace/alpasim_renderer/Alpasim_WorldModel_ClosedLoop/data/scenes/clip_M18-2_07_20251227115007_DF_f138_238/l3-scenes.yaml",
+    "scene_registry_sha256": "44c31084c138d74be0402df8000441a55957fe44491e095939589b22bb479265",
+    "gt_sha256": "0da7e4029de5ed4d70f8f46806e531beee6d38bdf3e1e540342242fe1dc0655e",
+    "model_from_alpasim": [
+      [
+        -0.3600278622107714,
+        0.931763083156417,
+        -0.046877449789745035,
+        0.0
+      ],
+      [
+        -0.930089296386141,
+        -0.3623998532190422,
+        -0.06000205942090832,
+        0.0
+      ],
+      [
+        -0.07289608480484669,
+        0.021997801109767318,
+        0.9970969148314821,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "driver_points": 957,
+    "gt_points": 101
+  },
+  {
+    "clip": "clip_M18-2_07_20260112172323_DF_f180_280",
+    "scene_registry": "/mnt/data/WM_Group/tang-workspace/alpasim_renderer/Alpasim_WorldModel_ClosedLoop/data/scenes/clip_M18-2_07_20260112172323_DF_f180_280/l3-scenes.yaml",
+    "scene_registry_sha256": "aeebb8e0035c01d3fb46dd4c5a48c6ff6075c1cf74494b5b550a47acb7ba5406",
+    "gt_sha256": "d32fa266cff92dd3f54df4cda6dbe916a666658575b3e90c361994af57997f3a",
+    "model_from_alpasim": [
+      [
+        0.996742466683899,
+        0.06929587764308434,
+        0.04126180377262959,
+        2.842170943040401e-14
+      ],
+      [
+        -0.07019178220295437,
+        0.9973192719152848,
+        0.02067325754542059,
+        1.4210854715202004e-14
+      ],
+      [
+        -0.03971862057107886,
+        -0.0235021532639235,
+        0.998934472311317,
+        -1.0658141036401503e-14
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "driver_points": 825,
+    "gt_points": 101
+  },
+  {
+    "clip": "clip_M18-2_07_20260108225418_DF_f43_143",
+    "scene_registry": "/mnt/data/WM_Group/tang-workspace/alpasim_renderer/Alpasim_WorldModel_ClosedLoop/data/scenes/clip_M18-2_07_20260108225418_DF_f43_143/l3-scenes.yaml",
+    "scene_registry_sha256": "bd38a1cab3e17c36185318571ce5736c7eac923364726fcbbfa0edb523c2dde0",
+    "gt_sha256": "6c38731b25e9755e5cc78bf09da01e98485c572ef0371f76e9d1bbf22a5c96a2",
+    "model_from_alpasim": [
+      [
+        -0.2824750964237108,
+        -0.9556134783957009,
+        -0.08372992182538493,
+        0.0
+      ],
+      [
+        0.9578845411035655,
+        -0.28568650130009815,
+        0.028990151598794933,
+        1.4210854715202004e-14
+      ],
+      [
+        -0.05162388802896806,
+        -0.07201460187613865,
+        0.9960667002271455,
+        3.552713678800501e-15
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "driver_points": 5525,
+    "gt_points": 101
+  },
+  {
+    "clip": "clip_M18-2_07_20251219120919_DF_f1_101",
+    "scene_registry": "/mnt/data/WM_Group/tang-workspace/alpasim_renderer/Alpasim_WorldModel_ClosedLoop/data/scenes/clip_M18-2_07_20251219120919_DF_f1_101/l3-scenes.yaml",
+    "scene_registry_sha256": "bf9ed75f1c9363ffba8efa4c196416088803a6d0f76267cc8e7b2aae29c15d97",
+    "gt_sha256": "19bef0980393416d7ec991bfcb6cc26549f150f3553b7a38d1a9404df72fbbfa",
+    "model_from_alpasim": [
+      [
+        -0.13050697188065669,
+        0.9914039290584086,
+        0.009283304265832244,
+        0.0
+      ],
+      [
+        -0.9911278377820146,
+        -0.13022147744209006,
+        -0.026607818143327102,
+        -2.842170943040401e-14
+      ],
+      [
+        -0.025170209853924957,
+        -0.012673447058703678,
+        0.9996028432710462,
+        -2.1316282072803006e-14
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "driver_points": 5525,
+    "gt_points": 101
+  },
+  {
+    "clip": "clip_M18-2_07_20260107203407_DF_f66_166",
+    "scene_registry": "/mnt/data/WM_Group/tang-workspace/alpasim_renderer/Alpasim_WorldModel_ClosedLoop/data/scenes/clip_M18-2_07_20260107203407_DF_f66_166/l3-scenes.yaml",
+    "scene_registry_sha256": "bfe3c72ea0904be2c23666d64020d675e692dc1c827ab0860a0213da01c4a91e",
+    "gt_sha256": "88a9763dd08cb4c8236da59739e1c510fb894a8ae210f9ee3ea13051a57f0a66",
+    "model_from_alpasim": [
+      [
+        -0.01959493346670452,
+        -0.9997645679122782,
+        -0.009319191467677033,
+        -4.440892098500626e-16
+      ],
+      [
+        0.9994045436845949,
+        -0.019850948058860538,
+        0.028222294799520008,
+        4.263256414560601e-14
+      ],
+      [
+        -0.028400645151510487,
+        -0.00876062830738882,
+        0.999558229792861,
+        3.552713678800501e-15
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "driver_points": 5460,
+    "gt_points": 101
+  },
+  {
+    "clip": "clip_M18-2_07_20251230183007_DF_f133_233",
+    "scene_registry": "/mnt/data/WM_Group/tang-workspace/alpasim_renderer/Alpasim_WorldModel_ClosedLoop/data/scenes/clip_M18-2_07_20251230183007_DF_f133_233/l3-scenes.yaml",
+    "scene_registry_sha256": "057850aad2fcc1fe5e78096465da7921a6af6ebd1b546b45c56e75a5d94c6635",
+    "gt_sha256": "763d63fdc30bcd1c412535087e6fc4f5edbe09952e3b4bf0215e97eb1e40e2b5",
+    "model_from_alpasim": [
+      [
+        -0.5735216008118291,
+        0.81904313948134,
+        -0.015534126006557623,
+        -3.552713678800501e-15
+      ],
+      [
+        -0.8185030335121745,
+        -0.5737139808611309,
+        -0.030084087086740305,
+        0.0
+      ],
+      [
+        -0.03355231040637441,
+        -0.004539144525622001,
+        0.9994266549544145,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "driver_points": 957,
+    "gt_points": 101
+  },
+  {
+    "clip": "clip_M18-2_07_20260130221038_DF_f193_293",
+    "scene_registry": "/mnt/data/WM_Group/tang-workspace/alpasim_renderer/Alpasim_WorldModel_ClosedLoop/data/scenes/clip_M18-2_07_20260130221038_DF_f193_293/l3-scenes.yaml",
+    "scene_registry_sha256": "17ad4ebecb111283325ae96d9bfb282c012b3e1bf6dc289e476355e10bfc8ee8",
+    "gt_sha256": "9497781bde0405dbdef13c6784547af216dedc49f5b380847bd61ee5cbfb37f8",
+    "model_from_alpasim": [
+      [
+        -0.7185860320324503,
+        0.6914744841107704,
+        -0.0741427838134116,
+        0.0
+      ],
+      [
+        -0.6890459081678416,
+        -0.7223450406943528,
+        -0.05859503922200702,
+        0.0
+      ],
+      [
+        -0.09407364670837906,
+        0.008982205075476299,
+        0.9955247204298692,
+        -7.105427357601002e-15
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "driver_points": 5460,
+    "gt_points": 101
+  },
+  {
+    "clip": "clip_M18-2_07_20251220162525_DF_f145_245",
+    "scene_registry": "/mnt/data/WM_Group/tang-workspace/alpasim_renderer/Alpasim_WorldModel_ClosedLoop/data/scenes/clip_M18-2_07_20251220162525_DF_f145_245/l3-scenes.yaml",
+    "scene_registry_sha256": "14f3b6ba45cbb0e2ad90894cf337b33a377eeab93fd1d33ebe74ebc63a5e368b",
+    "gt_sha256": "049da77fc0d1484eb60f55c972cc1b15e16dc4cbbb2276154bf859dec044c291",
+    "model_from_alpasim": [
+      [
+        0.4702401322676504,
+        0.8816037312779315,
+        0.0406088537357535,
+        8.526512829121202e-14
+      ],
+      [
+        -0.8824181695094613,
+        0.4704378474191303,
+        0.00513866083985984,
+        -1.1368683772161603e-13
+      ],
+      [
+        -0.014573679167413959,
+        -0.038250394932395335,
+        0.9991619063810637,
+        -1.1368683772161603e-13
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "driver_points": 1353,
+    "gt_points": 101
+  },
+  {
+    "clip": "clip_M18-2_07_20260122173752_DF_f95_195",
+    "scene_registry": "/mnt/data/WM_Group/tang-workspace/alpasim_renderer/Alpasim_WorldModel_ClosedLoop/data/scenes/clip_M18-2_07_20260122173752_DF_f95_195/l3-scenes.yaml",
+    "scene_registry_sha256": "483e9bf7b64f5267b33b515c0a062d33a43d8f115074b772a5b773883d6da6eb",
+    "gt_sha256": "f1be0660be66ffcb3065a9d9457a07004feb371a2437b1db9b48a99397e5de39",
+    "model_from_alpasim": [
+      [
+        -0.9520445161647503,
+        0.29996870647505347,
+        -0.0602496006319524,
+        0.0
+      ],
+      [
+        -0.2997242866021212,
+        -0.9539336053475748,
+        -0.013267577375951647,
+        0.0
+      ],
+      [
+        -0.061453976775111774,
+        0.005426944283908378,
+        0.9980951643076242,
+        7.105427357601002e-15
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "driver_points": 1353,
+    "gt_points": 101
+  },
+  {
+    "clip": "clip_M18-2_07_20260104195454_DF_f42_142",
+    "scene_registry": "/mnt/data/WM_Group/tang-workspace/alpasim_renderer/Alpasim_WorldModel_ClosedLoop/data/scenes/clip_M18-2_07_20260104195454_DF_f42_142/l3-scenes.yaml",
+    "scene_registry_sha256": "a3455bfac5a2580248be8c8292ae0c1c5f27c9bf433ed0d98e4c1b3778d35fe5",
+    "gt_sha256": "66d1e2b65a6bd3c917282252bb8707694a0e0b9bd399ee0d6f1cb90f9fb4dc5a",
+    "model_from_alpasim": [
+      [
+        -0.8723773682361817,
+        -0.48849969332856796,
+        -0.018049293814684415,
+        0.0
+      ],
+      [
+        0.4883397217317945,
+        -0.872561115149077,
+        0.012704979681733605,
+        0.0
+      ],
+      [
+        -0.02195549061686692,
+        0.0022693496193265353,
+        0.9997563735651193,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "driver_points": 1353,
+    "gt_points": 101
+  },
+  {
+    "clip": "clip_M18-2_07_20260101084225_DF_f5_105",
+    "scene_registry": "/mnt/data/WM_Group/tang-workspace/alpasim_renderer/Alpasim_WorldModel_ClosedLoop/data/scenes/clip_M18-2_07_20260101084225_DF_f5_105/l3-scenes.yaml",
+    "scene_registry_sha256": "2ee0bc93d096b21ed947f25cc0626fa3da8c7d3d9dc4547ef10f9be677963717",
+    "gt_sha256": "dffdd13a7053077dcf2a94f45b0f329fac325bfb413950eadd5f3e4c8a68c0a0",
+    "model_from_alpasim": [
+      [
+        -0.7455028439868883,
+        -0.6664342139369427,
+        -0.009536671416734763,
+        0.0
+      ],
+      [
+        0.6661671915823939,
+        -0.7455053481202022,
+        0.02104872403264701,
+        1.3322676295501878e-15
+      ],
+      [
+        -0.021137229399513572,
+        0.009338866013903224,
+        0.9997329659038392,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "driver_points": 1353,
+    "gt_points": 101
+  },
+  {
+    "clip": "clip_M18-2_07_20251223160440_DF_f114_214",
+    "scene_registry": "/mnt/data/WM_Group/tang-workspace/alpasim_renderer/Alpasim_WorldModel_ClosedLoop/data/scenes/clip_M18-2_07_20251223160440_DF_f114_214/l3-scenes.yaml",
+    "scene_registry_sha256": "04bc5d6c936da30c1e3b4e608cfaeec25f6be1d9fe271b892840cf36e376f110",
+    "gt_sha256": "4f0f6df9bd6291adb1e02472beef4bedea83569e798a5c415e3671d7603432a3",
+    "model_from_alpasim": [
+      [
+        0.6456874995718037,
+        -0.7624423316909997,
+        0.04206356787415254,
+        0.0
+      ],
+      [
+        0.7609887139969155,
+        0.6470541768073136,
+        0.04708576691029615,
+        0.0
+      ],
+      [
+        -0.06311758919693344,
+        0.0016072093209434065,
+        0.9980048030005497,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "driver_points": 5460,
+    "gt_points": 101
+  },
+  {
+    "clip": "clip_M18-2_07_20251227113337_DF_f169_269",
+    "scene_registry": "/mnt/data/WM_Group/tang-workspace/alpasim_renderer/Alpasim_WorldModel_ClosedLoop/data/scenes/clip_M18-2_07_20251227113337_DF_f169_269/l3-scenes.yaml",
+    "scene_registry_sha256": "60d8af6f88231fd846b2bb997b6389cdf6828663fa4faf4ebd09fd112c989e97",
+    "gt_sha256": "7f7e5c4b30326e46328f74949608ea40590a274fa6d0dde9c48c954a88cbf260",
+    "model_from_alpasim": [
+      [
+        -0.9431419027684955,
+        -0.3291476143365794,
+        -0.04631629539115346,
+        0.0
+      ],
+      [
+        0.3291219692950012,
+        -0.9442500789264914,
+        0.008397486212896833,
+        0.0
+      ],
+      [
+        -0.04649817813207863,
+        -0.007323689224281682,
+        0.9988915271472394,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "driver_points": 1353,
+    "gt_points": 101
+  },
+  {
+    "clip": "clip_M18-2_07_20251231162207_DF_f191_291",
+    "scene_registry": "/mnt/data/WM_Group/tang-workspace/alpasim_renderer/Alpasim_WorldModel_ClosedLoop/data/scenes/clip_M18-2_07_20251231162207_DF_f191_291/l3-scenes.yaml",
+    "scene_registry_sha256": "6ea1592ad86b7d91d6e04bb6c587f372c92dca89c5a3dd033ed19fb694c53032",
+    "gt_sha256": "08a7c309bccca6df735a0a8ca264d66c60d5e51e768e23c31a18ae3ad30bc7b1",
+    "model_from_alpasim": [
+      [
+        0.9621913696158823,
+        0.2670501091859491,
+        0.05359111326036738,
+        -2.842170943040401e-14
+      ],
+      [
+        -0.26789358319197154,
+        0.9634055939310413,
+        0.009093385889989562,
+        0.0
+      ],
+      [
+        -0.049201588605238246,
+        -0.023106292782501394,
+        0.998521558561742,
+        1.0658141036401503e-14
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "driver_points": 1353,
+    "gt_points": 101
+  },
+  {
+    "clip": "clip_M18-2_07_20251227121407_DF_f6_106",
+    "scene_registry": "/mnt/data/WM_Group/tang-workspace/alpasim_renderer/Alpasim_WorldModel_ClosedLoop/data/scenes/clip_M18-2_07_20251227121407_DF_f6_106/l3-scenes.yaml",
+    "scene_registry_sha256": "472cfece9a4047d4b8e4e8b0c592e37b946b0eb9a2f2eb03af68fc96d14710a2",
+    "gt_sha256": "4b88eed44c6d33a57bcdaa5f4faf599264cb8edf864186cfce77b3b68f24f1c8",
+    "model_from_alpasim": [
+      [
+        -0.1415013593851546,
+        0.9899316380641612,
+        0.0035661255950766896,
+        7.105427357601002e-15
+      ],
+      [
+        -0.9892896068920269,
+        -0.14127738486077307,
+        -0.03669842261351355,
+        2.842170943040401e-14
+      ],
+      [
+        -0.035825116714008814,
+        -0.008720807675184078,
+        0.9993200230786532,
+        2.842170943040401e-14
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "driver_points": 5460,
+    "gt_points": 101
+  },
+  {
+    "clip": "clip_M18-2_07_20260211144516_DF_f0_100",
+    "scene_registry": "/mnt/data/WM_Group/tang-workspace/alpasim_renderer/Alpasim_WorldModel_ClosedLoop/data/scenes/clip_M18-2_07_20260211144516_DF_f0_100/l3-scenes.yaml",
+    "scene_registry_sha256": "9509f360ad901a8d08c72deb0510199ba02e8b99ea9f0a9da4a905725dc356d3",
+    "gt_sha256": "b4bd51704f55d42a89b641c249c852dfa57505aaaa05043ffec9e65b20bf9c43",
+    "model_from_alpasim": [
+      [
+        0.3130285758264295,
+        -0.9497201572890618,
+        0.0066883148039771495,
+        -3.9968028886505635e-15
+      ],
+      [
+        0.9490551211756371,
+        0.31306198214855807,
+        0.035868820771149675,
+        -2.353672812205332e-14
+      ],
+      [
+        -0.036159199194316066,
+        -0.0048803864658170945,
+        0.9993341253762779,
+        3.552713678800501e-15
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "driver_points": 1386,
+    "gt_points": 101
+  },
+  {
+    "clip": "clip_M18-2_07_20260130221938_DF_f101_201",
+    "scene_registry": "/mnt/data/WM_Group/tang-workspace/alpasim_renderer/Alpasim_WorldModel_ClosedLoop/data/scenes/clip_M18-2_07_20260130221938_DF_f101_201/l3-scenes.yaml",
+    "scene_registry_sha256": "0c51cd1edb3f03520a390e9183483e21d86d45d19d86f9ccacf7dad41e7f2d96",
+    "gt_sha256": "a5e2ee4ddf4b5885658ee3dc764447acc5ccb8cbfd359a056e13640d9e10d9fc",
+    "model_from_alpasim": [
+      [
+        0.969083734991335,
+        0.24620801053574004,
+        0.016072651407800027,
+        0.0
+      ],
+      [
+        -0.24489233782166067,
+        0.9677550515293106,
+        -0.05897374937836824,
+        0.0
+      ],
+      [
+        -0.030074199099649545,
+        0.053214432135783266,
+        0.998130135183274,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "driver_points": 1353,
+    "gt_points": 101
+  },
+  {
+    "clip": "clip_M18-2_07_20260111111259_DF_f35_135",
+    "scene_registry": "/mnt/data/WM_Group/tang-workspace/alpasim_renderer/Alpasim_WorldModel_ClosedLoop/data/scenes/clip_M18-2_07_20260111111259_DF_f35_135/l3-scenes.yaml",
+    "scene_registry_sha256": "1c65a04bae496fda4a2f778c7f782083a930fbe36bef45f2b62096bea5c710ec",
+    "gt_sha256": "1b3b7145ba60b8b8625df8dc2c3dd5eb233d7f6b981dfb8b17f1872fae639cf5",
+    "model_from_alpasim": [
+      [
+        0.9986036252736535,
+        -0.04223557040546921,
+        0.031732572899804454,
+        -2.3092638912203256e-14
+      ],
+      [
+        0.04253153436329231,
+        0.9990571564413334,
+        -0.008710152011359622,
+        -6.661338147750939e-16
+      ],
+      [
+        -0.031334775809327836,
+        0.01004762438995203,
+        0.9994584418919567,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "driver_points": 5460,
+    "gt_points": 101
+  },
+  {
+    "clip": "clip_M18-2_07_20251227121307_DF_f193_293",
+    "scene_registry": "/mnt/data/WM_Group/tang-workspace/alpasim_renderer/Alpasim_WorldModel_ClosedLoop/data/scenes/clip_M18-2_07_20251227121307_DF_f193_293/l3-scenes.yaml",
+    "scene_registry_sha256": "dd9169f1616c9b8f56f01be81af74243a44da246b66c86f56619c790a9f3bc88",
+    "gt_sha256": "3195cad9eaee22c3715823046e1084f95d4a087aa860a9efdd7a766319f49877",
+    "model_from_alpasim": [
+      [
+        -0.13114136376694974,
+        0.9910463062222167,
+        0.025083094558789057,
+        -3.552713678800501e-15
+      ],
+      [
+        -0.9909664811753495,
+        -0.1303307010646655,
+        -0.03161236383029044,
+        0.0
+      ],
+      [
+        -0.028060219106243862,
+        -0.02900219445651303,
+        0.9991854166371806,
+        -1.4210854715202004e-14
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "driver_points": 5460,
+    "gt_points": 101
+  },
+  {
+    "clip": "clip_M18-2_07_20251230215737_DF_f179_279",
+    "scene_registry": "/mnt/data/WM_Group/tang-workspace/alpasim_renderer/Alpasim_WorldModel_ClosedLoop/data/scenes/clip_M18-2_07_20251230215737_DF_f179_279/l3-scenes.yaml",
+    "scene_registry_sha256": "6f9c9f5fec5516d3d591ced44fe9c861f1bf6b9d0fbd34cdaabdafe99b8f4531",
+    "gt_sha256": "4dcd39f95cdb97e3cfcf797a9a6e1acec567810e5e151655c2f02570562378b1",
+    "model_from_alpasim": [
+      [
+        -0.9395707783238937,
+        -0.34084033358664023,
+        -0.03216550202283037,
+        1.4210854715202004e-14
+      ],
+      [
+        0.33994332582478,
+        -0.9399576377237354,
+        0.03030139455541264,
+        0.0
+      ],
+      [
+        -0.040562146725984904,
+        0.017535857132263803,
+        0.9990231258422484,
+        1.7763568394002505e-15
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "driver_points": 5460,
+    "gt_points": 101
+  },
+  {
+    "clip": "clip_M18-2_07_20251230190407_DF_f105_205",
+    "scene_registry": "/mnt/data/WM_Group/tang-workspace/alpasim_renderer/Alpasim_WorldModel_ClosedLoop/data/scenes/clip_M18-2_07_20251230190407_DF_f105_205/l3-scenes.yaml",
+    "scene_registry_sha256": "2e28f4883768ce0bae9717d8c04e407bd26e8284720b9001198911a495e4cf7c",
+    "gt_sha256": "b0eefcc67e6231d8cec07e107056f014ae74b11a98ba7b47d94d63aa71b28131",
+    "model_from_alpasim": [
+      [
+        -0.4676785858498426,
+        0.8837819553329974,
+        -0.014359518281456537,
+        0.0
+      ],
+      [
+        -0.8816522848138548,
+        -0.46758594918002017,
+        -0.063660260853449,
+        0.0
+      ],
+      [
+        -0.06297609879947254,
+        -0.017112438669100657,
+        0.9978683156723615,
+        -3.552713678800501e-15
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "driver_points": 5460,
+    "gt_points": 101
+  },
+  {
+    "clip": "clip_M18-2_07_20251202124210_DF_f41_141",
+    "scene_registry": "/mnt/data/WM_Group/tang-workspace/alpasim_renderer/Alpasim_WorldModel_ClosedLoop/data/scenes/clip_M18-2_07_20251202124210_DF_f41_141/l3-scenes.yaml",
+    "scene_registry_sha256": "e9f524546c5d07f47fde6c59a5f5ede21c0bff29bdcb60a2e0fd4f9729b71494",
+    "gt_sha256": "db90a6e91fe3d57a7ae949a19da7455af5fecfc6a821781921fa82ffc9d9bd3c",
+    "model_from_alpasim": [
+      [
+        -0.871621070653247,
+        0.48741494870838664,
+        -0.05199400897111174,
+        39.13209939460904
+      ],
+      [
+        -0.48702186519693563,
+        -0.8731411266691134,
+        -0.02083928355508256,
+        24.132509830067775
+      ],
+      [
+        -0.05555548589820059,
+        0.007158260584249373,
+        0.9984299411035423,
+        2.770876368893706
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "driver_points": 1386,
+    "gt_points": 101
+  },
+  {
+    "clip": "clip_M18-2_07_20251227120037_DF_f59_159",
+    "scene_registry": "/mnt/data/WM_Group/tang-workspace/alpasim_renderer/Alpasim_WorldModel_ClosedLoop/data/scenes/clip_M18-2_07_20251227120037_DF_f59_159/l3-scenes.yaml",
+    "scene_registry_sha256": "902cc0c7361bc1009aa8bda02a0b85b7756af36d135079f162ab9f4068594fa5",
+    "gt_sha256": "00d26c9181d7a850d87e186f8c89240701c774987e41883e72f551a73cb3e7e0",
+    "model_from_alpasim": [
+      [
+        0.9548311934037056,
+        0.29628517194176557,
+        0.02263821968914558,
+        0.0
+      ],
+      [
+        -0.2959383807522907,
+        0.955047487208272,
+        -0.017457719635679776,
+        0.0
+      ],
+      [
+        -0.026793038292955828,
+        0.009969657195923057,
+        0.9995912859936448,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "driver_points": 5460,
+    "gt_points": 101
+  },
+  {
+    "clip": "clip_M18-2_07_20251223180751_DF_f191_291",
+    "scene_registry": "/mnt/data/WM_Group/tang-workspace/alpasim_renderer/Alpasim_WorldModel_ClosedLoop/data/scenes/clip_M18-2_07_20251223180751_DF_f191_291/l3-scenes.yaml",
+    "scene_registry_sha256": "dfeed58ef43285ba72b9de8a23c7d2d0d0c84b7cb3f9435f2702e5ac2d82c286",
+    "gt_sha256": "c07d829cd0d830d4b7db0bc17f568fd8a414e81e5c52c9e0ebe20ec1d728558f",
+    "model_from_alpasim": [
+      [
+        -0.2422585920223632,
+        -0.970128729402217,
+        0.012689483038420655,
+        0.0
+      ],
+      [
+        0.9700698936997062,
+        -0.24242608366098153,
+        -0.013928219492790671,
+        7.105427357601002e-15
+      ],
+      [
+        0.016588427556062973,
+        0.008935454618483047,
+        0.9998224751034448,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "driver_points": 0,
+    "gt_points": 101
+  }
+]

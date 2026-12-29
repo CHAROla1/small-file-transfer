@@ -1,0 +1,16 @@
+{
+  "scenes": 106,
+  "valid_driver_scenes": 105,
+  "compared_candidate_sources": 713,
+  "converted_driver_points": 275104,
+  "streetgs_driver_files": 106,
+  "streetgs_gt_files": 106,
+  "position_roundtrip_max_error_m": 1.7053025658242404e-13,
+  "rigid_3d_distance_invariance_max_error_m": 7.047728516340612e-07,
+  "missing_driver": [
+    {
+      "clip": "clip_M18-2_07_20251223180751_DF_f191_291",
+      "status": "missing_driver_log"
+    }
+  ]
+}
