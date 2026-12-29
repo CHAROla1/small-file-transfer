@@ -1,0 +1,7 @@
+{
+  "version": "joint101-passed-only-v1",
+  "scene_denominator": 101,
+  "anthropomorphism_scope": "passed_scenes_only",
+  "selection": "user_requested_failed_runs_for_new9_and_replaced1",
+  "source_registry": "/mnt/data/WM_Group/tang-workspace/alpasim_renderer/Alpasim_WorldModel_ClosedLoop/cluster_config/cluster_registry/2026-11-19-edge-101-l3-difix"
+}
